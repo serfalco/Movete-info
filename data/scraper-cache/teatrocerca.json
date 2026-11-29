@@ -1,28 +1,5 @@
 [
   {
-    "precio": 30000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Letizia Bloisi",
-      "Gerónimo De Urquiza",
-      "Carolina Faletty",
-      "Malena Gerez",
-      "Mariana Ozafrain",
-      "Leandro Verón",
-      "Geraldine Vivier"
-    ],
-    "sinopsis": "Durante años, un escritor mantuvo su prestigio gracias a un pacto sobrenatural. Pero el acuerdo deja de funcionar y una de las partes regresa para cobrar lo que le corresponde.",
-    "titulo": "¡Actúen!",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Teatro Abierto",
-    "direccion": "Calle 38 entre 20 y 21, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/actuen/funcion/la-plata/teatro-abierto/28-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260908003447-773bf579.webp"
-  },
-  {
     "disponibilidad": "disponible",
     "elenco": [
       "Luciana Abelenda",
@@ -30,43 +7,13 @@
     ],
     "sinopsis": "La soledad multiplica los altares. Antonio transita la tercera edad entre dioses mundanos, celestiales y noticias que tejen su realidad.",
     "titulo": "Altares paganos",
-    "fecha": "2026-11-27 21:30:00",
+    "fecha": "2026-12-06 20:00:00",
     "lugar": "Escenario 40",
     "direccion": "Calle 40 Nº 1180, La Plata",
     "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/altares-paganos/funcion/la-plata/escenario-40/27-noviembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/altares-paganos/funcion/la-plata/escenario-40/6-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125060227-dfd76515.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "sinopsis": "Marta y Luis ellos son un matrimonio que pasan por una gran monotonía, todo eso hasta que se mudan al edificio Erika y Jeremías una pareja muy libre, dónde los harán pensar y quien te dice mucho más.",
-    "titulo": "Camas Cruzadas",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Teatro La Nonna",
-    "direccion": "Calle 47 Nº 395, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/camas-cruzadas/funcion/la-plata/teatro-la-nonna/28-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261029035726-a74ff7c7.jpg"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Gabi Busechian",
-      "Melany Kuhn",
-      "Yani Maccallini",
-      "Amparo Maldonado"
-    ],
-    "sinopsis": "Dos conejas en cautiverio planean escapar de la veterinaria donde se encuentran de oferta. Las condiciones se presentan favorables a la huida, la humana estará ausente esa misma noche.",
-    "titulo": "Cuando los animales duerman",
-    "fecha": "2026-11-28 20:00:00",
-    "lugar": "Viejo Almacén El Obrero",
-    "direccion": "Av 13 N° 1900 Esq. 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/cuando-los-animales-duerman/funcion/la-plata/viejo-almacen-el-obrero/28-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260824213254-f9e5776b.webp"
   },
   {
     "precio": 26000,
@@ -84,38 +31,6 @@
     "url": "https://teatrocerca.com.ar/obra/dan-tumburus-estoy-bien-gracias/funcion/la-plata/teatro-metro-la-plata/3-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261031144505-44606256.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "sinopsis": "El ánimo es una instalación escénica que utiliza objetos cotidianos, motores y proyecciones para crear atmósferas extraordinarias.",
-    "titulo": "El Ánimo",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "En eso estamos",
-    "direccion": "Calle 62 N° 274, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/el-animo/funcion/la-plata/en-eso-estamos/27-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125055940-5accfc99.webp"
-  },
-  {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Virginia Naón",
-      "Ayelén Dias Correia",
-      "Jorgelina Pérez",
-      "Mónica Calcagno"
-    ],
-    "sinopsis": "Dos relatos, dos vidas. Juana Baptista, negra esclava, historia recuperada de un expediente judicial del Juez de Bienes de Difuntos en tiempos del Virreynato. Por otro lado, Esperanza, recuperada de relatos familiares.",
-    "titulo": "Escrito en la piel",
-    "fecha": "2026-11-28 21:30:00",
-    "lugar": "Viejo Almacén El Obrero",
-    "direccion": "Av 13 N° 1900 Esq. 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/escrito-en-la-piel/funcion/la-plata/viejo-almacen-el-obrero/28-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260930051440-d15db00b.webp"
   },
   {
     "disponibilidad": "disponible",
@@ -219,11 +134,11 @@
     ],
     "sinopsis": "La obra de Talesnik escrita para los 70` nos sigue interpelando y hoy -más que nunca- las nuevas generaciones se plantean la imposibilidad de independizarse de una forma de vida y un sistema que nos ahoga con sus reglas.",
     "titulo": "La Fiaca",
-    "fecha": "2026-11-28 21:00:00",
+    "fecha": "2026-12-04 21:00:00",
     "lugar": "Teatro El Escape",
     "direccion": "Calle 44 Nº 1443, La Plata",
     "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/la-fiaca-la-plata/funcion/la-plata/teatro-el-escape/28-noviembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/la-fiaca-la-plata/funcion/la-plata/teatro-el-escape/4-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261016165433-d13dd1b9.webp"
   },
@@ -243,22 +158,6 @@
     "url": "https://teatrocerca.com.ar/obra/laberinto-borges/funcion/la-plata/espacio-44/4-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831172754-2136733e.jpg"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Mariela Marcela Kosturkoff",
-      "Vanesa Romano; Emilia Iacovino"
-    ],
-    "sinopsis": "Entre las ruinas de su antigua gloria, una familia sostiene secretos, luces y canciones olvidadas.",
-    "titulo": "Las del lirio",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "En eso estamos",
-    "direccion": "Calle 62 N° 274, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/las-del-lirio/funcion/la-plata/en-eso-estamos/28-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125052656-03d25156.webp"
   },
   {
     "disponibilidad": "disponible",
@@ -343,28 +242,13 @@
     ],
     "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia.",
     "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-11-27 21:00:00",
+    "fecha": "2026-12-04 21:00:00",
     "lugar": "Tres Empanadas Comedia",
     "direccion": "Calle 43 Nº 1349, La Plata",
     "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/27-noviembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/4-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/revision/d062f501c420293ea65f232f7078c6c95bbc0342.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Verónica Bogdan"
-    ],
-    "sinopsis": "A fines de los años 80´s, Vera deja su carrera y se entrega al territorio doméstico: hijos, mandados, llamados, esposo y una cena importante.",
-    "titulo": "Todas Somos YO?",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "Espacio 44",
-    "direccion": "Av. 44 N° 496, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/todas-somos-yo/funcion/la-plata/espacio-44/27-noviembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125055637-9c9c0122.webp"
   },
   {
     "disponibilidad": "disponible",

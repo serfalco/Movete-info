@@ -11,7 +11,7 @@
   },
   {
     "titulo": "MATCH- TEATRO DEPORTE Y HUMOR",
-    "fecha": "2026-11-27 21:00:00",
+    "fecha": "2026-12-18 21:00:00",
     "lugar": "SALA 420",
     "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
     "categoria": "impro",
@@ -21,7 +21,7 @@
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-11-27 21:30:00",
+    "fecha": "2026-12-04 21:30:00",
     "lugar": "TRES EMPANADAS COMEDIA",
     "direccion": "Calle 43 N°1349, La Plata",
     "categoria": "stand-up",
@@ -50,6 +50,16 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/05/000322605.jpg"
   },
   {
+    "titulo": "1999 pequeño testamento apócrifo",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "SALA 420",
+    "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.alternativateatral.com.ar/obra89345-1999-pequeno-testamento-apocrifo",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/07/000321107.jpg"
+  },
+  {
     "titulo": "Vacío",
     "fecha": "2026-12-12 22:00:00",
     "lugar": "ÁREA CHICA",
@@ -58,6 +68,16 @@
     "url": "https://publico.alternativateatral.com/entradas95731-vacio?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/18/000299018.jpg"
+  },
+  {
+    "titulo": "Sweet Lovers",
+    "fecha": "2026-12-18 21:00:00",
+    "lugar": "CENTRO CULTURAL VIEJO ALMACEN EL OBRERO",
+    "direccion": "Av 13 1900 esquina 71, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas97404-sweet-lovers?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
   },
   {
     "titulo": "La cantante calva",
@@ -90,16 +110,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000312233.jpg"
   },
   {
-    "titulo": "Todas Somos YO?",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "ESPACIO 44",
-    "direccion": "Av. 44 N° 496 entre 4 y 5, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas100545-todas-somos-yo?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/32/000318232.jpg"
-  },
-  {
     "titulo": "Laberinto Borges",
     "fecha": "2026-12-04 20:30:00",
     "lugar": "ESPACIO 44",
@@ -130,48 +140,8 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/31/000318331.jpg"
   },
   {
-    "titulo": "¡ACTÚEN!",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "TEATRO ABIERTO",
-    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas102624-actuen?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/10/000319610.jpg"
-  },
-  {
-    "titulo": "Las del Lirio. Tullido retrato familiar",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "EN ESO ESTAMOS",
-    "direccion": "Calle 62 No. 274 e/ 1 y 115, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas102973-las-del-lirio-tullido-retrato-familiar?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/20/000325020.jpg"
-  },
-  {
-    "titulo": "EL ÚLTIMO TANGO, un crimen en 2x4",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "TELON NEGRO TEATRO",
-    "direccion": "13 e/ 32 y 33, La Plata",
-    "categoria": "musica",
-    "url": "https://publico.alternativateatral.com/entradas103130-el-ultimo-tango-un-crimen-en-2x4?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000321036.jpg"
-  },
-  {
-    "titulo": "El Ánimo",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "EN ESO ESTAMOS",
-    "direccion": "Calle 62 No. 274 e/ 1 y 115, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas103415-el-animo?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/09/000323309.jpg"
-  },
-  {
     "titulo": "La fiaca",
-    "fecha": "2026-11-28 21:00:00",
+    "fecha": "2026-12-04 21:00:00",
     "lugar": "TEATRO EL ESCAPE",
     "direccion": "44 1443 entre 23 y 24, La Plata",
     "categoria": "teatro",
@@ -191,7 +161,7 @@
   },
   {
     "titulo": "La visita",
-    "fecha": "2026-11-28 19:30:00",
+    "fecha": "2026-11-29 19:30:00",
     "lugar": "CASA PARTICULAR",
     "direccion": "Calle 27 N° 1672, entre 66 y 67, La Plata",
     "categoria": "teatro",
@@ -210,16 +180,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/79/000323579.jpg"
   },
   {
-    "titulo": "Ciclo de obras cortas El Escape - Noviembre",
-    "fecha": "2026-11-27 20:30:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas103899-ciclo-de-obras-cortas-el-escape-noviembre?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/85/000323485.jpg"
-  },
-  {
     "titulo": "Miracolosa",
     "fecha": "2026-11-29 20:30:00",
     "lugar": "TEATRO EL ESCAPE",
@@ -231,7 +191,7 @@
   },
   {
     "titulo": "Altares paganos",
-    "fecha": "2026-11-27 21:30:00",
+    "fecha": "2026-12-06 20:00:00",
     "lugar": "ESCENARIO-40",
     "direccion": "Calle 40 #1180, La Plata",
     "categoria": "teatro",
@@ -380,18 +340,8 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/41/000324541.jpg"
   },
   {
-    "titulo": "Ex, la mesa y la mesada",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "TEATRO CINE MUNICIPAL VICTORIA",
-    "direccion": "Montevideo 1053, La Plata",
-    "categoria": "teatro",
-    "url": "https://www.alternativateatral.com.ar/obra104453-ex-la-mesa-y-la-mesada",
-    "fuente": "alternativa",
-    "imagen": ""
-  },
-  {
     "titulo": "El lago de los cisnes",
-    "fecha": "2026-11-26 20:00:00",
+    "fecha": "2026-11-29 18:00:00",
     "lugar": "CENTRO PROVINCIAL DE LAS ARTES TEATRO ARGENTINO",
     "direccion": "Av. 51 entre 9 y 10, La Plata",
     "categoria": "teatro",
@@ -418,26 +368,6 @@
     "url": "https://publico.alternativateatral.com/entradas104550-derecho-al-drama-sexta-sesion?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/38/000324838.jpg"
-  },
-  {
-    "titulo": "Deshojando mariposas",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "TEATRO ABIERTO",
-    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104575-deshojando-mariposas?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000324836.jpg"
-  },
-  {
-    "titulo": "Encuentro de coros",
-    "fecha": "2026-11-26 19:00:00",
-    "lugar": "BASILICA SAGRADO CORAZÓN DE JESÚS",
-    "direccion": "9 y 58, La Plata",
-    "categoria": "teatro",
-    "url": "https://www.alternativateatral.com.ar/obra104577-encuentro-de-coros",
-    "fuente": "alternativa",
-    "imagen": ""
   },
   {
     "titulo": "Un vestido, un amor y una hermana moribunda",

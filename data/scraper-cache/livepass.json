@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "COSMIC KID",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "",
-    "fuente": "livepass",
-    "imagen": ""
-  },
-  {
     "titulo": "LUZ GAGGI",
     "fecha": "2026-12-05 21:00:00",
     "lugar": "Teatro Ópera La Plata",
@@ -58,32 +48,6 @@
     "url": "",
     "fuente": "livepass",
     "imagen": ""
-  },
-  {
-    "precio": 25500,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "COSMIC KID",
-    "fecha": "2026-11-28 20:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/cosmic-kid-en-el-teatro-opera-lp",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/fe7f28565b77eb715706a6419ce1c3367e1f5310.jpg?1789495783"
-  },
-  {
-    "precio": 69000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "Un Poco de Ruido",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Av. 44 y 115, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/un-poco-de-ruido-en-el-hipodromo-de-la-plata",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/962e720eee98fd5fe2f8d66dbd37bef0db79b587.jpg?1786717683"
   },
   {
     "precio": 57500,
