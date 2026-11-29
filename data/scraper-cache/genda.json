@@ -1,25 +1,5 @@
 [
   {
-    "titulo": "Cruz roja - Corre",
-    "fecha": "2026-11-29 08:00:00",
-    "lugar": "República de los Niños",
-    "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/cruz-roja-corre-republica-de-los-ninos-20261121101439",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261121101440.jpg"
-  },
-  {
-    "titulo": "Paseo de los artesanos",
-    "fecha": "2026-11-29 11:00:00",
-    "lugar": "República de los Niños",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/paseo-de-los-artesanos-republica-de-los-ninos-20261105092134",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261105092135.jpg"
-  },
-  {
     "titulo": "La escuela de Guglubú - Ciclo de muestras",
     "fecha": "2026-11-29 16:00:00",
     "lugar": "Centro Cultural y Teatro La Alborada",
@@ -88,6 +68,16 @@
     "url": "https://agendalaplata.ar/evento/estado-de-crisis-vi-docentes-teatro-espacio-44-20261126205455",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126205456.jpg"
+  },
+  {
+    "titulo": "Concierto Homenaje - 10 años del Coro Neshamá",
+    "fecha": "2026-11-29 19:30:00",
+    "lugar": "Max Nordau",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/concierto-homenaje-10-anos-del-coro-neshama-max-nordau-20261129164149",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129164150.jpg"
   },
   {
     "titulo": "Poema criollo",
@@ -160,16 +150,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20260815134814.jpg"
   },
   {
-    "titulo": "Familia de Secretos - Ciclo de Muestras",
-    "fecha": "2026-11-29 20:30:00",
-    "lugar": "Centro Cultural y Teatro La Alborada",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/familia-de-secretos-ciclo-de-muestras-centro-cultural-y-teatro-la-alborada-20261126210447",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126210448.jpg"
-  },
-  {
     "titulo": "Miracolosa",
     "fecha": "2026-11-29 20:30:00",
     "lugar": "Teatro El Escape",
@@ -178,6 +158,16 @@
     "url": "https://agendalaplata.ar/evento/miracolosa-teatro-el-escape-20261126162319",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126162320.jpg"
+  },
+  {
+    "titulo": "Familia de Secretos - Ciclo de Muestras",
+    "fecha": "2026-11-29 20:30:00",
+    "lugar": "Centro Cultural y Teatro La Alborada",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/familia-de-secretos-ciclo-de-muestras-centro-cultural-y-teatro-la-alborada-20261126210447",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261126210448.jpg"
   },
   {
     "titulo": "La muerte del ego - Dir. Tomás Lipgot",
@@ -230,6 +220,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
   },
   {
+    "titulo": "Estoy bien, gracias - An tumburús",
+    "fecha": "2026-12-03 21:00:00",
+    "lugar": "Casa Metro",
+    "direccion": "",
+    "categoria": "stand-up",
+    "url": "https://agendalaplata.ar/evento/estoy-bien-gracias-an-tumburus-casa-metro-20261129164553",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129164554.jpg"
+  },
+  {
     "titulo": "Caryl Chessman: El Asesino de la Luz Roja",
     "fecha": "2026-12-03 21:00:00",
     "lugar": "Dynamo Teatro",
@@ -278,6 +278,16 @@
     "url": "https://agendalaplata.ar/evento/casanovas-si-la-banda-de-los-80-ciudad-de-gatos-20260817151331",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20260817151332.jpg"
+  },
+  {
+    "titulo": "EnRevistaDas: La Revista de Calle 51",
+    "fecha": "2026-12-04 20:00:00",
+    "lugar": "Escuela de Teatro La Plata",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/enrevistadas-la-revista-de-calle-51-escuela-de-teatro-la-plata-20261129163827",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129163828.jpg"
   },
   {
     "titulo": "Sharman Herrera",
@@ -330,16 +340,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261115111244.jpg"
   },
   {
-    "titulo": "Fran Cos",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/fran-cos-teatro-bar-cultural-la-ferreteria-20261125110219",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261125110220.jpg"
-  },
-  {
     "titulo": "La Fiaca",
     "fecha": "2026-12-04 21:00:00",
     "lugar": "Teatro El Escape",
@@ -348,6 +348,16 @@
     "url": "https://agendalaplata.ar/evento/la-fiaca-teatro-el-escape-20261126162436",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126162437.jpg"
+  },
+  {
+    "titulo": "Fran Cos",
+    "fecha": "2026-12-04 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/fran-cos-teatro-bar-cultural-la-ferreteria-20261125110219",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261125110220.jpg"
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
@@ -390,6 +400,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261125110809.jpg"
   },
   {
+    "titulo": "Guerreras golden: una navidad dorada",
+    "fecha": "2026-12-05 19:00:00",
+    "lugar": "Teatro Metro",
+    "direccion": "",
+    "categoria": "infantil",
+    "url": "https://agendalaplata.ar/evento/guerreras-golden-una-navidad-dorada-teatro-metro-20261129164826",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129164827.jpg"
+  },
+  {
     "titulo": "Serú Girán por Lebón y Aznar",
     "fecha": "2026-12-05 20:00:00",
     "lugar": "Hipódromo de La Plata",
@@ -400,14 +420,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20260705134638.jpg"
   },
   {
-    "titulo": "Inéditas Colección",
+    "titulo": "Invisible - Juan Solá",
     "fecha": "2026-12-05 20:00:00",
-    "lugar": "Lázuli",
+    "lugar": "Casa Metro",
     "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/invisible-juan-sola-casa-metro-20261129164320",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261129164321.jpg"
   },
   {
     "titulo": "1° Slam de La Cruzada Poética",
@@ -418,6 +438,16 @@
     "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
+  },
+  {
+    "titulo": "Inéditas Colección",
+    "fecha": "2026-12-05 20:00:00",
+    "lugar": "Lázuli",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
   },
   {
     "titulo": "Chicago: Jazz tras las rejas",
@@ -462,10 +492,10 @@
   {
     "titulo": "Catermix",
     "fecha": "2026-12-06 20:00:00",
-    "lugar": "El Galpón de La Caterva",
+    "lugar": "Club Atlético y Fomento City Bell",
     "direccion": "",
     "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/catermix-el-galpon-de-la-caterva-20261128160711",
+    "url": "https://agendalaplata.ar/evento/catermix-club-atletico-y-fomento-city-bell-20261128160711",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261128160712.jpg"
   },
@@ -628,6 +658,16 @@
     "url": "https://agendalaplata.ar/evento/tan-bionica-estadio-uno-jorge-luis-hirschi-estudiantes-de-la-plata-20260407182344",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20260407182345.jpg"
+  },
+  {
+    "titulo": "Trío Magnolia",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "La Mercería Teatro",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
   },
   {
     "titulo": "La Matilde cumple 6 años - Cumbia",
