@@ -1,30 +1,30 @@
 {
-  "fecha": "2026-11-26",
-  "total": 183,
+  "fecha": "2026-12-01",
+  "total": 146,
   "por_fuente": {
-    "genda": 76,
-    "livepass": 22,
-    "alternativa": 49,
+    "genda": 77,
+    "livepass": 19,
+    "alternativa": 37,
     "teatro_metro": 4,
-    "coliseo": 4,
-    "opera": 2,
-    "plateauno": 2,
-    "passline": 17,
-    "teatrocerca": 22,
-    "comunidad": 8,
-    "planilla": 48
+    "coliseo": 1,
+    "opera": 1,
+    "plateauno": 1,
+    "passline": 13,
+    "teatrocerca": 11,
+    "comunidad": 0,
+    "planilla": 37
   },
   "estado": {
     "genda": "ok",
     "livepass": "ok",
     "alternativa": "ok",
     "teatro_metro": "ok",
-    "coliseo": "ok",
+    "coliseo": "cache",
     "opera": "ok",
     "plateauno": "ok",
     "passline": "ok",
-    "teatrocerca": "cache",
-    "comunidad": "ok",
+    "teatrocerca": "ok",
+    "comunidad": "vencida",
     "planilla": "ok"
   }
 }

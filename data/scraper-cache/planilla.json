@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Manual: Drama en tres audios",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 Nº 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/manual-drama-en-tres-audios",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-cb032f0df35ffc9713ec7f27.jpg"
-  },
-  {
     "titulo": "Fernando Cabrera & Hugo Fattoruso",
     "fecha": "2026-12-01 21:00:00",
     "lugar": "Auditorio Charly García - Casa Metro",
@@ -140,26 +130,6 @@
     "imagen": "https://teatrina.com/uploads/mini/600/images/agente-25a856e583ccd8320c4c5650.jpg"
   },
   {
-    "titulo": "Fiesta de los Provincianos — Pericón Nacional y desfile tradicionalista",
-    "fecha": "2026-11-29 17:00:00",
-    "lugar": "Av. Montevideo",
-    "direccion": "Av. Montevideo entre 8 y 12",
-    "categoria": "danza",
-    "url": "https://berisso.gob.ar/noticia/23-edicion-de-la-fiesta-de-los-provincianos",
-    "fuente": "planilla",
-    "imagen": "https://berisso.gob.ar//storage/post/thumbnails/695fKwZGcv6xLjyjFK5sctfK4jNHHL7zzACdbsnp.jpg"
-  },
-  {
-    "titulo": "Fiesta de los Provincianos — Festival de música y danza",
-    "fecha": "2026-11-29 18:00:00",
-    "lugar": "Playón Municipal",
-    "direccion": "Av. Montevideo y 11",
-    "categoria": "danza",
-    "url": "https://berisso.gob.ar/noticia/23-edicion-de-la-fiesta-de-los-provincianos",
-    "fuente": "planilla",
-    "imagen": "https://berisso.gob.ar//storage/post/thumbnails/695fKwZGcv6xLjyjFK5sctfK4jNHHL7zzACdbsnp.jpg"
-  },
-  {
     "titulo": "Salí del Garaje — Festival de cierre",
     "fecha": "2026-12-27 21:00:00",
     "lugar": "Calle Nueva York",
@@ -286,6 +256,116 @@
     "direccion": "Calle 40 esquina 117",
     "categoria": "musica",
     "url": "https://www.casualpass.net/e/la-ultima-invocacion-kenopsica",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "300 milímetros",
+    "fecha": "2026-12-18 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/300-milimetros",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "300 milímetros",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/300-milimetros",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "300 milímetros",
+    "fecha": "2026-12-20 20:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/300-milimetros",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "La nona",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Teatro de la UNLP",
+    "direccion": "Calle 10 1076, entre 54 y 55",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/la-nona",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "El Gran Showman - Muestra Taller de montaje Espacio PlanVe",
+    "fecha": "2026-12-17 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/el-gran-showman-muestra-taller-de-montaje-espacio-planve",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Gala AB Passion Dance",
+    "fecha": "2026-12-15 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "danza",
+    "url": "https://teatrina.com/obras/gala-ab-passion-dance",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Manual: Drama en tres audios",
+    "fecha": "2026-12-10 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/manual-drama-en-tres-audios",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Aladdín - Muestra Taller de montaje Espacio PlanVe",
+    "fecha": "2026-12-16 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/aladdin-muestra-taller-de-montaje-espacio-planve",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Canciones de amor y telenovelas",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/canciones-de-amor-y-telenovelas",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Thessiniestros presenta Hambre",
+    "fecha": "2026-12-20 20:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 1099, esquina 17",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/thessiniestros-presenta-hambre",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Él Mató a un Policía Motorizado en el Hipódromo de La Plata",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Hipódromo de La Plata",
+    "direccion": "Avenida 44 y 115",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/el-mato-a-un-policia-motorizado-en-el-hipodromo-de-la-plata",
     "fuente": "planilla",
     "imagen": ""
   }

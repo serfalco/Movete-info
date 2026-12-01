@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Kiss Me, en Espacio Live!",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "Espacio Live",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/kiss-me-en-espacio-live",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/kiss-me-en-espacio-live-567582-rec.jpg"
-  },
-  {
     "titulo": "La Magdalena Noche Sabinera en Espacio Live La Plata",
     "fecha": "2026-12-04 21:00:00",
     "lugar": "Espacio Live La Plata",
@@ -58,26 +48,6 @@
     "url": "https://www.passline.com/eventos/essencia-brasil-en-vivo-homenaje-a-djavan",
     "fuente": "passline",
     "imagen": "https://www.passline.com/imagenes/eventos/essencia-brasil-en-vivo-homenaje-a-djavan-582414-rec.jpg"
-  },
-  {
-    "titulo": "Federico Pesci & Empescinados",
-    "fecha": "2026-11-27 21:00:00",
-    "lugar": "Casa Suiza",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/federico-pesci-empescinados",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/federico-pesci-empescinados-578194-rec.jpg"
-  },
-  {
-    "titulo": "Los Bidú",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Casa Suiza",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/los-bidu",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/los-bidu-571508-rec.jpg"
   },
   {
     "titulo": "UN FUEGO PARA IORIO 🔥",
@@ -158,15 +128,5 @@
     "url": "https://www.passline.com/eventos/la-navidad-de-baccarat",
     "fuente": "passline",
     "imagen": "https://www.passline.com/imagenes/eventos/la-navidad-de-baccarat-579773-rec.jpg"
-  },
-  {
-    "titulo": "LA MANCHA DE ROLANDO EN LA PLATA",
-    "fecha": "2026-11-28 21:00:00",
-    "lugar": "Teatro Rene Favaloro",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/la-mancha-de-rolando-en-la-plata",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/la-mancha-de-rolando-en-la-plata-566769-rec.jpg"
   }
 ]

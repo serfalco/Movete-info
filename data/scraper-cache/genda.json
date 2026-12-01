@@ -1,195 +1,5 @@
 [
   {
-    "titulo": "La escuela de Guglubú - Ciclo de muestras",
-    "fecha": "2026-11-29 16:00:00",
-    "lugar": "Centro Cultural y Teatro La Alborada",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/la-escuela-de-guglubu-ciclo-de-muestras-centro-cultural-y-teatro-la-alborada-20261126210301",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126210302.jpg"
-  },
-  {
-    "titulo": "Camerata Académica",
-    "fecha": "2026-11-29 17:00:00",
-    "lugar": "Teatro Argentino - Centro Provincial de las Artes",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/camerata-academica-teatro-argentino-centro-provincial-de-las-artes-20261125110504",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261125110505.jpg"
-  },
-  {
-    "titulo": "Aquí y allá - Dir. Jean-Luc Godard, Jean-Pierre Gorin, Anne-Marie Miéville, Groupe Dziga Vertov",
-    "fecha": "2026-11-29 17:00:00",
-    "lugar": "Cine Club Proyecciones Terrestres",
-    "direccion": "",
-    "categoria": "cine",
-    "url": "https://agendalaplata.ar/evento/aqui-y-alla-dir-jean-luc-godard-jean-pierre-gorin-anne-marie-mieville-groupe-dziga-vertov-cine-club-proyecciones-terrestres-20261125105850",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261125105851.jpg"
-  },
-  {
-    "titulo": "Cine Multaqa",
-    "fecha": "2026-11-29 17:00:00",
-    "lugar": "Espacio Beirut",
-    "direccion": "",
-    "categoria": "cine",
-    "url": "https://agendalaplata.ar/evento/cine-multaqa-espacio-beirut-20261115120707",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261115120708.jpg"
-  },
-  {
-    "titulo": "El lago de los cisnes",
-    "fecha": "2026-11-29 18:00:00",
-    "lugar": "Teatro Argentino - Centro Provincial de las Artes",
-    "direccion": "",
-    "categoria": "danza",
-    "url": "https://agendalaplata.ar/evento/el-lago-de-los-cisnes-teatro-argentino-centro-provincial-de-las-artes-20261105084134",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261105084135.jpg"
-  },
-  {
-    "titulo": "7 mujeres - Ciclo de muestras",
-    "fecha": "2026-11-29 18:30:00",
-    "lugar": "Centro Cultural y Teatro La Alborada",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/7-mujeres-ciclo-de-muestras-centro-cultural-y-teatro-la-alborada-20261126210658",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126210659.jpg"
-  },
-  {
-    "titulo": "Estado de crisis VI - Docentes",
-    "fecha": "2026-11-29 19:30:00",
-    "lugar": "Teatro Espacio 44",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/estado-de-crisis-vi-docentes-teatro-espacio-44-20261126205455",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126205456.jpg"
-  },
-  {
-    "titulo": "Concierto Homenaje - 10 años del Coro Neshamá",
-    "fecha": "2026-11-29 19:30:00",
-    "lugar": "Max Nordau",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/concierto-homenaje-10-anos-del-coro-neshama-max-nordau-20261129164149",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261129164150.jpg"
-  },
-  {
-    "titulo": "Poema criollo",
-    "fecha": "2026-11-29 19:30:00",
-    "lugar": "La Lechuza Teatro",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/poema-criollo-la-lechuza-teatro-20261115105338",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261115105339.jpg"
-  },
-  {
-    "titulo": "Las del lirio",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Teatro Red Pido Gancho",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/las-del-lirio-teatro-red-pido-gancho-20261126113421",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126113422.jpg"
-  },
-  {
-    "titulo": "Nos vemos a la salida - Trama",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Telón Negro",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/nos-vemos-a-la-salida-trama-telon-negro-20261128160424",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128160425.jpg"
-  },
-  {
-    "titulo": "Narices negras",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/narices-negras-viejo-almacen-el-obrero-cantina-del-obrero-20261121090353",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261121090354.jpg"
-  },
-  {
-    "titulo": "Fábrica de chicas",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Escenario 40",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/fabrica-de-chicas-escenario-40-20261015204345",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261015204346.jpg"
-  },
-  {
-    "titulo": "Otra estúpida razón para no morir (en otoño)",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "Teatro Abierto",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/otra-estupida-razon-para-no-morir-en-otono-teatro-abierto-20261111151204",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261111151205.jpg"
-  },
-  {
-    "titulo": "Modelo vivo muerto",
-    "fecha": "2026-11-29 20:30:00",
-    "lugar": "Teatro y Museo Coliseo Podestá",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/modelo-vivo-muerto-teatro-y-museo-coliseo-podesta-20260815134813",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20260815134814.jpg"
-  },
-  {
-    "titulo": "Miracolosa",
-    "fecha": "2026-11-29 20:30:00",
-    "lugar": "Teatro El Escape",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/miracolosa-teatro-el-escape-20261126162319",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126162320.jpg"
-  },
-  {
-    "titulo": "Familia de Secretos - Ciclo de Muestras",
-    "fecha": "2026-11-29 20:30:00",
-    "lugar": "Centro Cultural y Teatro La Alborada",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/familia-de-secretos-ciclo-de-muestras-centro-cultural-y-teatro-la-alborada-20261126210447",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126210448.jpg"
-  },
-  {
-    "titulo": "La muerte del ego - Dir. Tomás Lipgot",
-    "fecha": "2026-11-29 21:00:00",
-    "lugar": "Cine Club Proyecciones Terrestres",
-    "direccion": "",
-    "categoria": "cine",
-    "url": "https://agendalaplata.ar/evento/la-muerte-del-ego-dir-tomas-lipgot-cine-club-proyecciones-terrestres-20261116203220",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261116203221.jpg"
-  },
-  {
-    "titulo": "Laberinto Podestá, el último aplauso",
-    "fecha": "2026-11-30 20:00:00",
-    "lugar": "Teatro y Museo Coliseo Podestá",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/laberinto-podesta-el-ultimo-aplauso-teatro-y-museo-coliseo-podesta-20261125111158",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261125111159.jpg"
-  },
-  {
     "titulo": "Fernando Cabrera y Hugo Fattoruso",
     "fecha": "2026-12-01 20:00:00",
     "lugar": "Casa Metro",
@@ -198,6 +8,16 @@
     "url": "https://agendalaplata.ar/evento/fernando-cabrera-y-hugo-fattoruso-casa-metro-20260830163635",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20260830163636.jpg"
+  },
+  {
+    "titulo": "Ciclo de cine italiano",
+    "fecha": "2026-12-02 17:30:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "cine",
+    "url": "https://agendalaplata.ar/evento/ciclo-de-cine-italiano-teatro-bar-cultural-la-ferreteria-20261129195635",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129195636.jpg"
   },
   {
     "titulo": "Desde el río hasta el mar",
@@ -218,6 +38,16 @@
     "url": "https://agendalaplata.ar/evento/la-reina-el-otro-lado-1994-la-eterna-lucha-del-bien-contra-el-mal-el-visitante-1995-cine-club-proyecciones-terrestres-20261128114327",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
+  },
+  {
+    "titulo": "Postales de Iorio en La Plata",
+    "fecha": "2026-12-03 20:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/postales-de-iorio-en-la-plata-casa-suiza-20261130095123",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130095124.jpg"
   },
   {
     "titulo": "Estoy bien, gracias - An tumburús",
@@ -340,14 +170,24 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261115111244.jpg"
   },
   {
-    "titulo": "La Fiaca",
+    "titulo": "Viernes de jazz en la compos",
     "fecha": "2026-12-04 21:00:00",
-    "lugar": "Teatro El Escape",
+    "lugar": "La Compostera",
     "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/la-fiaca-teatro-el-escape-20261126162436",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compos-la-compostera-20261130003927",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126162437.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261130003928.jpg"
+  },
+  {
+    "titulo": "La Fiestone: Nada Mal + Los Burritos",
+    "fecha": "2026-12-04 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/la-fiestone-nada-mal-los-burritos-casa-suiza-20261130095848",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130095849.jpg"
   },
   {
     "titulo": "Fran Cos",
@@ -358,6 +198,16 @@
     "url": "https://agendalaplata.ar/evento/fran-cos-teatro-bar-cultural-la-ferreteria-20261125110219",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261125110220.jpg"
+  },
+  {
+    "titulo": "La Fiaca",
+    "fecha": "2026-12-04 21:00:00",
+    "lugar": "Teatro El Escape",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/la-fiaca-teatro-el-escape-20261126162436",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261126162437.jpg"
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
@@ -378,6 +228,16 @@
     "url": "https://agendalaplata.ar/evento/la-cantante-calva-la-merceria-teatro-20261123142907",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261123142908.jpg"
+  },
+  {
+    "titulo": "Manu Elle + La estupidez humana + Yararaki",
+    "fecha": "2026-12-04 23:55:00",
+    "lugar": "Casa Unclan",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/manu-elle-la-estupidez-humana-yararaki-casa-unclan-20261130103337",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130103338.jpg"
   },
   {
     "titulo": "Encuentro de la comunidad platense - Acto político",
@@ -430,16 +290,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261129164321.jpg"
   },
   {
-    "titulo": "1° Slam de La Cruzada Poética",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Pampa Cultural",
-    "direccion": "",
-    "categoria": "charlas",
-    "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
-  },
-  {
     "titulo": "Inéditas Colección",
     "fecha": "2026-12-05 20:00:00",
     "lugar": "Lázuli",
@@ -450,6 +300,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
   },
   {
+    "titulo": "1° Slam de La Cruzada Poética",
+    "fecha": "2026-12-05 20:00:00",
+    "lugar": "Pampa Cultural",
+    "direccion": "",
+    "categoria": "charlas",
+    "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
+  },
+  {
     "titulo": "Chicago: Jazz tras las rejas",
     "fecha": "2026-12-05 20:30:00",
     "lugar": "Sala 420",
@@ -458,6 +318,16 @@
     "url": "https://agendalaplata.ar/evento/chicago-jazz-tras-las-rejas-sala-420-20260913160556",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20260913160557.jpg"
+  },
+  {
+    "titulo": "Chachacha 3.0",
+    "fecha": "2026-12-05 20:30:00",
+    "lugar": "Teatro La Nonna",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/chachacha-3-0-teatro-la-nonna-20261129190629",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129190630.jpg"
   },
   {
     "titulo": "Luz Gaggi",
@@ -500,6 +370,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128160712.jpg"
   },
   {
+    "titulo": "Señoras bien + Psycouachas + TVT",
+    "fecha": "2026-12-06 20:00:00",
+    "lugar": "Casa Unclan",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/senoras-bien-psycouachas-tvt-casa-unclan-20261130102325",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130102326.jpg"
+  },
+  {
     "titulo": "Noche de tango y jazz",
     "fecha": "2026-12-06 20:30:00",
     "lugar": "Sala 420",
@@ -508,6 +388,16 @@
     "url": "https://agendalaplata.ar/evento/noche-de-tango-y-jazz-sala-420-20261126204617",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126204618.jpg"
+  },
+  {
+    "titulo": "The Shouts",
+    "fecha": "2026-12-06 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/the-shouts-casa-suiza-20261130100241",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130100242.jpg"
   },
   {
     "titulo": "Cabezones + Homoelectric",
@@ -528,6 +418,26 @@
     "url": "https://agendalaplata.ar/evento/la-traketon-guajira-bar-20261126134017",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126134018.jpg"
+  },
+  {
+    "titulo": "La Manzana Cromática Protoplasmática",
+    "fecha": "2026-12-07 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/la-manzana-cromatica-protoplasmatica-casa-suiza-20261129191142",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129191143.jpg"
+  },
+  {
+    "titulo": "Esquina libertad + Los invisibles",
+    "fecha": "2026-12-07 21:00:00",
+    "lugar": "Teatro René Favaloro",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/esquina-libertad-los-invisibles-teatro-rene-favaloro-20261130103840",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130103841.jpg"
   },
   {
     "titulo": "Agas y la Comitiva - ChicoBruja",
@@ -560,6 +470,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128142300.jpg"
   },
   {
+    "titulo": "Anima duna + Cienaga + Las arpias + Supercrisis",
+    "fecha": "2026-12-10 20:00:00",
+    "lugar": "Casa Unclan",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/anima-duna-cienaga-las-arpias-supercrisis-casa-unclan-20261130103115",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130103116.jpg"
+  },
+  {
     "titulo": "Manual",
     "fecha": "2026-12-10 21:00:00",
     "lugar": "Dynamo Teatro",
@@ -590,16 +510,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261021131701.jpg"
   },
   {
-    "titulo": "El majebri - Noche de reggae música",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Guajira Bar",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
-  },
-  {
     "titulo": "Yunta de bueyes",
     "fecha": "2026-12-11 21:00:00",
     "lugar": "Teatro Abierto",
@@ -610,6 +520,26 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128140129.jpg"
   },
   {
+    "titulo": "Corazones x Patanes - Patanes x Corazones",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/corazones-x-patanes-patanes-x-corazones-casa-suiza-20261130095734",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130095735.jpg"
+  },
+  {
+    "titulo": "Attitude - tributo a Guns n' Roses",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Teatro Opera",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/attitude-tributo-a-guns-n-roses-teatro-opera-20261130100523",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg"
+  },
+  {
     "titulo": "Insignificante: el peso de lo que no se ve",
     "fecha": "2026-12-11 21:00:00",
     "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
@@ -618,6 +548,16 @@
     "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-viejo-almacen-el-obrero-cantina-del-obrero-20261124155823",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261124155824.jpg"
+  },
+  {
+    "titulo": "El majebri - Noche de reggae música",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Guajira Bar",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
@@ -668,6 +608,16 @@
     "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
+  },
+  {
+    "titulo": "Delirio + Los Aspirantes",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/delirio-los-aspirantes-casa-suiza-20261129191255",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129191256.jpg"
   },
   {
     "titulo": "La Matilde cumple 6 años - Cumbia",
@@ -750,6 +700,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261123011730.jpg"
   },
   {
+    "titulo": "Nostalgia fest vol.1 -> Prediccion + Villanueva + Etilica",
+    "fecha": "2026-12-19 20:00:00",
+    "lugar": "Casa Unclan",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/nostalgia-fest-vol-1-prediccion-villanueva-etilica-casa-unclan-20261130102638",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130102639.jpg"
+  },
+  {
     "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
     "fecha": "2026-12-19 21:00:00",
     "lugar": "Dynamo Teatro",
@@ -758,6 +718,16 @@
     "url": "https://agendalaplata.ar/evento/300-milimetros-una-ciudad-bajo-el-agua-dynamo-teatro-20261128141725",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261128141726.jpg"
+  },
+  {
+    "titulo": "La navidad de Baccarat",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/la-navidad-de-baccarat-casa-suiza-20261130095529",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130095530.jpg"
   },
   {
     "titulo": "Fecha Desastrosa Vol. 2",

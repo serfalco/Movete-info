@@ -40,22 +40,12 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/68/000321168.jpg"
   },
   {
-    "titulo": "Fábrica de chicas",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas88170-fabrica-de-chicas?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/05/000322605.jpg"
-  },
-  {
     "titulo": "1999 pequeño testamento apócrifo",
     "fecha": "2026-12-19 21:00:00",
     "lugar": "SALA 420",
     "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
     "categoria": "teatro",
-    "url": "https://www.alternativateatral.com.ar/obra89345-1999-pequeno-testamento-apocrifo",
+    "url": "https://publico.alternativateatral.com/entradas89345-1999-pequeno-testamento-apocrifo?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/07/000321107.jpg"
   },
@@ -120,16 +110,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000313361.jpg"
   },
   {
-    "titulo": "Narices negras",
-    "fecha": "2026-11-29 20:00:00",
-    "lugar": "CENTRO CULTURAL VIEJO ALMACEN EL OBRERO",
-    "direccion": "Av 13 1900 esquina 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas101293-narices-negras?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/40/000324040.jpg"
-  },
-  {
     "titulo": "El cielo en una habitación",
     "fecha": "2026-12-12 20:30:00",
     "lugar": "ESPACIO 44",
@@ -151,7 +131,7 @@
   },
   {
     "titulo": "Otra estúpida razón para no morir (en otoño)",
-    "fecha": "2026-11-29 20:00:00",
+    "fecha": "2026-12-08 20:00:00",
     "lugar": "TEATRO ABIERTO",
     "direccion": "38 e/ 20 y 21 n 1263, La Plata",
     "categoria": "teatro",
@@ -161,7 +141,7 @@
   },
   {
     "titulo": "La visita",
-    "fecha": "2026-11-29 19:30:00",
+    "fecha": "2026-12-13 19:30:00",
     "lugar": "CASA PARTICULAR",
     "direccion": "Calle 27 N° 1672, entre 66 y 67, La Plata",
     "categoria": "teatro",
@@ -178,16 +158,6 @@
     "url": "https://publico.alternativateatral.com/entradas103852-frutilla?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/79/000323579.jpg"
-  },
-  {
-    "titulo": "Miracolosa",
-    "fecha": "2026-11-29 20:30:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104015-miracolosa?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/62/000323762.jpg"
   },
   {
     "titulo": "Altares paganos",
@@ -218,16 +188,6 @@
     "url": "https://publico.alternativateatral.com/entradas104224-insignificante-el-peso-de-lo-que-no-se-ve?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/58/000324858.jpg"
-  },
-  {
-    "titulo": "Estado de crisis VI - Docentes",
-    "fecha": "2026-11-29 19:30:00",
-    "lugar": "ESPACIO 44",
-    "direccion": "Av. 44 N° 496 entre 4 y 5, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104242-estado-de-crisis-vi-docentes?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/50/000324550.jpg"
   },
   {
     "titulo": "Teatro Oscuridad Extrema: Un hombre singular",
@@ -338,16 +298,6 @@
     "url": "https://publico.alternativateatral.com/entradas104447-el-guionista-no-aparece-en-la-foto?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/41/000324541.jpg"
-  },
-  {
-    "titulo": "El lago de los cisnes",
-    "fecha": "2026-11-29 18:00:00",
-    "lugar": "CENTRO PROVINCIAL DE LAS ARTES TEATRO ARGENTINO",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "teatro",
-    "url": "https://www.alternativateatral.com.ar/obra104527-el-lago-de-los-cisnes",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/37/000324737.jpg"
   },
   {
     "titulo": "Noche de Tipica y Jazz",
