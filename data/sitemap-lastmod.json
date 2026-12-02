@@ -52,8 +52,8 @@
 "huella": "f5e7c898d66d69e7"
 },
 "/en-vivo/": {
-"fecha": "2026-12-01",
-"huella": "798468eb29d703fe"
+"fecha": "2026-12-02",
+"huella": "3ce25bc5f2028e3c"
 },
 "/en-vivo/2026-10-29/": {
 "fecha": "2026-10-29",
@@ -76,32 +76,28 @@
 "huella": "a97a16cb24be18cb"
 },
 "/en-vivo/2026-12-03/": {
-"fecha": "2026-12-03",
-"huella": "372166402c04367a"
+"fecha": "2026-12-02",
+"huella": "33cf4bcaf441b3c7"
 },
 "/en-vivo/archivo/": {
-"fecha": "2026-12-01",
-"huella": "5b73fa2df6afab30"
+"fecha": "2026-12-02",
+"huella": "7edb6264cf2980d4"
 },
 "/en-vivo/fiestas/": {
 "fecha": "2026-12-01",
 "huella": "31a04a92b698d6f3"
 },
 "/en-vivo/fin-de-semana/": {
-"fecha": "2026-12-01",
-"huella": "96e811d15da2e62e"
+"fecha": "2026-12-02",
+"huella": "5b3dea650989632a"
 },
 "/en-vivo/hoy/": {
-"fecha": "2026-12-01",
-"huella": "f86ef7e73ff6b46a"
+"fecha": "2026-12-02",
+"huella": "3fcd1e476c38f0f2"
 },
 "/en-vivo/lo-que-se-viene/": {
 "fecha": "2026-12-01",
 "huella": "81b5cd143d76a76b"
-},
-"/en-vivo/musica/": {
-"fecha": "2026-12-01",
-"huella": "fe6f60238c9a1412"
 },
 "/en-vivo/obra/1-slam-de-la-cruzada-poetica/": {
 "fecha": "2026-11-29",
@@ -1259,6 +1255,10 @@
 "fecha": "2026-11-24",
 "huella": "9cab46ed1e6b77fb"
 },
+"/en-vivo/obra/encuentro-coral-grupo-vocal-de-camara-coro-de-magdalena-y-coro-del-hos/": {
+"fecha": "2026-12-02",
+"huella": "cc828a890741f883"
+},
 "/en-vivo/obra/encuentro-de-bibliotecas-populares-2026/": {
 "fecha": "2026-11-24",
 "huella": "b3902e0009a93113"
@@ -1520,8 +1520,8 @@
 "huella": "b9e03b86d29329b5"
 },
 "/en-vivo/obra/fernando-cabrera-y-hugo-fattoruso/": {
-"fecha": "2026-11-24",
-"huella": "3778fbaeb474be64"
+"fecha": "2026-12-02",
+"huella": "7de3f6131fa27fa3"
 },
 "/en-vivo/obra/festejamos-el-dia-de-la-lealtad/": {
 "fecha": "2026-11-24",
@@ -2567,9 +2567,13 @@
 "fecha": "2026-11-24",
 "huella": "012a12fa392ea230"
 },
+"/en-vivo/obra/maybe-teatro/": {
+"fecha": "2026-12-02",
+"huella": "b3cd0ac93179cbd3"
+},
 "/en-vivo/obra/maybe/": {
-"fecha": "2026-11-25",
-"huella": "e23d4dd110f782a1"
+"fecha": "2026-12-02",
+"huella": "7e947267f0d19e42"
 },
 "/en-vivo/obra/meet-up-de-game-devs/": {
 "fecha": "2026-11-24",
@@ -3872,8 +3876,8 @@
 "huella": "aee0bff1d12a6e8e"
 },
 "/en-vivo/sala/area-chica/": {
-"fecha": "2026-11-29",
-"huella": "2c394656ba2dc7c5"
+"fecha": "2026-12-02",
+"huella": "ed8dc871faafe148"
 },
 "/en-vivo/sala/azulunala/": {
 "fecha": "2026-11-24",
@@ -3892,8 +3896,8 @@
 "huella": "f0351a653b5da0b1"
 },
 "/en-vivo/sala/casa-metro/": {
-"fecha": "2026-11-29",
-"huella": "ded186cd9d2f399c"
+"fecha": "2026-12-02",
+"huella": "0e2050693cfa423c"
 },
 "/en-vivo/sala/casa-pulsar/": {
 "fecha": "2026-11-24",

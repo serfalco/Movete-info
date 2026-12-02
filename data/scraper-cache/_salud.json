@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-01",
-  "total": 146,
+  "fecha": "2026-12-02",
+  "total": 147,
   "por_fuente": {
-    "genda": 77,
+    "genda": 78,
     "livepass": 19,
     "alternativa": 37,
     "teatro_metro": 4,
@@ -19,8 +19,8 @@
     "livepass": "ok",
     "alternativa": "ok",
     "teatro_metro": "ok",
-    "coliseo": "ok",
-    "opera": "ok",
+    "coliseo": "cache",
+    "opera": "cache",
     "plateauno": "ok",
     "passline": "ok",
     "teatrocerca": "ok",

@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Fernando Cabrera y Hugo Fattoruso",
-    "fecha": "2026-12-01 20:00:00",
-    "lugar": "Casa Metro",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/fernando-cabrera-y-hugo-fattoruso-casa-metro-20260830163635",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20260830163636.jpg"
-  },
-  {
     "titulo": "Ciclo de cine italiano",
     "fecha": "2026-12-02 17:30:00",
     "lugar": "Teatro Bar Cultural La Ferretería",
@@ -30,16 +20,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261126122212.jpg"
   },
   {
-    "titulo": "“La reina” (El otro lado, 1994) + “La eterna lucha del bien contra el mal” (El visitante, 1995)",
-    "fecha": "2026-12-03 20:00:00",
-    "lugar": "Cine Club Proyecciones Terrestres",
-    "direccion": "",
-    "categoria": "cine",
-    "url": "https://agendalaplata.ar/evento/la-reina-el-otro-lado-1994-la-eterna-lucha-del-bien-contra-el-mal-el-visitante-1995-cine-club-proyecciones-terrestres-20261128114327",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
-  },
-  {
     "titulo": "Postales de Iorio en La Plata",
     "fecha": "2026-12-03 20:00:00",
     "lugar": "Casa Suiza",
@@ -50,14 +30,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130095124.jpg"
   },
   {
-    "titulo": "Estoy bien, gracias - An tumburús",
-    "fecha": "2026-12-03 21:00:00",
-    "lugar": "Casa Metro",
+    "titulo": "“La reina” (El otro lado, 1994) + “La eterna lucha del bien contra el mal” (El visitante, 1995)",
+    "fecha": "2026-12-03 20:00:00",
+    "lugar": "Cine Club Proyecciones Terrestres",
     "direccion": "",
-    "categoria": "stand-up",
-    "url": "https://agendalaplata.ar/evento/estoy-bien-gracias-an-tumburus-casa-metro-20261129164553",
+    "categoria": "cine",
+    "url": "https://agendalaplata.ar/evento/la-reina-el-otro-lado-1994-la-eterna-lucha-del-bien-contra-el-mal-el-visitante-1995-cine-club-proyecciones-terrestres-20261128114327",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261129164554.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
   },
   {
     "titulo": "Caryl Chessman: El Asesino de la Luz Roja",
@@ -68,6 +48,16 @@
     "url": "https://agendalaplata.ar/evento/caryl-chessman-el-asesino-de-la-luz-roja-dynamo-teatro-20261128141820",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261128141821.jpg"
+  },
+  {
+    "titulo": "Estoy bien, gracias - An tumburús",
+    "fecha": "2026-12-03 21:00:00",
+    "lugar": "Casa Metro",
+    "direccion": "",
+    "categoria": "stand-up",
+    "url": "https://agendalaplata.ar/evento/estoy-bien-gracias-an-tumburus-casa-metro-20261129164553",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129164554.jpg"
   },
   {
     "titulo": "500 días con ella - Dir. Marc Webb",
@@ -170,16 +160,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261115111244.jpg"
   },
   {
-    "titulo": "Viernes de jazz en la compos",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "La Compostera",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compos-la-compostera-20261130003927",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261130003928.jpg"
-  },
-  {
     "titulo": "La Fiestone: Nada Mal + Los Burritos",
     "fecha": "2026-12-04 21:00:00",
     "lugar": "Casa Suiza",
@@ -188,6 +168,16 @@
     "url": "https://agendalaplata.ar/evento/la-fiestone-nada-mal-los-burritos-casa-suiza-20261130095848",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261130095849.jpg"
+  },
+  {
+    "titulo": "Viernes de jazz en la compos",
+    "fecha": "2026-12-04 21:00:00",
+    "lugar": "La Compostera",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compos-la-compostera-20261130003927",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261130003928.jpg"
   },
   {
     "titulo": "Fran Cos",
@@ -280,6 +270,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20260705134638.jpg"
   },
   {
+    "titulo": "1° Slam de La Cruzada Poética",
+    "fecha": "2026-12-05 20:00:00",
+    "lugar": "Pampa Cultural",
+    "direccion": "",
+    "categoria": "charlas",
+    "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
+  },
+  {
     "titulo": "Invisible - Juan Solá",
     "fecha": "2026-12-05 20:00:00",
     "lugar": "Casa Metro",
@@ -298,16 +298,6 @@
     "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
-  },
-  {
-    "titulo": "1° Slam de La Cruzada Poética",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Pampa Cultural",
-    "direccion": "",
-    "categoria": "charlas",
-    "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
   },
   {
     "titulo": "Chicago: Jazz tras las rejas",
@@ -388,6 +378,16 @@
     "url": "https://agendalaplata.ar/evento/noche-de-tango-y-jazz-sala-420-20261126204617",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126204618.jpg"
+  },
+  {
+    "titulo": "Maybe - Teatro",
+    "fecha": "2026-12-06 20:30:00",
+    "lugar": "Área Chica",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/maybe-teatro-area-chica-20261201155842",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201155843.jpg"
   },
   {
     "titulo": "The Shouts",
@@ -540,16 +540,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg"
   },
   {
-    "titulo": "Insignificante: el peso de lo que no se ve",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-viejo-almacen-el-obrero-cantina-del-obrero-20261124155823",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261124155824.jpg"
-  },
-  {
     "titulo": "El majebri - Noche de reggae música",
     "fecha": "2026-12-11 21:00:00",
     "lugar": "Guajira Bar",
@@ -558,6 +548,16 @@
     "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
+  },
+  {
+    "titulo": "Insignificante: el peso de lo que no se ve",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-viejo-almacen-el-obrero-cantina-del-obrero-20261124155823",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261124155824.jpg"
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
@@ -600,16 +600,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20260407182345.jpg"
   },
   {
-    "titulo": "Trío Magnolia",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "La Mercería Teatro",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
-  },
-  {
     "titulo": "Delirio + Los Aspirantes",
     "fecha": "2026-12-12 21:00:00",
     "lugar": "Casa Suiza",
@@ -618,6 +608,16 @@
     "url": "https://agendalaplata.ar/evento/delirio-los-aspirantes-casa-suiza-20261129191255",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261129191256.jpg"
+  },
+  {
+    "titulo": "Trío Magnolia",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "La Mercería Teatro",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
   },
   {
     "titulo": "La Matilde cumple 6 años - Cumbia",
@@ -668,6 +668,16 @@
     "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-teatro-espacio-44-20261124160159",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261124160200.jpg"
+  },
+  {
+    "titulo": "Maybe - Teatro",
+    "fecha": "2026-12-13 20:30:00",
+    "lugar": "Área Chica",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/maybe-teatro-area-chica-20261201155842",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201155843.jpg"
   },
   {
     "titulo": "Festejo 5 años de Llagas",
