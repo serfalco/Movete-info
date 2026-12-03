@@ -18,8 +18,9 @@ name: Publicar semanal
 # espera a la primera (concurrency) y regenera lo mismo.
 
 on:
-  schedule:
-    - cron: "30 3 * * 4"
+  # Sin cron propio desde el 03/12/2026: lo dispara a horario el Worker
+  # movete-horarios de Cloudflare. Los cron de GitHub llegaban con horas de
+  # atraso y causaron corridas repetidas (rojo, posts duplicados).
   workflow_dispatch:
 
 permissions:

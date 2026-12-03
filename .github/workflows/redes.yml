@@ -15,11 +15,9 @@ name: Publicar en redes
 # publicado.json y no se repite.
 
 on:
-  schedule:
-    # 08:43 Argentina (11:43 UTC)
-    - cron: "43 11 * * *"
-    # 18:43 Argentina: segunda pasada por si a la mañana la edicion no estaba.
-    - cron: "43 21 * * *"
+  # Sin cron propio desde el 03/12/2026: lo dispara a horario el Worker
+  # movete-horarios de Cloudflare. Los cron de GitHub llegaban con horas de
+  # atraso y causaron corridas repetidas (rojo, posts duplicados).
   workflow_dispatch:
 
 permissions:

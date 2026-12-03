@@ -5,8 +5,9 @@ name: Publicar Cine
 # movete-horarios lo dispara a horario; el cron queda de respaldo.
 
 on:
-  schedule:
-    - cron: "0 13 * * 4"
+  # Sin cron propio desde el 03/12/2026: lo dispara a horario el Worker
+  # movete-horarios de Cloudflare. Los cron de GitHub llegaban con horas de
+  # atraso y causaron corridas repetidas (rojo, posts duplicados).
   workflow_dispatch:
 
 permissions:
