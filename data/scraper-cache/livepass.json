@@ -50,6 +50,16 @@
     "imagen": ""
   },
   {
+    "titulo": "GUASONES",
+    "fecha": "2027-03-06 21:00:00",
+    "lugar": "Hipódromo de La Plata",
+    "direccion": "Av. 44 y 115, La Plata",
+    "categoria": "musica",
+    "url": "",
+    "fuente": "livepass",
+    "imagen": ""
+  },
+  {
     "precio": 57500,
     "moneda": "ARS",
     "disponibilidad": "disponible",

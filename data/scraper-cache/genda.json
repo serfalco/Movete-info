@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Ciclo de cine italiano",
-    "fecha": "2026-12-02 17:30:00",
-    "lugar": "Teatro Bar Cultural La Ferretería",
-    "direccion": "",
-    "categoria": "cine",
-    "url": "https://agendalaplata.ar/evento/ciclo-de-cine-italiano-teatro-bar-cultural-la-ferreteria-20261129195635",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261129195636.jpg"
-  },
-  {
     "titulo": "Desde el río hasta el mar",
     "fecha": "2026-12-03 18:00:00",
     "lugar": "Esquina América",
@@ -18,16 +8,6 @@
     "url": "https://agendalaplata.ar/evento/desde-el-rio-hasta-el-mar-esquina-america-20261126122211",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126122212.jpg"
-  },
-  {
-    "titulo": "Postales de Iorio en La Plata",
-    "fecha": "2026-12-03 20:00:00",
-    "lugar": "Casa Suiza",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/postales-de-iorio-en-la-plata-casa-suiza-20261130095123",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261130095124.jpg"
   },
   {
     "titulo": "“La reina” (El otro lado, 1994) + “La eterna lucha del bien contra el mal” (El visitante, 1995)",
@@ -40,14 +20,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
   },
   {
-    "titulo": "Caryl Chessman: El Asesino de la Luz Roja",
-    "fecha": "2026-12-03 21:00:00",
-    "lugar": "Dynamo Teatro",
+    "titulo": "Postales de Iorio en La Plata",
+    "fecha": "2026-12-03 20:00:00",
+    "lugar": "Casa Suiza",
     "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/caryl-chessman-el-asesino-de-la-luz-roja-dynamo-teatro-20261128141820",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/postales-de-iorio-en-la-plata-casa-suiza-20261130095123",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128141821.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261130095124.jpg"
   },
   {
     "titulo": "Estoy bien, gracias - An tumburús",
@@ -70,6 +50,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261126104447.jpg"
   },
   {
+    "titulo": "Caryl Chessman: El Asesino de la Luz Roja",
+    "fecha": "2026-12-03 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/caryl-chessman-el-asesino-de-la-luz-roja-dynamo-teatro-20261128141820",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128141821.jpg"
+  },
+  {
     "titulo": "“Uniforme” (El otro lado, 1994) + “Día de cierre” (1993), de Nacho Garassino",
     "fecha": "2026-12-03 22:00:00",
     "lugar": "Cine Club Proyecciones Terrestres",
@@ -88,6 +78,16 @@
     "url": "https://agendalaplata.ar/evento/fanday-de-pokemon-la-culturosa-20261121092438",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261121092439.jpg"
+  },
+  {
+    "titulo": "Se viene un B2B de despachos cerveceros - 1/2 Galón visita Refugio 62",
+    "fecha": "2026-12-04 18:00:00",
+    "lugar": "Refugio 62",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/se-viene-un-b2b-de-despachos-cerveceros-1-2-galon-visita-refugio-62-refugio-62-20261202102306",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202102307.jpg"
   },
   {
     "titulo": "Casanovas (si! la banda de los '80)",
@@ -118,6 +118,16 @@
     "url": "https://agendalaplata.ar/evento/sharman-herrera-la-maga-club-de-arte-20261115110022",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261115110023.jpg"
+  },
+  {
+    "titulo": "Nephila + Cruces púrpura + Fuzz mantra",
+    "fecha": "2026-12-04 20:30:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/nephila-cruces-purpura-fuzz-mantra-teatro-bar-cultural-la-ferreteria-20261202221541",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202221542.jpg"
   },
   {
     "titulo": "Laberinto Borges",
@@ -170,24 +180,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130095849.jpg"
   },
   {
-    "titulo": "Viernes de jazz en la compos",
+    "titulo": "Viernes de jazz en la compostera",
     "fecha": "2026-12-04 21:00:00",
     "lugar": "La Compostera",
     "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compos-la-compostera-20261130003927",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261130003928.jpg"
-  },
-  {
-    "titulo": "Fran Cos",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería",
-    "direccion": "",
     "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/fran-cos-teatro-bar-cultural-la-ferreteria-20261125110219",
+    "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compostera-tercera-noche-de-este-ciclo-de-jazz-y-gastronomia-este-viernes-4-de-diciembre-recibimos-a-lucas-albarracin-quinteto-en-una-noche-con-una-propuesta-mas-intima-y-cercana-musica-de-miles-davis-lucas-albarracin-corneta-juan-ig",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261125110220.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261201173611.jpg"
   },
   {
     "titulo": "La Fiaca",
@@ -250,6 +250,26 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261125110809.jpg"
   },
   {
+    "titulo": "Encuentro para conocer a los autores",
+    "fecha": "2026-12-05 17:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/encuentro-para-conocer-a-los-autores-teatro-bar-cultural-la-ferreteria-20261202221938",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202221939.jpg"
+  },
+  {
+    "titulo": "Inauguración - Dani Tejeda + Mono Izarrualde",
+    "fecha": "2026-12-05 18:00:00",
+    "lugar": "Pajaro Azul Cooperativa Cultural",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/inauguracion-dani-tejeda-mono-izarrualde-pajaro-azul-cooperativa-cultural-20261202104338",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202104339.jpg"
+  },
+  {
     "titulo": "Guerreras golden: una navidad dorada",
     "fecha": "2026-12-05 19:00:00",
     "lugar": "Teatro Metro",
@@ -270,6 +290,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20260705134638.jpg"
   },
   {
+    "titulo": "Inéditas Colección",
+    "fecha": "2026-12-05 20:00:00",
+    "lugar": "Lázuli",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
+  },
+  {
     "titulo": "1° Slam de La Cruzada Poética",
     "fecha": "2026-12-05 20:00:00",
     "lugar": "Pampa Cultural",
@@ -288,16 +318,6 @@
     "url": "https://agendalaplata.ar/evento/invisible-juan-sola-casa-metro-20261129164320",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261129164321.jpg"
-  },
-  {
-    "titulo": "Inéditas Colección",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Lázuli",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
   },
   {
     "titulo": "Chicago: Jazz tras las rejas",
@@ -328,6 +348,26 @@
     "url": "https://agendalaplata.ar/evento/luz-gaggi-teatro-opera-20260921134914",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20260921134915.jpg"
+  },
+  {
+    "titulo": "Triple Trouble + Desvío + La noventosa",
+    "fecha": "2026-12-05 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/triple-trouble-desvio-la-noventosa-teatro-bar-cultural-la-ferreteria-20261202222257",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202222258.jpg"
+  },
+  {
+    "titulo": "HUMORISIMAS",
+    "fecha": "2026-12-05 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
   },
   {
     "titulo": "Cumple de Vicky Sarasola con Munay Nina",
@@ -400,6 +440,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130100242.jpg"
   },
   {
+    "titulo": "Marcianitos verdes",
+    "fecha": "2026-12-06 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/marcianitos-verdes-teatro-bar-cultural-la-ferreteria-20261202222023",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202222024.jpg"
+  },
+  {
     "titulo": "Cabezones + Homoelectric",
     "fecha": "2026-12-06 21:00:00",
     "lugar": "Guajira Bar",
@@ -428,6 +478,16 @@
     "url": "https://agendalaplata.ar/evento/la-manzana-cromatica-protoplasmatica-casa-suiza-20261129191142",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261129191143.jpg"
+  },
+  {
+    "titulo": "Tres gatos locos - Rock nacional",
+    "fecha": "2026-12-07 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/tres-gatos-locos-rock-nacional-teatro-bar-cultural-la-ferreteria-20261202221812",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202221813.jpg"
   },
   {
     "titulo": "Esquina libertad + Los invisibles",
@@ -490,6 +550,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128141632.jpg"
   },
   {
+    "titulo": "F2F - Baez and Saint - Juan Barro - Música, gastronomía y arte",
+    "fecha": "2026-12-11 18:00:00",
+    "lugar": "Teatro Argentino - Centro Provincial de las Artes",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/f2f-baez-and-saint-juan-barro-musica-gastronomia-y-arte-teatro-argentino-centro-provincial-de-las-artes-20261202102854",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202102855.jpg"
+  },
+  {
     "titulo": "Scooby-doo (2002) - Cena temática",
     "fecha": "2026-12-11 20:30:00",
     "lugar": "Pampa Cultural",
@@ -510,14 +580,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261021131701.jpg"
   },
   {
-    "titulo": "Yunta de bueyes",
+    "titulo": "Attitude - tributo a Guns n' Roses",
     "fecha": "2026-12-11 21:00:00",
-    "lugar": "Teatro Abierto",
+    "lugar": "Teatro Opera",
     "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/yunta-de-bueyes-teatro-abierto-20261128140128",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/attitude-tributo-a-guns-n-roses-teatro-opera-20261130100523",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128140129.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg"
   },
   {
     "titulo": "Corazones x Patanes - Patanes x Corazones",
@@ -530,14 +600,24 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130095735.jpg"
   },
   {
-    "titulo": "Attitude - tributo a Guns n' Roses",
+    "titulo": "Insignificante: el peso de lo que no se ve",
     "fecha": "2026-12-11 21:00:00",
-    "lugar": "Teatro Opera",
+    "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
     "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/attitude-tributo-a-guns-n-roses-teatro-opera-20261130100523",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-viejo-almacen-el-obrero-cantina-del-obrero-20261124155823",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261124155824.jpg"
+  },
+  {
+    "titulo": "Yunta de bueyes",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Teatro Abierto",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/yunta-de-bueyes-teatro-abierto-20261128140128",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128140129.jpg"
   },
   {
     "titulo": "El majebri - Noche de reggae música",
@@ -548,16 +628,6 @@
     "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
-  },
-  {
-    "titulo": "Insignificante: el peso de lo que no se ve",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Viejo Almacén el Obrero - Cantina del Obrero",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/insignificante-el-peso-de-lo-que-no-se-ve-viejo-almacen-el-obrero-cantina-del-obrero-20261124155823",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261124155824.jpg"
   },
   {
     "titulo": "Sociedad Platense de Stand Up",
@@ -610,16 +680,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261129191256.jpg"
   },
   {
-    "titulo": "Trío Magnolia",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "La Mercería Teatro",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
-  },
-  {
     "titulo": "La Matilde cumple 6 años - Cumbia",
     "fecha": "2026-12-12 21:00:00",
     "lugar": "Espacio Doble-T",
@@ -630,6 +690,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261125120218.jpg"
   },
   {
+    "titulo": "Trío Magnolia",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "La Mercería Teatro",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
+  },
+  {
     "titulo": "La probation - Coronation",
     "fecha": "2026-12-12 21:00:00",
     "lugar": "Guajira Bar",
@@ -638,6 +708,16 @@
     "url": "https://agendalaplata.ar/evento/la-probation-coronation-guajira-bar-20261126134948",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126134949.jpg"
+  },
+  {
+    "titulo": "HUMORISIMAS",
+    "fecha": "2026-12-12 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
   },
   {
     "titulo": "Torneo de Rompecabezas",
@@ -720,16 +800,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130102639.jpg"
   },
   {
-    "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "",
-    "categoria": "teatro",
-    "url": "https://agendalaplata.ar/evento/300-milimetros-una-ciudad-bajo-el-agua-dynamo-teatro-20261128141725",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128141726.jpg"
-  },
-  {
     "titulo": "La navidad de Baccarat",
     "fecha": "2026-12-19 21:00:00",
     "lugar": "Casa Suiza",
@@ -740,6 +810,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261130095530.jpg"
   },
   {
+    "titulo": "1999 pequeño testamento apócrifo",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Sala 420",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/1999-pequeno-testamento-apocrifo-sala-420-20261202221059",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261202221100.jpg"
+  },
+  {
     "titulo": "Fecha Desastrosa Vol. 2",
     "fecha": "2026-12-19 21:00:00",
     "lugar": "Guajira Bar",
@@ -748,6 +828,26 @@
     "url": "https://agendalaplata.ar/evento/fecha-desastrosa-vol-2-guajira-bar-20261126180913",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126180914.jpg"
+  },
+  {
+    "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/300-milimetros-una-ciudad-bajo-el-agua-dynamo-teatro-20261128141725",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128141726.jpg"
+  },
+  {
+    "titulo": "HUMORISIMAS",
+    "fecha": "2026-12-19 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
   },
   {
     "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
@@ -770,6 +870,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261128140603.jpg"
   },
   {
+    "titulo": "HUMORISIMAS",
+    "fecha": "2026-12-23 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
+  },
+  {
     "titulo": "Alika - puro Reggae Music",
     "fecha": "2026-12-26 21:00:00",
     "lugar": "Guajira Bar",
@@ -778,5 +888,15 @@
     "url": "https://agendalaplata.ar/evento/alika-puro-reggae-music-guajira-bar-20261126181704",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126181705.jpg"
+  },
+  {
+    "titulo": "HUMORISIMAS",
+    "fecha": "2026-12-30 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
   }
 ]
