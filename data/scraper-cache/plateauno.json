@@ -1,12 +1,68 @@
 [
   {
-    "titulo": "GUERRERAS GOLDEN",
-    "fecha": "2026-12-05 19:00:00",
-    "lugar": "Metro",
+    "sinopsis": "Abrecaminos al Sol – Muestra Anual 2026 Abrecaminos al sol presenta su Muestra Anual 2026, una propuesta que reúne danza y teatro en dos noches llenas de talento, expresión y emoción sobre el escenario.",
+    "titulo": "ABRECAMINOS AL SOL 2026",
+    "fecha": "2026-12-12 18:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
     "direccion": "",
-    "categoria": "infantil",
-    "url": "https://www.plateaunotickets.com/obra/10141/guerreras-golden",
+    "categoria": "danza",
+    "url": "https://www.plateaunotickets.com/obra/10111/abrecaminos-al-sol-2026",
     "fuente": "plateauno",
-    "imagen": "https://ventas.plateaunotickets.com/img/obras/3486.jpeg"
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3455.jpeg"
+  },
+  {
+    "sinopsis": "Abrecaminos al Sol – Muestra Anual 2026 Abrecaminos al sol presenta su Muestra Anual 2026, una propuesta que reúne danza y teatro en dos noches llenas de talento, expresión y emoción sobre el escenario.",
+    "titulo": "ABRECAMINOS AL SOL 2026",
+    "fecha": "2026-12-12 20:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://www.plateaunotickets.com/obra/10112/abrecaminos-al-sol-2026",
+    "fuente": "plateauno",
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3455.jpeg"
+  },
+  {
+    "sinopsis": "Abrecaminos al Sol – Muestra Anual 2026 Abrecaminos al sol presenta su Muestra Anual 2026, una propuesta que reúne danza y teatro en dos noches llenas de talento, expresión y emoción sobre el escenario.",
+    "titulo": "ABRECAMINOS AL SOL 2026",
+    "fecha": "2026-12-13 20:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://www.plateaunotickets.com/obra/10113/abrecaminos-al-sol-2026",
+    "fuente": "plateauno",
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3455.jpeg"
+  },
+  {
+    "sinopsis": "Muestra Anual de Canto 2026 Llega al Cine-Teatro Municipal Brandsen la Muestra Anual de Canto, a cargo de la profesora Roxana García.",
+    "titulo": "MUESTRA ANUAL DE CANTO",
+    "fecha": "2026-12-16 21:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
+    "direccion": "",
+    "categoria": "cine",
+    "url": "https://www.plateaunotickets.com/obra/10144/muestra-anual-de-canto",
+    "fuente": "plateauno",
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3488.jpeg"
+  },
+  {
+    "sinopsis": "Kalimba presenta “Instinto Animal” – Primera Gala de Carnaval Kalimba presenta “Instinto Animal”, su primera Gala de Carnaval, una propuesta que invita a disfrutar de la fuerza, el color y la magia del carnaval sobre el escenario.",
+    "titulo": "KALIMBA INSTINTO ANIMAL",
+    "fecha": "2026-12-18 20:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://www.plateaunotickets.com/obra/10166/kalimba-instinto-animal",
+    "fuente": "plateauno",
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3509.jpeg"
+  },
+  {
+    "sinopsis": "Glow Up Dance – Muestra Anual 2025. La Dirección de Cultura invita a disfrutar de la Muestra Anual de Glow Up Dance de San Vicente, un evento donde lxs bailarines desplegarán todo su talento sobre el escenario.",
+    "titulo": "MUESTRA ANUAL GLOW UP 2026",
+    "fecha": "2026-12-19 17:00:00",
+    "lugar": "Brandsen Cine Teatro Munic",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://www.plateaunotickets.com/obra/10073/muestra-anual-glow-up-2026",
+    "fuente": "plateauno",
+    "imagen": "https://ventas.plateaunotickets.com/img/obras/3422.jpeg"
   }
 ]

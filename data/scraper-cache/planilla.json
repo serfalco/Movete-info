@@ -1,95 +1,5 @@
 [
   {
-    "titulo": "Caryl Chessman",
-    "fecha": "2026-12-03 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/caryl-chessman",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-e55572a5950b0b28ce1f4bed.jpg"
-  },
-  {
-    "titulo": "Dan Tumburús: Estoy bien, gracias",
-    "fecha": "2026-12-03 21:00:00",
-    "lugar": "Sala C - Juan Falú - Casa Metro",
-    "direccion": "Calle 4, entre 51 y 53",
-    "categoria": "stand-up",
-    "url": "https://teatrina.com/obras/dan-tumburus-estoy-bien-gracias",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-f344a7c72343ec7a5e286b95.jpg"
-  },
-  {
-    "titulo": "La Banda de Carlitos y Euge Quevedo",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Avenida 44 y 115",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/la-banda-de-carlitos-y-euge-quevedo-c8b1e7",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-a0977453d52458f7431091f9.jpg"
-  },
-  {
-    "titulo": "Casanovas y Norma",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/casanovas-y-norma",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-dfb1814f697b087f0f2cb91b.jpg"
-  },
-  {
-    "titulo": "Viva el ciclo",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "danza",
-    "url": "https://teatrina.com/obras/viva-el-ciclo",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-91f01b56b1c5ca68cac2bf59.jpg"
-  },
-  {
-    "titulo": "Juan Solá: Invisible",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Sala A - Casa Metro",
-    "direccion": "Calle 4, entre 51 y 53",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/juan-sola-invisible",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/800/images/agente-382a54d7e2c8d6d235e91ee5.jpg"
-  },
-  {
-    "titulo": "Música como en casa: Gato Luna",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "Sala A - Casa Metro",
-    "direccion": "Calle 4, entre 51 y 53",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/musica-como-en-casa-gato-luna",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/800/images/agente-c6294b4144adabb1c9db500f.jpg"
-  },
-  {
-    "titulo": "La nona",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "Teatro de la UNLP",
-    "direccion": "Calle 10 1076, entre 54 y 55",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/la-nona",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-4cc2226dc75bec910b227f3a.jpg"
-  },
-  {
-    "titulo": "Serú Girán por Lebón y Aznar",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Avenida 44 y 115",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/seru-giran-por-lebon-y-aznar",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-795bb8aa5dec9be8476fa5e2.jpg"
-  },
-  {
     "titulo": "Diya Al Hilal",
     "fecha": "2026-12-06 20:30:00",
     "lugar": "Doble-T",
@@ -240,16 +150,6 @@
     "imagen": ""
   },
   {
-    "titulo": "La Última Invocación Kenopsica",
-    "fecha": "2026-12-04 20:00:00",
-    "lugar": "La Bicicletería Creación Colectiva",
-    "direccion": "Calle 40 esquina 117",
-    "categoria": "musica",
-    "url": "https://www.casualpass.net/e/la-ultima-invocacion-kenopsica",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "300 milímetros",
     "fecha": "2026-12-18 21:00:00",
     "lugar": "Dynamo Teatro",
@@ -358,15 +258,5 @@
     "url": "https://teatrina.com/obras/el-mato-a-un-policia-motorizado-en-el-hipodromo-de-la-plata",
     "fuente": "planilla",
     "imagen": ""
-  },
-  {
-    "titulo": "Encuentro coral — Grupo Vocal de Cámara, Coro de Magdalena y Coro del Hospital Sbarra",
-    "fecha": "2026-12-04 20:00:00",
-    "lugar": "Salón auditorio de la Escuela de Arte de Berisso",
-    "direccion": "Montevideo y 11",
-    "categoria": "musica",
-    "url": "https://elmundodeberisso.com.ar/2026/11/30/programan-encuentro-coral-en-la-escuela-de-arte/",
-    "fuente": "planilla",
-    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/11/GVC.webp"
   }
 ]

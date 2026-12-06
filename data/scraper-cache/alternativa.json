@@ -20,8 +20,18 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/46/000295746.jpg"
   },
   {
+    "titulo": "Empoederadas",
+    "fecha": "2026-12-26 21:30:00",
+    "lugar": "ESCENARIO-40",
+    "direccion": "Calle 40 #1180, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas84037-empoederadas?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000316061.jpg"
+  },
+  {
     "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-04 21:30:00",
+    "fecha": "2026-12-11 21:30:00",
     "lugar": "TRES EMPANADAS COMEDIA",
     "direccion": "Calle 43 N°1349, La Plata",
     "categoria": "stand-up",
@@ -50,6 +60,26 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/07/000321107.jpg"
   },
   {
+    "titulo": "Experiencia Dalia Gutmann",
+    "fecha": "2027-05-08 21:00:00",
+    "lugar": "TEATRO MUNICIPAL COLISEO PODESTÁ",
+    "direccion": "Calle 10 Nº 733, e/ 46 y 47, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.daliagutmann.com.ar/",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/09/000310109.jpg"
+  },
+  {
+    "titulo": "Monstruos",
+    "fecha": "2026-12-27 20:00:00",
+    "lugar": "ESCENARIO-40",
+    "direccion": "Calle 40 #1180, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas95391-monstruos?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/55/000325655.jpg"
+  },
+  {
     "titulo": "Vacío",
     "fecha": "2026-12-12 22:00:00",
     "lugar": "ÁREA CHICA",
@@ -70,14 +100,24 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
   },
   {
-    "titulo": "La cantante calva",
-    "fecha": "2026-12-04 22:00:00",
-    "lugar": "LA MERCERIA TEATRO",
-    "direccion": "Calle 1 Nº 210, La Plata",
+    "titulo": "Sweet Lovers",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "EL MEDIO ALJIBE",
+    "direccion": "11 e/66 y 67, La Plata",
     "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas97717-la-cantante-calva?o=6",
+    "url": "https://publico.alternativateatral.com/entradas97404-sweet-lovers?o=6",
     "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/91/000323791.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
+  },
+  {
+    "titulo": "Luces en el espejo",
+    "fecha": "2026-12-26 19:00:00",
+    "lugar": "ESCENARIO-40",
+    "direccion": "Calle 40 #1180, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas97467-luces-en-el-espejo?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/58/000325658.jpg"
   },
   {
     "titulo": "Yunta de bueyes",
@@ -100,16 +140,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000312233.jpg"
   },
   {
-    "titulo": "Laberinto Borges",
-    "fecha": "2026-12-04 20:30:00",
-    "lugar": "ESPACIO 44",
-    "direccion": "Av. 44 N° 496 entre 4 y 5, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas100577-laberinto-borges?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000313361.jpg"
-  },
-  {
     "titulo": "El cielo en una habitación",
     "fecha": "2026-12-12 20:30:00",
     "lugar": "ESPACIO 44",
@@ -130,22 +160,12 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/20/000325020.jpg"
   },
   {
-    "titulo": "La fiaca",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas103581-la-fiaca?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/34/000324034.jpg"
-  },
-  {
     "titulo": "Otra estúpida razón para no morir (en otoño)",
     "fecha": "2026-12-08 20:00:00",
     "lugar": "TEATRO ABIERTO",
     "direccion": "38 e/ 20 y 21 n 1263, La Plata",
     "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas103620-otra-estupida-razon-para-no-morir-en-otono?o=6",
+    "url": "https://www.alternativateatral.com.ar/obra103620-otra-estupida-razon-para-no-morir-en-otono",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000322600.jpg"
   },
@@ -161,7 +181,7 @@
   },
   {
     "titulo": "Frutilla",
-    "fecha": "2026-12-03 20:30:00",
+    "fecha": "2026-12-06 19:00:00",
     "lugar": "TACEC - TEATRO ARGENTINO CENTRO DE EXPERIMENTACIÓN Y CREACIÓN",
     "direccion": "Av. 51 entre 9 y 10, La Plata",
     "categoria": "teatro",
@@ -201,7 +221,7 @@
   },
   {
     "titulo": "Teatro Oscuridad Extrema: Un hombre singular",
-    "fecha": "2026-12-05 23:00:00",
+    "fecha": "2026-12-06 22:00:00",
     "lugar": "CENTRO CULTURAL ESTACION PROVINCIAL",
     "direccion": "Calle 17 y 71, La Plata",
     "categoria": "teatro",
@@ -277,7 +297,7 @@
     "categoria": "teatro",
     "url": "https://publico.alternativateatral.com/entradas104443-muestras-4?o=6",
     "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/40/000324540.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000325633.jpg"
   },
   {
     "titulo": "Muestras 5",
@@ -287,7 +307,7 @@
     "categoria": "teatro",
     "url": "https://publico.alternativateatral.com/entradas104444-muestras-5?o=6",
     "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000325536.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/57/000325657.jpg"
   },
   {
     "titulo": "Muestras 7",
@@ -297,7 +317,7 @@
     "categoria": "teatro",
     "url": "https://publico.alternativateatral.com/entradas104446-muestras-7?o=6",
     "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/49/000324549.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/56/000325656.jpg"
   },
   {
     "titulo": "El guionista no aparece en la foto",
@@ -307,7 +327,7 @@
     "categoria": "teatro",
     "url": "https://publico.alternativateatral.com/entradas104447-el-guionista-no-aparece-en-la-foto?o=6",
     "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/41/000324541.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/59/000325659.jpg"
   },
   {
     "titulo": "Noche de Tipica y Jazz",
@@ -318,36 +338,6 @@
     "url": "https://publico.alternativateatral.com/entradas104544-noche-de-tipica-y-jazz?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/96/000324796.jpg"
-  },
-  {
-    "titulo": "Derecho al drama - sexta sesión",
-    "fecha": "2026-12-04 21:30:00",
-    "lugar": "TEATRO ABIERTO",
-    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104550-derecho-al-drama-sexta-sesion?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/38/000324838.jpg"
-  },
-  {
-    "titulo": "Un vestido, un amor y una hermana moribunda",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "TEATRO ABIERTO",
-    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104691-un-vestido-un-amor-y-una-hermana-moribunda?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/21/000325021.jpg"
-  },
-  {
-    "titulo": "¿Qué hacemos acá? - Muestra de alumnos",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104798-que-hacemos-aca-muestra-de-alumnos?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/59/000325159.jpg"
   },
   {
     "titulo": "Muestra de alumnos - ¿Nos vamos? y La mejor tía",
@@ -378,5 +368,35 @@
     "url": "https://publico.alternativateatral.com/entradas104801-jugueteria-el-escape-muestra-de-alumnos?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/66/000325166.jpg"
+  },
+  {
+    "titulo": "Dios es mujer",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "TEATRO ABIERTO",
+    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas105092-dios-es-mujer?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000325600.jpg"
+  },
+  {
+    "titulo": "Postales de una humanidad ensordecida",
+    "fecha": "2026-12-14 20:00:00",
+    "lugar": "TEATRO ABIERTO",
+    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas105098-postales-de-una-humanidad-ensordecida?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/03/000325603.jpg"
+  },
+  {
+    "titulo": "Noticias varias de un futuro incierto",
+    "fecha": "2026-12-16 20:00:00",
+    "lugar": "TEATRO ABIERTO",
+    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas105099-noticias-varias-de-un-futuro-incierto?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/04/000325604.jpg"
   }
 ]

@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "LUZ GAGGI",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "",
-    "fuente": "livepass",
-    "imagen": ""
-  },
-  {
     "titulo": "USTED SEÑALEMELO",
     "fecha": "2026-12-10 21:00:00",
     "lugar": "Teatro Ópera La Plata",
@@ -58,45 +48,6 @@
     "url": "",
     "fuente": "livepass",
     "imagen": ""
-  },
-  {
-    "precio": 57500,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "LA BANDA DE CARLITOS Y EUGE QUEVEDO",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Av. 44 y 115, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/la-banda-de-carlitos-y-euge-quevedo-en-el-hipodromo-de-la-plata",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/f10cfcca9c3361b80a687c681e1ffc79ffc37670.jpg?1789674475"
-  },
-  {
-    "precio": 34500,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "LUZ GAGGI",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/luz-gaggi-en-el-teatro-opera-lp-2026-12-05",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/dc109969fb5c6375c03ee9559f293c8bac5f2db6.jpg?1790950961"
-  },
-  {
-    "precio": 74750,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "SERU GIRAN POR LEBON Y AZNAR",
-    "fecha": "2026-12-05 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Av. 44 y 115, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/seru-giran-por-lebon-y-aznar-en-el-hipodromo-de-la-plata",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/9358a40f143beb52a25db802ff337ac2a5b0127f.jpg?1782761027"
   },
   {
     "precio": 92000,
