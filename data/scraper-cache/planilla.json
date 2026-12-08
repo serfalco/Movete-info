@@ -1,35 +1,5 @@
 [
   {
-    "titulo": "Diya Al Hilal",
-    "fecha": "2026-12-06 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "danza",
-    "url": "https://teatrina.com/obras/diya-al-hilal",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-50dce8862c6935aaa537e119.jpg"
-  },
-  {
-    "titulo": "Noches de Varieté",
-    "fecha": "2026-12-07 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "humor",
-    "url": "https://teatrina.com/obras/noches-de-variete",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-69a445e10391c9bd00d42037.jpg"
-  },
-  {
-    "titulo": "Abel Pintos: Buenaventura Tour",
-    "fecha": "2026-12-07 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Avenida 44 y 115",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/abel-pintos-buenaventura-tour",
-    "fuente": "planilla",
-    "imagen": "https://teatrina.com/uploads/mini/600/images/agente-25a856e583ccd8320c4c5650.jpg"
-  },
-  {
     "titulo": "Salí del Garaje — Festival de cierre",
     "fecha": "2026-12-27 21:00:00",
     "lugar": "Calle Nueva York",
@@ -256,6 +226,56 @@
     "direccion": "Avenida 44 y 115",
     "categoria": "musica",
     "url": "https://teatrina.com/obras/el-mato-a-un-policia-motorizado-en-el-hipodromo-de-la-plata",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Guardianes del Bosque Mágico",
+    "fecha": "2026-12-17 20:30:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "teatro",
+    "url": "https://teatrina.com/obras/guardianes-del-bosque-magico",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "4.ª Muestra de Danzas del Club Deportivo La Plata - Gala de Verano",
+    "fecha": "2026-12-22 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "danza",
+    "url": "https://teatrina.com/obras/4a-muestra-de-danzas-del-club-deportivo-la-plata-gala-de-verano",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Transitus",
+    "fecha": "2026-12-13 21:00:00",
+    "lugar": "Dynamo Teatro",
+    "direccion": "Calle 17 1754, esquina 68",
+    "categoria": "danza",
+    "url": "https://teatrina.com/obras/transitus",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Dum Chica",
+    "fecha": "2026-12-18 20:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 1099, esquina 17",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/dum-chica",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "La Isla - Show de Alumnas 2026",
+    "fecha": "2026-12-27 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/la-isla-show-de-alumnas-2026",
     "fuente": "planilla",
     "imagen": ""
   }

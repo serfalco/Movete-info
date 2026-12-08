@@ -131,7 +131,7 @@
   },
   {
     "titulo": "Maybe",
-    "fecha": "2026-12-06 20:30:00",
+    "fecha": "2026-12-13 20:30:00",
     "lugar": "ÁREA CHICA",
     "direccion": "Boulevard 83 403, La Plata",
     "categoria": "teatro",
@@ -180,26 +180,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/29/000324029.jpg"
   },
   {
-    "titulo": "Frutilla",
-    "fecha": "2026-12-06 19:00:00",
-    "lugar": "TACEC - TEATRO ARGENTINO CENTRO DE EXPERIMENTACIÓN Y CREACIÓN",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas103852-frutilla?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/79/000323579.jpg"
-  },
-  {
-    "titulo": "Altares paganos",
-    "fecha": "2026-12-06 20:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104169-altares-paganos?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/05/000324205.jpg"
-  },
-  {
     "titulo": "Insignificante: el peso de lo que no se ve",
     "fecha": "2026-12-11 21:00:00",
     "lugar": "CENTRO CULTURAL VIEJO ALMACEN EL OBRERO",
@@ -218,16 +198,6 @@
     "url": "https://publico.alternativateatral.com/entradas104224-insignificante-el-peso-de-lo-que-no-se-ve?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/58/000324858.jpg"
-  },
-  {
-    "titulo": "Teatro Oscuridad Extrema: Un hombre singular",
-    "fecha": "2026-12-06 22:00:00",
-    "lugar": "CENTRO CULTURAL ESTACION PROVINCIAL",
-    "direccion": "Calle 17 y 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104362-teatro-oscuridad-extrema-un-hombre-singular?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/15/000324915.jpg"
   },
   {
     "titulo": "Sentires",
@@ -328,26 +298,6 @@
     "url": "https://publico.alternativateatral.com/entradas104447-el-guionista-no-aparece-en-la-foto?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/59/000325659.jpg"
-  },
-  {
-    "titulo": "Noche de Tipica y Jazz",
-    "fecha": "2026-12-06 20:30:00",
-    "lugar": "SALA 420",
-    "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
-    "categoria": "musica",
-    "url": "https://publico.alternativateatral.com/entradas104544-noche-de-tipica-y-jazz?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/96/000324796.jpg"
-  },
-  {
-    "titulo": "Muestra de alumnos - ¿Nos vamos? y La mejor tía",
-    "fecha": "2026-12-06 20:00:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104799-muestra-de-alumnos-nos-vamos-y-la-mejor-tia?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/62/000325162.jpg"
   },
   {
     "titulo": "Se murió el gordito - Muestra de alumnos",

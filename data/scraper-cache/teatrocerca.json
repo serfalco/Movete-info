@@ -1,59 +1,5 @@
 [
   {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Luciana Abelenda",
-      "Mario Lombard"
-    ],
-    "sinopsis": "La soledad multiplica los altares. Antonio transita la tercera edad entre dioses mundanos, celestiales y noticias que tejen su realidad.",
-    "titulo": "Altares paganos",
-    "fecha": "2026-12-06 20:00:00",
-    "lugar": "Escenario 40",
-    "direccion": "Calle 40 Nº 1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/altares-paganos/funcion/la-plata/escenario-40/6-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125060227-dfd76515.webp"
-  },
-  {
-    "precio": 26000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Daniela Tumburus"
-    ],
-    "sinopsis": "En su primer unipersonal, Dan Tumburús se desahoga -con su humor crudo- sobre las relaciones, la maternidad, la terapia y el sexo, tal como lo hace en sus redes sociales.",
-    "titulo": "Dan Tumburús: Estoy bien, gracias",
-    "fecha": "2026-12-03 21:00:00",
-    "lugar": "Teatro Metro La Plata",
-    "direccion": "Calle 4 Nº 78, La Plata",
-    "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/dan-tumburus-estoy-bien-gracias/funcion/la-plata/teatro-metro-la-plata/3-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261031144505-44606256.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Victoria Carreras",
-      "Pablo Cernadas",
-      "Diego Giorgio",
-      "Luis Podestá",
-      "Sebastian Pozzi",
-      "Daniela Rubiatti",
-      "Andrés San Román"
-    ],
-    "sinopsis": "El cine vuelve a escena Una celebración del teatro popular argentino, donde la memoria se transforma en presente. Frutilla regresa en una nueva versión creada por Victoria Carreras.",
-    "titulo": "Frutilla",
-    "fecha": "2026-12-03 20:30:00",
-    "lugar": "TACEC - TEATRO ARGENTINO CENTRO DE EXPERIMENTACIÓN Y CREACIÓN",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/frutilla-teatro-musical-pelicula/funcion/la-plata/tacec-teatro-argentino-centro-de-experimentacion-y-creacion/3-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125061328-ffd49737.webp"
-  },
-  {
     "precio": 20000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
@@ -70,78 +16,6 @@
     "url": "https://teatrocerca.com.ar/obra/insignificante-el-peso-de-lo-que-no-se-ve/funcion/la-plata/viejo-almacen-el-obrero/11-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125060810-903542c7.webp"
-  },
-  {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "sinopsis": "Cuando los delgados hilos que animan la ficción de lo real colapsan, ¿basta con el amor para sostener? “Invisible” propone un recorrido en clave poética por los intersticios de una mente fragmentada y un corazón herido por la voracidad de…",
-    "titulo": "Invisible: Unipersonal de Juan Sola",
-    "fecha": "2026-12-05 20:00:00",
-    "lugar": "Teatro Metro La Plata",
-    "direccion": "Calle 4 Nº 78, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/invisible-unipersonal-de-juan-sola/funcion/la-plata/teatro-metro-la-plata/5-diciembre-2026-20-00",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260813191433-f3cfd3d2.webp"
-  },
-  {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Agusta Bermudez",
-      "Ayelen Garaventta",
-      "Nicolas Kepes",
-      "Cabe Mallo",
-      "Nicolás Saghessi",
-      "Carolina Torres Canollan"
-    ],
-    "sinopsis": "Clásico del teatro del absurdo de Eugene Ionesco, nos presenta una sociedad incomprensible, en un mundo que se empeña en mostrarnos que todos estamos conectados.",
-    "titulo": "La cantante calva",
-    "fecha": "2026-12-04 22:00:00",
-    "lugar": "La Mercería Teatro",
-    "direccion": "Av. 1 Nº 210, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/la-cantante-calva/funcion/la-plata/la-merceria-teatro/4-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260901073558-a657e47c.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Nico Soldo",
-      "Romina Girard",
-      "Eugenia Arigos",
-      "Gabriele Alimonti",
-      "Facundo Mauriño"
-    ],
-    "sinopsis": "La obra de Talesnik escrita para los 70` nos sigue interpelando y hoy -más que nunca- las nuevas generaciones se plantean la imposibilidad de independizarse de una forma de vida y un sistema que nos ahoga con sus reglas.",
-    "titulo": "La Fiaca",
-    "fecha": "2026-12-04 21:00:00",
-    "lugar": "Teatro El Escape",
-    "direccion": "Calle 44 Nº 1443, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/la-fiaca-la-plata/funcion/la-plata/teatro-el-escape/4-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261016165433-d13dd1b9.webp"
-  },
-  {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Francisco Mendieta"
-    ],
-    "sinopsis": "Juan Krakovich, un juez penal que anticipó el estallido social de 2001, decide refugiarse en una estancia familiar en el sur de la provincia de Buenos Aires.",
-    "titulo": "Laberinto Borges",
-    "fecha": "2026-12-04 20:30:00",
-    "lugar": "Espacio 44",
-    "direccion": "Av. 44 N° 496, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/laberinto-borges/funcion/la-plata/espacio-44/4-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831172754-2136733e.jpg"
   },
   {
     "disponibilidad": "disponible",
@@ -167,32 +41,12 @@
     ],
     "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia.",
     "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-04 21:00:00",
+    "fecha": "2026-12-11 21:00:00",
     "lugar": "Tres Empanadas Comedia",
     "direccion": "Calle 43 Nº 1349, La Plata",
     "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/4-diciembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/11-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/revision/d062f501c420293ea65f232f7078c6c95bbc0342.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Lara Del Castillo",
-      "Camila Fernandez",
-      "Úrsula Herrera",
-      "Juan Sebastian Lavalle",
-      "Sofia Mazzuca",
-      "Justina Pelassini"
-    ],
-    "sinopsis": "La Gringa, una madama de carácter,está decidida a reencontrarse con su amor. El problema es que él está en Italia, cruzando el océano. Sus tres chicas, que de Venecia saben tanto como de italiano, están decididas a cumplirle el sueño.",
-    "titulo": "Venecia",
-    "fecha": "2026-12-06 20:00:00",
-    "lugar": "Sala 301130",
-    "direccion": "Av 1 407 (casi esq. 40), La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/venecia/funcion/la-plata/sala-301130/6-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261112023552-2345ef2f.webp"
   }
 ]
