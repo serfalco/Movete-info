@@ -161,11 +161,11 @@
   },
   {
     "titulo": "Otra estúpida razón para no morir (en otoño)",
-    "fecha": "2026-12-08 20:00:00",
+    "fecha": "2026-12-21 21:00:00",
     "lugar": "TEATRO ABIERTO",
     "direccion": "38 e/ 20 y 21 n 1263, La Plata",
     "categoria": "teatro",
-    "url": "https://www.alternativateatral.com.ar/obra103620-otra-estupida-razon-para-no-morir-en-otono",
+    "url": "https://publico.alternativateatral.com/entradas103620-otra-estupida-razon-para-no-morir-en-otono?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000322600.jpg"
   },
@@ -348,5 +348,25 @@
     "url": "https://publico.alternativateatral.com/entradas105099-noticias-varias-de-un-futuro-incierto?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/04/000325604.jpg"
+  },
+  {
+    "titulo": "Amor: espejo, ilusión y virtualidad onírica",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "TEATRO ABIERTO",
+    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas105167-amor-espejo-ilusion-y-virtualidad-onirica?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/35/000325735.jpg"
+  },
+  {
+    "titulo": "Ella salta con la camisa en llamas de estrella en estrella",
+    "fecha": "2026-12-20 20:00:00",
+    "lugar": "TEATRO ABIERTO",
+    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+    "categoria": "teatro",
+    "url": "https://publico.alternativateatral.com/entradas105168-ella-salta-con-la-camisa-en-llamas-de-estrella-en-estrella?o=6",
+    "fuente": "alternativa",
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000325736.jpg"
   }
 ]

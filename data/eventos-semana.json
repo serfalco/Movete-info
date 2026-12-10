@@ -1,893 +1,53 @@
 {
-  "generado": "2026-12-03T03:36:03",
-  "total": 159,
+  "generado": "2026-12-10T03:36:49",
+  "total": 181,
   "por_fuente": {
-    "genda": 90,
-    "livepass": 20,
-    "alternativa": 38,
-    "teatro_metro": 4,
-    "coliseo": 1,
-    "opera": 1,
-    "plateauno": 1,
-    "passline": 13,
-    "teatrocerca": 11,
+    "genda": 95,
+    "livepass": 15,
+    "alternativa": 37,
+    "teatro_metro": 0,
+    "coliseo": 0,
+    "opera": 0,
+    "plateauno": 7,
+    "passline": 8,
+    "teatrocerca": 10,
     "comunidad": 0,
-    "planilla": 37
+    "planilla": 52
   },
   "por_categoria": {
-    "a-plasticas": 3,
-    "cine": 4,
-    "musica": 64,
-    "teatro": 54,
-    "stand-up": 4,
-    "infantil": 3,
-    "ferias": 5,
-    "danza": 10,
-    "otros": 9,
-    "charlas": 1,
-    "humor": 1,
+    "otros": 10,
+    "musica": 76,
+    "teatro": 61,
+    "cine": 11,
+    "stand-up": 2,
+    "infantil": 2,
+    "a-plasticas": 1,
+    "charlas": 3,
+    "danza": 9,
+    "taller": 1,
+    "ferias": 4,
     "impro": 1
   },
   "eventos": [
     {
-      "titulo": "Desde el río hasta el mar",
-      "fecha": "2026-12-03 18:00:00",
-      "lugar": "Esquina América",
-      "direccion": "",
-      "categoria": "a-plasticas",
-      "url": "https://agendalaplata.ar/evento/desde-el-rio-hasta-el-mar-esquina-america-20261126122211",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126122212.jpg"
-    },
-    {
-      "titulo": "“La reina” (El otro lado, 1994) + “La eterna lucha del bien contra el mal” (El visitante, 1995)",
-      "fecha": "2026-12-03 20:00:00",
-      "lugar": "Cine Club Proyecciones Terrestres",
-      "direccion": "",
-      "categoria": "cine",
-      "url": "https://agendalaplata.ar/evento/la-reina-el-otro-lado-1994-la-eterna-lucha-del-bien-contra-el-mal-el-visitante-1995-cine-club-proyecciones-terrestres-20261128114327",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128114328.jpg"
-    },
-    {
-      "titulo": "Postales de Iorio en La Plata",
-      "fecha": "2026-12-03 20:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/postales-de-iorio-en-la-plata-casa-suiza-20261130095123",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130095124.jpg"
-    },
-    {
-      "titulo": "UN FUEGO PARA IORIO 🔥",
-      "fecha": "2026-12-03 20:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://www.passline.com/eventos/un-fuego-para-iorio",
-      "fuente": "passline",
-      "imagen": "https://www.passline.com/imagenes/eventos/un-fuego-para-iorio-566491-rec.jpg"
-    },
-    {
-      "titulo": "Frutilla",
-      "fecha": "2026-12-03 20:30:00",
-      "lugar": "TACEC - TEATRO ARGENTINO CENTRO DE EXPERIMENTACIÓN Y CREACIÓN",
-      "direccion": "Av. 51 entre 9 y 10, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas103852-frutilla?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/79/000323579.jpg",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Victoria Carreras",
-        "Pablo Cernadas",
-        "Diego Giorgio",
-        "Luis Podestá",
-        "Sebastian Pozzi",
-        "Daniela Rubiatti",
-        "Andrés San Román"
-      ],
-      "sinopsis": "El cine vuelve a escena Una celebración del teatro popular argentino, donde la memoria se transforma en presente. Frutilla regresa en una nueva versión creada por Victoria Carreras."
-    },
-    {
-      "titulo": "Estoy bien, gracias - An tumburús",
-      "fecha": "2026-12-03 21:00:00",
-      "lugar": "Casa Metro",
-      "direccion": "Calle 4 Nº 78, La Plata",
-      "categoria": "stand-up",
-      "url": "https://agendalaplata.ar/evento/estoy-bien-gracias-an-tumburus-casa-metro-20261129164553",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129164554.jpg",
-      "precio": 26000,
-      "moneda": "ARS",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Daniela Tumburus"
-      ],
-      "sinopsis": "En su primer unipersonal, Dan Tumburús se desahoga -con su humor crudo- sobre las relaciones, la maternidad, la terapia y el sexo, tal como lo hace en sus redes sociales."
-    },
-    {
-      "titulo": "500 días con ella - Dir. Marc Webb",
-      "fecha": "2026-12-03 21:00:00",
-      "lugar": "Logia café",
-      "direccion": "",
-      "categoria": "cine",
-      "url": "https://agendalaplata.ar/evento/500-dias-con-ella-dir-marc-webb-logia-cafe-20261126104446",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126104447.jpg"
-    },
-    {
-      "titulo": "Caryl Chessman: El Asesino de la Luz Roja",
-      "fecha": "2026-12-03 21:00:00",
-      "lugar": "Dynamo Teatro",
-      "direccion": "Calle 17 1754, esquina 68",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/caryl-chessman-el-asesino-de-la-luz-roja-dynamo-teatro-20261128141820",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128141821.jpg"
-    },
-    {
-      "titulo": "“Uniforme” (El otro lado, 1994) + “Día de cierre” (1993), de Nacho Garassino",
-      "fecha": "2026-12-03 22:00:00",
-      "lugar": "Cine Club Proyecciones Terrestres",
-      "direccion": "",
-      "categoria": "cine",
-      "url": "https://agendalaplata.ar/evento/uniforme-el-otro-lado-1994-dia-de-cierre-1993-de-nacho-garassino-cine-club-proyecciones-terrestres-20261128114518",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128114519.jpg"
-    },
-    {
-      "titulo": "FANDAY de Pokémon",
-      "fecha": "2026-12-04 17:00:00",
-      "lugar": "La Culturosa",
-      "direccion": "",
-      "categoria": "infantil",
-      "url": "https://agendalaplata.ar/evento/fanday-de-pokemon-la-culturosa-20261121092438",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261121092439.jpg"
-    },
-    {
-      "titulo": "Se viene un B2B de despachos cerveceros - 1/2 Galón visita Refugio 62",
-      "fecha": "2026-12-04 18:00:00",
-      "lugar": "Refugio 62",
-      "direccion": "",
-      "categoria": "ferias",
-      "url": "https://agendalaplata.ar/evento/se-viene-un-b2b-de-despachos-cerveceros-1-2-galon-visita-refugio-62-refugio-62-20261202102306",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202102307.jpg"
-    },
-    {
-      "titulo": "Casanovas (si! la banda de los '80)",
-      "fecha": "2026-12-04 20:00:00",
-      "lugar": "Ciudad de Gatos",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/casanovas-si-la-banda-de-los-80-ciudad-de-gatos-20260817151331",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260817151332.jpg"
-    },
-    {
-      "titulo": "EnRevistaDas: La Revista de Calle 51",
-      "fecha": "2026-12-04 20:00:00",
-      "lugar": "Escuela de Teatro La Plata",
-      "direccion": "",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/enrevistadas-la-revista-de-calle-51-escuela-de-teatro-la-plata-20261129163827",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129163828.jpg"
-    },
-    {
-      "titulo": "Sharman Herrera",
-      "fecha": "2026-12-04 20:00:00",
-      "lugar": "La Maga Club De Arte",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/sharman-herrera-la-maga-club-de-arte-20261115110022",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261115110023.jpg"
-    },
-    {
-      "titulo": "La Última Invocación Kenopsica",
-      "fecha": "2026-12-04 20:00:00",
-      "lugar": "La Bicicletería Creación Colectiva",
-      "direccion": "Calle 40 esquina 117",
-      "categoria": "musica",
-      "url": "https://www.casualpass.net/e/la-ultima-invocacion-kenopsica",
-      "fuente": "planilla",
-      "imagen": ""
-    },
-    {
-      "titulo": "Encuentro coral — Grupo Vocal de Cámara, Coro de Magdalena y Coro del Hospital Sbarra",
-      "fecha": "2026-12-04 20:00:00",
-      "lugar": "Salón auditorio de la Escuela de Arte de Berisso",
-      "direccion": "Montevideo y 11",
-      "categoria": "musica",
-      "url": "https://elmundodeberisso.com.ar/2026/11/30/programan-encuentro-coral-en-la-escuela-de-arte/",
-      "fuente": "planilla",
-      "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/11/GVC.webp"
-    },
-    {
-      "titulo": "Nephila + Cruces púrpura + Fuzz mantra",
-      "fecha": "2026-12-04 20:30:00",
-      "lugar": "Teatro Bar Cultural La Ferretería",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/nephila-cruces-purpura-fuzz-mantra-teatro-bar-cultural-la-ferreteria-20261202221541",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202221542.jpg"
-    },
-    {
-      "titulo": "Laberinto Borges",
-      "fecha": "2026-12-04 20:30:00",
-      "lugar": "Teatro Espacio 44",
-      "direccion": "Av. 44 N° 496 entre 4 y 5, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/laberinto-borges-teatro-espacio-44-20261121085829",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261121085830.jpg",
-      "precio": 20000,
-      "moneda": "ARS",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Francisco Mendieta"
-      ],
-      "sinopsis": "Juan Krakovich, un juez penal que anticipó el estallido social de 2001, decide refugiarse en una estancia familiar en el sur de la provincia de Buenos Aires."
-    },
-    {
-      "titulo": "La banda de Carlitos y Euge Quevedo",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Hipódromo de La Plata",
-      "direccion": "Av. 44 y 115, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/la-banda-de-carlitos-y-euge-quevedo-hipodromo-de-la-plata-20260921110120",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260921110121.jpg",
-      "precio": 57500,
-      "moneda": "ARS",
-      "disponibilidad": "disponible"
-    },
-    {
-      "titulo": "Chango spasiuk",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Teatro Metro",
-      "direccion": "Calle 4 entre 51 y 53, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/chango-spasiuk-teatro-metro-20261114211439",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261114211440.jpg"
-    },
-    {
-      "titulo": "Mapai - Homero",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "La Salamanca Centro de Cultura y Peña",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/mapai-homero-la-salamanca-centro-de-cultura-y-pena-20261115111243",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261115111244.jpg"
-    },
-    {
-      "titulo": "La Fiestone: Nada Mal + Los Burritos",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/la-fiestone-nada-mal-los-burritos-casa-suiza-20261130095848",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130095849.jpg"
-    },
-    {
-      "titulo": "Viernes de jazz en la compostera",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "La Compostera",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/viernes-de-jazz-en-la-compostera-tercera-noche-de-este-ciclo-de-jazz-y-gastronomia-este-viernes-4-de-diciembre-recibimos-a-lucas-albarracin-quinteto-en-una-noche-con-una-propuesta-mas-intima-y-cercana-musica-de-miles-davis-lucas-albarracin-corneta-juan-ig",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261201173611.jpg"
-    },
-    {
-      "titulo": "La Fiaca",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Teatro El Escape",
-      "direccion": "44 1443 entre 23 y 24, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/la-fiaca-teatro-el-escape-20261126162436",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126162437.jpg",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Nico Soldo",
-        "Romina Girard",
-        "Eugenia Arigos",
-        "Gabriele Alimonti",
-        "Facundo Mauriño"
-      ],
-      "sinopsis": "La obra de Talesnik escrita para los 70` nos sigue interpelando y hoy -más que nunca- las nuevas generaciones se plantean la imposibilidad de independizarse de una forma de vida y un sistema que nos ahoga con sus reglas."
-    },
-    {
-      "titulo": "La Magdalena Noche Sabinera en Espacio Live La Plata",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Espacio Live La Plata",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://www.passline.com/eventos/la-magdalena-noche-sabinera-en-espacio-live-la-plata-575106",
-      "fuente": "passline",
-      "imagen": "https://www.passline.com/imagenes/eventos/la-magdalena-noche-sabinera-en-espacio-live-la-plata-575106-rec.jpg"
-    },
-    {
-      "titulo": "Casanovas y Norma",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Ciudad de Gatos",
-      "direccion": "Calle 71 1099, esquina 17",
-      "categoria": "musica",
-      "url": "https://teatrina.com/obras/casanovas-y-norma",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/600/images/agente-dfb1814f697b087f0f2cb91b.jpg"
-    },
-    {
-      "titulo": "Viva el ciclo",
-      "fecha": "2026-12-04 21:00:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "danza",
-      "url": "https://teatrina.com/obras/viva-el-ciclo",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/600/images/agente-91f01b56b1c5ca68cac2bf59.jpg"
-    },
-    {
-      "titulo": "Sociedad Platense de Stand Up",
-      "fecha": "2026-12-04 21:30:00",
-      "lugar": "Tres Empanadas Comedia",
-      "direccion": "Calle 43 N°1349, La Plata",
-      "categoria": "stand-up",
-      "url": "https://agendalaplata.ar/evento/sociedad-platense-de-stand-up-tres-empanadas-comedia-20261123011729",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261123011730.jpg",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Checho Falco",
-        "Julián Dorati"
-      ],
-      "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia."
-    },
-    {
-      "titulo": "Derecho al drama - sexta sesión",
-      "fecha": "2026-12-04 21:30:00",
-      "lugar": "TEATRO ABIERTO",
-      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104550-derecho-al-drama-sexta-sesion?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/38/000324838.jpg"
-    },
-    {
-      "titulo": "La cantante calva",
-      "fecha": "2026-12-04 22:00:00",
-      "lugar": "La Mercería Teatro",
-      "direccion": "Calle 1 Nº 210, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/la-cantante-calva-la-merceria-teatro-20261123142907",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261123142908.jpg",
-      "precio": 20000,
-      "moneda": "ARS",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Agusta Bermudez",
-        "Ayelen Garaventta",
-        "Nicolas Kepes",
-        "Cabe Mallo",
-        "Nicolás Saghessi",
-        "Carolina Torres Canollan"
-      ],
-      "sinopsis": "Clásico del teatro del absurdo de Eugene Ionesco, nos presenta una sociedad incomprensible, en un mundo que se empeña en mostrarnos que todos estamos conectados."
-    },
-    {
-      "titulo": "Manu Elle + La estupidez humana + Yararaki",
-      "fecha": "2026-12-04 23:55:00",
-      "lugar": "Casa Unclan",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/manu-elle-la-estupidez-humana-yararaki-casa-unclan-20261130103337",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130103338.jpg"
-    },
-    {
-      "titulo": "Encuentro de la comunidad platense - Acto político",
-      "fecha": "2026-12-05 13:00:00",
-      "lugar": "Club Aconcagua",
+      "titulo": "La plata muerde",
+      "fecha": "2026-12-10 19:00:00",
+      "lugar": "Meridiano V",
       "direccion": "",
       "categoria": "otros",
-      "url": "https://agendalaplata.ar/evento/encuentro-de-la-comunidad-platense-acto-politico-club-aconcagua-20261128142849",
+      "url": "https://agendalaplata.ar/evento/la-plata-muerde-meridiano-v-20261203095108",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128142850.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261203095109.jpg"
     },
     {
-      "titulo": "Edita 2026 - Encuentro de editores de todo el país",
-      "fecha": "2026-12-05 14:00:00",
+      "titulo": "Gala Lírica",
+      "fecha": "2026-12-10 20:00:00",
       "lugar": "Teatro Argentino - Centro Provincial de las Artes",
       "direccion": "",
-      "categoria": "ferias",
-      "url": "https://agendalaplata.ar/evento/edita-2026-encuentro-de-editores-de-todo-el-pais-teatro-argentino-centro-provincial-de-las-artes-20261125110808",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261125110809.jpg"
-    },
-    {
-      "titulo": "Encuentro para conocer a los autores",
-      "fecha": "2026-12-05 17:00:00",
-      "lugar": "Teatro Bar Cultural La Ferretería",
-      "direccion": "",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/encuentro-para-conocer-a-los-autores-teatro-bar-cultural-la-ferreteria-20261202221938",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202221939.jpg"
-    },
-    {
-      "titulo": "Inauguración - Dani Tejeda + Mono Izarrualde",
-      "fecha": "2026-12-05 18:00:00",
-      "lugar": "Pajaro Azul Cooperativa Cultural",
-      "direccion": "",
-      "categoria": "a-plasticas",
-      "url": "https://agendalaplata.ar/evento/inauguracion-dani-tejeda-mono-izarrualde-pajaro-azul-cooperativa-cultural-20261202104338",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202104339.jpg"
-    },
-    {
-      "titulo": "Guerreras golden: una navidad dorada",
-      "fecha": "2026-12-05 19:00:00",
-      "lugar": "Teatro Metro",
-      "direccion": "Calle 4 entre 51 y 53, La Plata",
-      "categoria": "infantil",
-      "url": "https://agendalaplata.ar/evento/guerreras-golden-una-navidad-dorada-teatro-metro-20261129164826",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129164827.jpg"
-    },
-    {
-      "titulo": "Serú Girán por Lebón y Aznar",
-      "fecha": "2026-12-05 20:00:00",
-      "lugar": "Hipódromo de La Plata",
-      "direccion": "Av. 44 y 115, La Plata",
       "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/seru-giran-por-lebon-y-aznar-hipodromo-de-la-plata-20260705134637",
+      "url": "https://agendalaplata.ar/evento/gala-lirica-teatro-argentino-centro-provincial-de-las-artes-20261207140727",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260705134638.jpg",
-      "precio": 74750,
-      "moneda": "ARS",
-      "disponibilidad": "disponible"
-    },
-    {
-      "titulo": "Inéditas Colección",
-      "fecha": "2026-12-05 20:00:00",
-      "lugar": "Lázuli",
-      "direccion": "",
-      "categoria": "a-plasticas",
-      "url": "https://agendalaplata.ar/evento/ineditas-coleccion-lazuli-20261128132230",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128132231.jpg"
-    },
-    {
-      "titulo": "1° Slam de La Cruzada Poética",
-      "fecha": "2026-12-05 20:00:00",
-      "lugar": "Pampa Cultural",
-      "direccion": "",
-      "categoria": "charlas",
-      "url": "https://agendalaplata.ar/evento/1-slam-de-la-cruzada-poetica-pampa-cultural-20261126141324",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126141325.jpg"
-    },
-    {
-      "titulo": "Invisible - Juan Solá",
-      "fecha": "2026-12-05 20:00:00",
-      "lugar": "Casa Metro",
-      "direccion": "Calle 4 Nº 78, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/invisible-juan-sola-casa-metro-20261129164320",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129164321.jpg",
-      "precio": 20000,
-      "moneda": "ARS",
-      "disponibilidad": "disponible",
-      "sinopsis": "Cuando los delgados hilos que animan la ficción de lo real colapsan, ¿basta con el amor para sostener? “Invisible” propone un recorrido en clave poética por los intersticios de una mente fragmentada y un corazón herido por la voracidad de…"
-    },
-    {
-      "titulo": "Chicago: Jazz tras las rejas",
-      "fecha": "2026-12-05 20:30:00",
-      "lugar": "Sala 420",
-      "direccion": "",
-      "categoria": "danza",
-      "url": "https://agendalaplata.ar/evento/chicago-jazz-tras-las-rejas-sala-420-20260913160556",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260913160557.jpg"
-    },
-    {
-      "titulo": "Chachacha 3.0",
-      "fecha": "2026-12-05 20:30:00",
-      "lugar": "Teatro La Nonna",
-      "direccion": "",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/chachacha-3-0-teatro-la-nonna-20261129190629",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129190630.jpg"
-    },
-    {
-      "titulo": "Luz Gaggi",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "Teatro Opera",
-      "direccion": "Calle 58 entre 10 y 11, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/luz-gaggi-teatro-opera-20260921134914",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260921134915.jpg",
-      "precio": 34500,
-      "moneda": "ARS",
-      "disponibilidad": "disponible"
-    },
-    {
-      "titulo": "Triple Trouble + Desvío + La noventosa",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "Teatro Bar Cultural La Ferretería",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/triple-trouble-desvio-la-noventosa-teatro-bar-cultural-la-ferreteria-20261202222257",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202222258.jpg"
-    },
-    {
-      "titulo": "Un vestido, un amor y una hermana moribunda",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "TEATRO ABIERTO",
-      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104691-un-vestido-un-amor-y-una-hermana-moribunda?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/21/000325021.jpg"
-    },
-    {
-      "titulo": "¿Qué hacemos acá? - Muestra de alumnos",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "TEATRO EL ESCAPE",
-      "direccion": "44 1443 entre 23 y 24, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104798-que-hacemos-aca-muestra-de-alumnos?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/59/000325159.jpg"
-    },
-    {
-      "titulo": "Jorge Araujo Jazz Trío",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://www.passline.com/eventos/jorge-araujo-jazz-trio",
-      "fuente": "passline",
-      "imagen": "https://www.passline.com/imagenes/eventos/-824400-rec.jpg"
-    },
-    {
-      "titulo": "Música como en casa: Gato Luna",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "Sala A - Casa Metro",
-      "direccion": "Calle 4, entre 51 y 53",
-      "categoria": "musica",
-      "url": "https://teatrina.com/obras/musica-como-en-casa-gato-luna",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/800/images/agente-c6294b4144adabb1c9db500f.jpg"
-    },
-    {
-      "titulo": "La nona",
-      "fecha": "2026-12-05 21:00:00",
-      "lugar": "Teatro de la UNLP",
-      "direccion": "Calle 10 1076, entre 54 y 55",
-      "categoria": "teatro",
-      "url": "https://teatrina.com/obras/la-nona",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/600/images/agente-4cc2226dc75bec910b227f3a.jpg"
-    },
-    {
-      "titulo": "HUMORISIMAS",
-      "fecha": "2026-12-05 22:30:00",
-      "lugar": "Centro cultural Buena Vista",
-      "direccion": "",
-      "categoria": "otros",
-      "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
-    },
-    {
-      "titulo": "Teatro Oscuridad Extrema: Un hombre singular",
-      "fecha": "2026-12-05 23:00:00",
-      "lugar": "CENTRO CULTURAL ESTACION PROVINCIAL",
-      "direccion": "Calle 17 y 71, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104362-teatro-oscuridad-extrema-un-hombre-singular?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/15/000324915.jpg"
-    },
-    {
-      "titulo": "Cumple de Vicky Sarasola con Munay Nina",
-      "fecha": "2026-12-06 12:00:00",
-      "lugar": "Estudio 71",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/cumple-de-vicky-sarasola-con-munay-nina-estudio-71-20261126204134",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126204135.jpg"
-    },
-    {
-      "titulo": "Edita 2026 - Encuentro de editores de todo el país",
-      "fecha": "2026-12-06 15:00:00",
-      "lugar": "Teatro Argentino - Centro Provincial de las Artes",
-      "direccion": "",
-      "categoria": "ferias",
-      "url": "https://agendalaplata.ar/evento/edita-2026-encuentro-de-editores-de-todo-el-pais-teatro-argentino-centro-provincial-de-las-artes-20261125110808",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261125110809.jpg"
-    },
-    {
-      "titulo": "Catermix",
-      "fecha": "2026-12-06 20:00:00",
-      "lugar": "Club Atlético y Fomento City Bell",
-      "direccion": "",
-      "categoria": "infantil",
-      "url": "https://agendalaplata.ar/evento/catermix-club-atletico-y-fomento-city-bell-20261128160711",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128160712.jpg"
-    },
-    {
-      "titulo": "Señoras bien + Psycouachas + TVT",
-      "fecha": "2026-12-06 20:00:00",
-      "lugar": "Casa Unclan",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/senoras-bien-psycouachas-tvt-casa-unclan-20261130102325",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130102326.jpg"
-    },
-    {
-      "titulo": "Altares paganos",
-      "fecha": "2026-12-06 20:00:00",
-      "lugar": "ESCENARIO-40",
-      "direccion": "Calle 40 #1180, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104169-altares-paganos?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/05/000324205.jpg",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Luciana Abelenda",
-        "Mario Lombard"
-      ],
-      "sinopsis": "La soledad multiplica los altares. Antonio transita la tercera edad entre dioses mundanos, celestiales y noticias que tejen su realidad."
-    },
-    {
-      "titulo": "Muestra de alumnos - ¿Nos vamos? y La mejor tía",
-      "fecha": "2026-12-06 20:00:00",
-      "lugar": "TEATRO EL ESCAPE",
-      "direccion": "44 1443 entre 23 y 24, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104799-muestra-de-alumnos-nos-vamos-y-la-mejor-tia?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/62/000325162.jpg"
-    },
-    {
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Lara Del Castillo",
-        "Camila Fernandez",
-        "Úrsula Herrera",
-        "Juan Sebastian Lavalle",
-        "Sofia Mazzuca",
-        "Justina Pelassini"
-      ],
-      "sinopsis": "La Gringa, una madama de carácter,está decidida a reencontrarse con su amor. El problema es que él está en Italia, cruzando el océano. Sus tres chicas, que de Venecia saben tanto como de italiano, están decididas a cumplirle el sueño.",
-      "titulo": "Venecia",
-      "fecha": "2026-12-06 20:00:00",
-      "lugar": "Sala 301130",
-      "direccion": "Av 1 407 (casi esq. 40), La Plata",
-      "categoria": "teatro",
-      "url": "https://teatrocerca.com.ar/obra/venecia/funcion/la-plata/sala-301130/6-diciembre-2026",
-      "fuente": "teatrocerca",
-      "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261112023552-2345ef2f.webp"
-    },
-    {
-      "titulo": "Noche de tango y jazz",
-      "fecha": "2026-12-06 20:30:00",
-      "lugar": "Sala 420",
-      "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/noche-de-tango-y-jazz-sala-420-20261126204617",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126204618.jpg"
-    },
-    {
-      "titulo": "Maybe - Teatro",
-      "fecha": "2026-12-06 20:30:00",
-      "lugar": "Área Chica",
-      "direccion": "Boulevard 83 403, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/maybe-teatro-area-chica-20261201155842",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261201155843.jpg"
-    },
-    {
-      "titulo": "Diya Al Hilal",
-      "fecha": "2026-12-06 20:30:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "danza",
-      "url": "https://teatrina.com/obras/diya-al-hilal",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/600/images/agente-50dce8862c6935aaa537e119.jpg"
-    },
-    {
-      "titulo": "The Shouts",
-      "fecha": "2026-12-06 21:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/the-shouts-casa-suiza-20261130100241",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130100242.jpg"
-    },
-    {
-      "titulo": "Marcianitos verdes",
-      "fecha": "2026-12-06 21:00:00",
-      "lugar": "Teatro Bar Cultural La Ferretería",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/marcianitos-verdes-teatro-bar-cultural-la-ferreteria-20261202222023",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202222024.jpg"
-    },
-    {
-      "titulo": "Cabezones + Homoelectric",
-      "fecha": "2026-12-06 21:00:00",
-      "lugar": "Guajira Bar",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/cabezones-homoelectric-guajira-bar-20261126182029",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126182030.jpg"
-    },
-    {
-      "titulo": "La traketón",
-      "fecha": "2026-12-06 23:55:00",
-      "lugar": "Guajira Bar",
-      "direccion": "",
-      "categoria": "ferias",
-      "url": "https://agendalaplata.ar/evento/la-traketon-guajira-bar-20261126134017",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126134018.jpg"
-    },
-    {
-      "titulo": "Noches de Varieté",
-      "fecha": "2026-12-07 20:30:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "humor",
-      "url": "https://teatrina.com/obras/noches-de-variete",
-      "fuente": "planilla",
-      "imagen": "https://teatrina.com/uploads/mini/600/images/agente-69a445e10391c9bd00d42037.jpg"
-    },
-    {
-      "titulo": "La Manzana Cromática Protoplasmática",
-      "fecha": "2026-12-07 21:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/la-manzana-cromatica-protoplasmatica-casa-suiza-20261129191142",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129191143.jpg"
-    },
-    {
-      "titulo": "Tres gatos locos - Rock nacional",
-      "fecha": "2026-12-07 21:00:00",
-      "lugar": "Teatro Bar Cultural La Ferretería",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/tres-gatos-locos-rock-nacional-teatro-bar-cultural-la-ferreteria-20261202221812",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202221813.jpg"
-    },
-    {
-      "titulo": "Esquina libertad + Los invisibles",
-      "fecha": "2026-12-07 21:00:00",
-      "lugar": "Teatro René Favaloro",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/esquina-libertad-los-invisibles-teatro-rene-favaloro-20261130103840",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130103841.jpg"
-    },
-    {
-      "titulo": "Agas y la Comitiva - ChicoBruja",
-      "fecha": "2026-12-07 21:00:00",
-      "lugar": "Guajira Bar",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/agas-y-la-comitiva-chicobruja-guajira-bar-20261126181051",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126181052.jpg"
-    },
-    {
-      "precio": 92000,
-      "moneda": "ARS",
-      "disponibilidad": "disponible",
-      "titulo": "ABEL PINTOS presenta Buenaventura Tour",
-      "fecha": "2026-12-07 21:00:00",
-      "lugar": "Hipódromo de La Plata",
-      "direccion": "Av. 44 y 115, La Plata",
-      "categoria": "musica",
-      "url": "https://livepass.com.ar/events/abel-pintos-presenta-buenaventura-tour-en-el-hipodromo-de-la-plata",
-      "fuente": "livepass",
-      "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/d5193fded71e9e9a82f2eeb06c3833d0500f15cd.jpeg?1791396727"
-    },
-    {
-      "titulo": "Muestra anual Asymmetrical: Pole & Dance",
-      "fecha": "2026-12-08 16:30:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "danza",
-      "url": "https://teatrina.com/obras/muestra-anual-asymmetrical-pole-y-dance",
-      "fuente": "planilla",
-      "imagen": ""
-    },
-    {
-      "titulo": "Otra estúpida razón para no morir (en otoño)",
-      "fecha": "2026-12-08 20:00:00",
-      "lugar": "TEATRO ABIERTO",
-      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas103620-otra-estupida-razon-para-no-morir-en-otono?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000322600.jpg",
-      "disponibilidad": "disponible",
-      "elenco": [
-        "Chany Cejas",
-        "Franco Luna Serafini"
-      ],
-      "sinopsis": "Harta de vivir en la monotonía de Montesolo, Soledad tiene una idea que revolucionará al pueblo y le dará, por fin, la consagración que ella merece. Su padre estaría orgulloso. Lamentablemente la única persona con la que cuenta es Susana."
-    },
-    {
-      "titulo": "Elena Roger en concierto",
-      "fecha": "2026-12-08 20:30:00",
-      "lugar": "Teatro y Museo Coliseo Podestá",
-      "direccion": "Calle 10 entre 46 y 47, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/elena-roger-teatro-y-museo-coliseo-podesta-20260815144112",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20260815144113.jpg"
-    },
-    {
-      "titulo": "Gran muestra anual 2026: Studio Phoenix, quinta edición",
-      "fecha": "2026-12-08 20:30:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "danza",
-      "url": "https://teatrina.com/obras/gran-muestra-anual-2026-studio-phoenix-quinta-edicion",
-      "fuente": "planilla",
-      "imagen": ""
-    },
-    {
-      "titulo": "Sembrando sueños - Carla Alzola",
-      "fecha": "2026-12-09 20:00:00",
-      "lugar": "Dynamo Teatro",
-      "direccion": "",
-      "categoria": "danza",
-      "url": "https://agendalaplata.ar/evento/sembrando-suenos-carla-alzola-dynamo-teatro-20261128142259",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128142300.jpg"
-    },
-    {
-      "titulo": "El Gran Showman - Muestra Taller de montaje Espacio PlanVe",
-      "fecha": "2026-12-09 20:30:00",
-      "lugar": "Doble-T",
-      "direccion": "Calle 23 565, entre 43 y 44",
-      "categoria": "teatro",
-      "url": "https://teatrina.com/obras/el-gran-showman-muestra-taller-de-montaje-espacio-planve",
-      "fuente": "planilla",
-      "imagen": ""
+      "imagen": "https://agendalaplata.ar/_fotos/20261207140728.jpg"
     },
     {
       "titulo": "Anima duna + Cienaga + Las arpias + Supercrisis",
@@ -898,6 +58,26 @@
       "url": "https://agendalaplata.ar/evento/anima-duna-cienaga-las-arpias-supercrisis-casa-unclan-20261130103115",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261130103116.jpg"
+    },
+    {
+      "titulo": "Del murciélago al barbero: una noche con los grandes clásicos de la ópera",
+      "fecha": "2026-12-10 20:00:00",
+      "lugar": "Sala Alberto Ginastera - Teatro Argentino",
+      "direccion": "Av. 51 entre 9 y 10",
+      "categoria": "musica",
+      "url": "https://www.planomato.com/es/la-plata/p/del-murcielago-al-barbero-opera-teatro-argentino",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Instalación I",
+      "fecha": "2026-12-10 20:30:00",
+      "lugar": "Casa Metro",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/instalacion-i-casa-metro-20261207141617",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207141618.jpg"
     },
     {
       "titulo": "Manual: Drama en tres audios",
@@ -943,6 +123,26 @@
       "imagen": ""
     },
     {
+      "titulo": "El príncipe de Nanawa - Dir. Clarisa Navas",
+      "fecha": "2026-12-11 20:00:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/el-principe-de-nanawa-dir-clarisa-navas-cine-club-proyecciones-terrestres-20261203101721",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101722.jpg"
+    },
+    {
+      "titulo": "Patricio Bonfiglio & La revuelta",
+      "fecha": "2026-12-11 20:00:00",
+      "lugar": "Teatro Argentino - Centro Provincial de las Artes",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/patricio-bonfiglio-la-revuelta-teatro-argentino-centro-provincial-de-las-artes-20261207140444",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207140445.jpg"
+    },
+    {
       "titulo": "K4 + Jai Yia + Fraxu",
       "fecha": "2026-12-11 20:00:00",
       "lugar": "Ciudad de Gatos",
@@ -951,6 +151,26 @@
       "url": "https://teatrina.com/obras/k4-jai-yia-fraxu",
       "fuente": "planilla",
       "imagen": ""
+    },
+    {
+      "titulo": "Se murió el gordito - Muestra de alumnos",
+      "fecha": "2026-12-11 20:30:00",
+      "lugar": "Teatro El Escape",
+      "direccion": "44 1443 entre 23 y 24, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/se-murio-el-gordito-teatro-el-escape-20261207122841",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207122842.jpg"
+    },
+    {
+      "titulo": "Instalación I",
+      "fecha": "2026-12-11 20:30:00",
+      "lugar": "Casa Metro",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/instalacion-i-casa-metro-20261207141617",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207141618.jpg"
     },
     {
       "titulo": "Scooby-doo (2002) - Cena temática",
@@ -973,16 +193,6 @@
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/68/000321168.jpg"
     },
     {
-      "titulo": "Se murió el gordito - Muestra de alumnos",
-      "fecha": "2026-12-11 20:30:00",
-      "lugar": "TEATRO EL ESCAPE",
-      "direccion": "44 1443 entre 23 y 24, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104800-se-murio-el-gordito-muestra-de-alumnos?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/65/000325165.jpg"
-    },
-    {
       "titulo": "Estelares",
       "fecha": "2026-12-11 21:00:00",
       "lugar": "Teatro Argentino - Centro Provincial de las Artes",
@@ -996,27 +206,34 @@
       "disponibilidad": "disponible"
     },
     {
-      "titulo": "Attitude - tributo a Guns n' Roses",
+      "titulo": "Yunta de bueyes",
       "fecha": "2026-12-11 21:00:00",
-      "lugar": "Teatro Opera",
-      "direccion": "Calle 58 entre 10 y 11, La Plata",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/attitude-tributo-a-guns-n-roses-teatro-opera-20261130100523",
+      "lugar": "Teatro Abierto",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/yunta-de-bueyes-teatro-abierto-20261128140128",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg",
-      "precio": 34500,
-      "moneda": "ARS",
-      "disponibilidad": "disponible"
+      "imagen": "https://agendalaplata.ar/_fotos/20261128140129.jpg"
     },
     {
-      "titulo": "Corazones x Patanes - Patanes x Corazones",
+      "titulo": "Conventillo de la paloma",
       "fecha": "2026-12-11 21:00:00",
-      "lugar": "Casa Suiza",
+      "lugar": "Sala 30.11.30",
       "direccion": "",
-      "categoria": "otros",
-      "url": "https://agendalaplata.ar/evento/corazones-x-patanes-patanes-x-corazones-casa-suiza-20261130095734",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/conventillo-de-la-paloma-sala-30-11-30-20261207123736",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130095735.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261207123737.jpg"
+    },
+    {
+      "titulo": "El majebri - Noche de reggae música",
+      "fecha": "2026-12-11 21:00:00",
+      "lugar": "Guajira Bar",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
     },
     {
       "titulo": "Insignificante: el peso de lo que no se ve",
@@ -1037,24 +254,47 @@
       "sinopsis": "Ella intenta reconstruir su historia. La memoria se vuelve escenario y el cuerpo, prueba. Dos realidades entrelazadas pero sólo un desenlace. Una obra que explora el abuso de poder, la violencia de género y la salud mental."
     },
     {
-      "titulo": "Yunta de bueyes",
+      "titulo": "Silvia Iriondo con Pablo Fraguela",
       "fecha": "2026-12-11 21:00:00",
-      "lugar": "Teatro Abierto",
-      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/yunta-de-bueyes-teatro-abierto-20261128140128",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261128140129.jpg"
-    },
-    {
-      "titulo": "El majebri - Noche de reggae música",
-      "fecha": "2026-12-11 21:00:00",
-      "lugar": "Guajira Bar",
+      "lugar": "La Salamanca Centro de Cultura y Peña",
       "direccion": "",
       "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/el-majebri-noche-de-reggae-musica-guajira-bar-20261126134547",
+      "url": "https://agendalaplata.ar/evento/silvia-iriondo-con-pablo-fraguela-la-salamanca-centro-de-cultura-y-pena-20261203094124",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126134548.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261203094125.jpg"
+    },
+    {
+      "titulo": "Corazones x Patanes - Patanes x Corazones",
+      "fecha": "2026-12-11 21:00:00",
+      "lugar": "Casa Suiza",
+      "direccion": "",
+      "categoria": "otros",
+      "url": "https://agendalaplata.ar/evento/corazones-x-patanes-patanes-x-corazones-casa-suiza-20261130095734",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261130095735.jpg"
+    },
+    {
+      "titulo": "Attitude - tributo a Guns n' Roses",
+      "fecha": "2026-12-11 21:00:00",
+      "lugar": "Teatro Opera",
+      "direccion": "Calle 58 entre 10 y 11, La Plata",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/attitude-tributo-a-guns-n-roses-teatro-opera-20261130100523",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261130100524.jpg",
+      "precio": 34500,
+      "moneda": "ARS",
+      "disponibilidad": "disponible"
+    },
+    {
+      "titulo": "Sweet Lovers",
+      "fecha": "2026-12-11 21:00:00",
+      "lugar": "EL MEDIO ALJIBE",
+      "direccion": "11 e/66 y 67, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas97404-sweet-lovers?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
     },
     {
       "titulo": "Sentires",
@@ -1077,14 +317,40 @@
       "imagen": "https://www.passline.com/imagenes/eventos/syrah-y-doble-gota-en-espacio-live-579051-rec.jpg"
     },
     {
+      "titulo": "Fiesta de la Birra — jornada 1",
+      "fecha": "2026-12-11 21:00:00",
+      "lugar": "Parque Cívico",
+      "direccion": "Av. Montevideo y 10",
+      "categoria": "musica",
+      "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+      "fuente": "planilla",
+      "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+    },
+    {
       "titulo": "Sociedad Platense de Stand Up",
       "fecha": "2026-12-11 21:30:00",
       "lugar": "Tres Empanadas Comedia",
-      "direccion": "",
+      "direccion": "Calle 43 N°1349, La Plata",
       "categoria": "stand-up",
       "url": "https://agendalaplata.ar/evento/sociedad-platense-de-stand-up-tres-empanadas-comedia-20261123011729",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261123011730.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261123011730.jpg",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Checho Falco",
+        "Julián Dorati"
+      ],
+      "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia."
+    },
+    {
+      "titulo": "Living",
+      "fecha": "2026-12-11 21:30:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/living-escenario-40-20261206142614",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206142615.jpg"
     },
     {
       "titulo": "Muestras 1",
@@ -1097,6 +363,56 @@
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/32/000325532.jpg"
     },
     {
+      "titulo": "Desoído",
+      "fecha": "2026-12-11 21:30:00",
+      "lugar": "Calle UNO",
+      "direccion": "Calle 1 N° 236",
+      "categoria": "musica",
+      "url": "https://fervorba.com.ar/evento/desoido-calle-uno.html",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "The last dance",
+      "fecha": "2026-12-11 23:55:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/the-last-dance-ciudad-de-gatos-20261203095951",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203095952.jpg"
+    },
+    {
+      "titulo": "Concierto de Orquestas Escuela de Berisso y La Plata",
+      "fecha": "2026-12-12 10:30:00",
+      "lugar": "Colegio Canossiano",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://www.berissociudad.com.ar/La-Orquesta-Escuela-Municipal-cierra-2026-con-una-gran-agenda-de-conciertos-404903",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Retroferia Navidad",
+      "fecha": "2026-12-12 15:00:00",
+      "lugar": "Centro de Fomento Social y Cultural Progresista de La Loma - Espacio Belgrano",
+      "direccion": "",
+      "categoria": "infantil",
+      "url": "https://agendalaplata.ar/evento/retroferia-navidad-centro-de-fomento-social-y-cultural-progresista-de-la-loma-espacio-belgrano-20261207124756",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207124757.jpg"
+    },
+    {
+      "titulo": "Festival de cine al aire libre",
+      "fecha": "2026-12-12 16:00:00",
+      "lugar": "Espacio Beirut",
+      "direccion": "",
+      "categoria": "a-plasticas",
+      "url": "https://agendalaplata.ar/evento/festival-de-cine-al-aire-libre-espacio-beirut-20261207150609",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207150610.jpg"
+    },
+    {
       "titulo": "Meet Up de game devs",
       "fecha": "2026-12-12 17:00:00",
       "lugar": "La Culturosa",
@@ -1107,14 +423,75 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261121092623.jpg"
     },
     {
-      "titulo": "La espera",
+      "titulo": "Horacio Altuna en La Plata",
+      "fecha": "2026-12-12 18:00:00",
+      "lugar": "Espacio Crumb",
+      "direccion": "",
+      "categoria": "charlas",
+      "url": "https://agendalaplata.ar/evento/horacio-altuna-en-la-plata-espacio-crumb-20261208130527",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261208130528.jpg"
+    },
+    {
+      "sinopsis": "Abrecaminos al Sol – Muestra Anual 2026 Abrecaminos al sol presenta su Muestra Anual 2026, una propuesta que reúne danza y teatro en dos noches llenas de talento, expresión y emoción sobre el escenario.",
+      "titulo": "ABRECAMINOS AL SOL 2026",
+      "fecha": "2026-12-12 18:00:00",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "danza",
+      "url": "https://www.plateaunotickets.com/obra/10111/abrecaminos-al-sol-2026",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3455.jpeg"
+    },
+    {
+      "titulo": "Concierto Misa Criolla & Navidad Nuestra",
+      "fecha": "2026-12-12 19:00:00",
+      "lugar": "Teatro del Colegio Nuestra Señora de la Misericordia",
+      "direccion": "Calle 4 N° 374",
+      "categoria": "musica",
+      "url": "https://www.eventbrite.com.ar/e/concierto-misa-criolla-navidad-nuestra-tickets-2005404520906",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Flor Garrido - Buen tiempo - Solda",
       "fecha": "2026-12-12 20:00:00",
-      "lugar": "ESCENARIO-40",
+      "lugar": "Calle UNO, Casa de Cultura",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/flor-garrido-buen-tiempo-solda-calle-uno-casa-de-cultura-20261205205203",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261205205204.jpg"
+    },
+    {
+      "titulo": "Juan Piscitelli Trio",
+      "fecha": "2026-12-12 20:00:00",
+      "lugar": "Edificio Karakachoff - Centro de Arte UNLP",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/juan-piscitelli-trio-edificio-karakachoff-centro-de-arte-unlp-20261205130744",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261205130745.jpg"
+    },
+    {
+      "titulo": "Éramos tan flacos - Dir. Carlos Castro",
+      "fecha": "2026-12-12 20:00:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/eramos-tan-flacos-dir-carlos-castro-cine-club-proyecciones-terrestres-20261203101530",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101531.jpg"
+    },
+    {
+      "titulo": "La Espera",
+      "fecha": "2026-12-12 20:00:00",
+      "lugar": "Escenario 40",
       "direccion": "Calle 40 #1180, La Plata",
       "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104439-la-espera?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000325533.jpg"
+      "url": "https://agendalaplata.ar/evento/la-espera-escenario-40-20261206142435",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206142436.jpg"
     },
     {
       "titulo": "Las Ligas Menores, La Teoría del Caos y OK Pirámides",
@@ -1127,6 +504,46 @@
       "imagen": ""
     },
     {
+      "titulo": "Marina Fages",
+      "fecha": "2026-12-12 20:00:00",
+      "lugar": "Blondie Cultural",
+      "direccion": "Calle 11 N° 1075",
+      "categoria": "musica",
+      "url": "https://fervorba.com.ar/evento/marina-fages-en-blondie-cultural-blondie-cultural.html",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Mis Peores Enemigos",
+      "fecha": "2026-12-12 20:00:00",
+      "lugar": "Pura Vida Bar",
+      "direccion": "Diagonal 78",
+      "categoria": "musica",
+      "url": "https://fervorba.com.ar/evento/mis-peores-enemigos-pura-vida-bar.html",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "La Noche del Cazador - Dir. Charles Laughton",
+      "fecha": "2026-12-12 20:30:00",
+      "lugar": "Cine Select (Espacio INCAA)",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/la-noche-del-cazador-dir-charles-laughton-cine-select-espacio-incaa-20261206145155",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206145156.jpg"
+    },
+    {
+      "titulo": "¡Se murió el gordito!",
+      "fecha": "2026-12-12 20:30:00",
+      "lugar": "Teatro El Escape",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/se-murio-el-gordito-teatro-el-escape-20261207122841",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207122842.jpg"
+    },
+    {
       "titulo": "El cielo en una habitación",
       "fecha": "2026-12-12 20:30:00",
       "lugar": "Teatro Espacio 44",
@@ -1134,7 +551,13 @@
       "categoria": "teatro",
       "url": "https://agendalaplata.ar/evento/el-cielo-en-una-habitacion-teatro-espacio-44-20261126205607",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126205608.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261126205608.jpg",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Luis Millicay",
+        "Analia Sánchez"
+      ],
+      "sinopsis": "Dos relatos se cruzan. Un hombre desde su cuarto cuenta que finalmente - y una vez más - encontró a una mujer posible."
     },
     {
       "titulo": "Tan Bionica",
@@ -1148,6 +571,74 @@
       "precio": 80500,
       "moneda": "ARS",
       "disponibilidad": "disponible"
+    },
+    {
+      "titulo": "Conventillo de la paloma",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Sala 30.11.30",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/conventillo-de-la-paloma-sala-30-11-30-20261207123736",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207123737.jpg"
+    },
+    {
+      "titulo": "Trío Magnolia",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "La Mercería Teatro",
+      "direccion": "Calle 1 Nº 210, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Agusta Bermudez",
+        "Emilia Iacovino",
+        "María Eugenia Molinuevo",
+        "Sole Morales"
+      ],
+      "sinopsis": "Mezcla humor filoso, fracaso brillante y esa pregunta que nadie quiere hacerse en voz alta ¿ser o no ser? ¿brillar o desaparecer?"
+    },
+    {
+      "titulo": "La probation - Coronation",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Guajira Bar",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/la-probation-coronation-guajira-bar-20261126134948",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261126134949.jpg"
+    },
+    {
+      "titulo": "Uva Chinche Trio",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "La Plata",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/uva-chinche-trio-20261207135745",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207135746.jpg"
+    },
+    {
+      "titulo": "Fiesta retro",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Teatro Bar Cultural La Ferretería",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/fiesta-retro-teatro-bar-cultural-la-ferreteria-20261202223241",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261202223242.jpg"
+    },
+    {
+      "titulo": "Tarea Fina - La banda de Walter Sidoti",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Comunidad Ferroviaria",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/tarea-fina-la-banda-de-walter-sidoti-comunidad-ferroviaria-20261205131735",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261205131736.jpg"
     },
     {
       "titulo": "Delirio + Los Aspirantes",
@@ -1170,24 +661,14 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261125120218.jpg"
     },
     {
-      "titulo": "Trío Magnolia",
+      "titulo": "Xeito novo – Folk celta",
       "fecha": "2026-12-12 21:00:00",
-      "lugar": "La Mercería Teatro",
-      "direccion": "Calle 1 Nº 210, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/trio-magnolia-la-merceria-teatro-20261129163629",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261129163630.jpg"
-    },
-    {
-      "titulo": "La probation - Coronation",
-      "fecha": "2026-12-12 21:00:00",
-      "lugar": "Guajira Bar",
-      "direccion": "",
+      "lugar": "Casa Metro",
+      "direccion": "Calle 4, entre 51 y 53",
       "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/la-probation-coronation-guajira-bar-20261126134948",
+      "url": "https://agendalaplata.ar/evento/xeito-novo-folk-celta-casa-metro-20261207141433",
       "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126134949.jpg"
+      "imagen": "https://agendalaplata.ar/_fotos/20261207141434.jpg"
     },
     {
       "precio": 51750,
@@ -1200,7 +681,23 @@
       "categoria": "teatro",
       "url": "https://livepass.com.ar/events/el-unipersonal-de-lucho-mellera-en-la-sala-ginastera-teatro-argentino-la-plata",
       "fuente": "livepass",
-      "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/d54c6a0243da0216d82ea07b7b7ab75ae162e892.jpg?1792427153"
+      "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/d54c6a0243da0216d82ea07b7b7ab75ae162e892.jpg?1792427153",
+      "elenco": [
+        "Lucho Mellera"
+      ]
+    },
+    {
+      "titulo": "Dios es mujer",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas105092-dios-es-mujer?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000325600.jpg",
+      "precio": 20000,
+      "moneda": "ARS",
+      "disponibilidad": "disponible"
     },
     {
       "titulo": "Segundamano en Espacio Live! Último show del Año",
@@ -1211,16 +708,6 @@
       "url": "https://www.passline.com/eventos/segundamano-en-espacio-live-ultimo-show-del-ano",
       "fuente": "passline",
       "imagen": "https://www.passline.com/imagenes/eventos/fiestas.jpg"
-    },
-    {
-      "titulo": "Xeito Novo",
-      "fecha": "2026-12-12 21:00:00",
-      "lugar": "Sala C - Juan Falú - Casa Metro",
-      "direccion": "Calle 4, entre 51 y 53",
-      "categoria": "musica",
-      "url": "https://teatrina.com/obras/xeito-novo",
-      "fuente": "planilla",
-      "imagen": ""
     },
     {
       "titulo": "La nona",
@@ -1243,6 +730,36 @@
       "imagen": ""
     },
     {
+      "titulo": "Fiesta de la Birra — jornada 2",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Parque Cívico",
+      "direccion": "Av. Montevideo y 10",
+      "categoria": "musica",
+      "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+      "fuente": "planilla",
+      "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+    },
+    {
+      "titulo": "La Dimensión + Suplentes",
+      "fecha": "2026-12-12 21:00:00",
+      "lugar": "Centro Cultural Los Lobos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://saleplan.ar/buenos-aires/tolosa/planes/EKQE7GMWX7SY/la-dimension-y-suplentes",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Incomunicados",
+      "fecha": "2026-12-12 21:30:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/incomunicados-escenario-40-20261206142103",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206142104.jpg"
+    },
+    {
       "titulo": "Muestras 2",
       "fecha": "2026-12-12 21:30:00",
       "lugar": "ESCENARIO-40",
@@ -1251,6 +768,16 @@
       "url": "https://publico.alternativateatral.com/entradas104440-muestras-2?o=6",
       "fuente": "alternativa",
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/34/000325534.jpg"
+    },
+    {
+      "titulo": "Movimiento - Dir. Federico Barrios",
+      "fecha": "2026-12-12 22:00:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/movimiento-dir-federico-barrios-cine-club-proyecciones-terrestres-20261203101916",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101917.jpg"
     },
     {
       "titulo": "Vacío",
@@ -1273,6 +800,36 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
     },
     {
+      "titulo": "Una feria colectiva",
+      "fecha": "2026-12-13 05:00:00",
+      "lugar": "Calle UNO, Casa de Cultura",
+      "direccion": "",
+      "categoria": "taller",
+      "url": "https://agendalaplata.ar/evento/una-feria-colectiva-calle-uno-casa-de-cultura-20261206185612",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206185613.jpg"
+    },
+    {
+      "titulo": "Juntada fierrera",
+      "fecha": "2026-12-13 11:00:00",
+      "lugar": "Hogar del Padre Cajade",
+      "direccion": "",
+      "categoria": "ferias",
+      "url": "https://agendalaplata.ar/evento/juntada-fierrera-hogar-del-padre-cajade-20261203093319",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203093320.jpg"
+    },
+    {
+      "titulo": "Peña La Malcriada",
+      "fecha": "2026-12-13 13:00:00",
+      "lugar": "Rabieta",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/pena-la-malcriada-rabieta-20261207131052",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207131053.jpg"
+    },
+    {
       "titulo": "Torneo de Rompecabezas",
       "fecha": "2026-12-13 14:00:00",
       "lugar": "Centro Gallego de la Plata",
@@ -1291,6 +848,16 @@
       "url": "https://agendalaplata.ar/evento/voila-historias-que-llegan-crisoles-la-plata-centro-cultural-y-de-actividades-artisticas-20261126105115",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261126105116.jpg"
+    },
+    {
+      "titulo": "Feria Galponera - Feria Cultural",
+      "fecha": "2026-12-13 16:00:00",
+      "lugar": "Comunidad Ferroviaria",
+      "direccion": "",
+      "categoria": "ferias",
+      "url": "https://agendalaplata.ar/evento/feria-galponera-feria-cultural-comunidad-ferroviaria-20261205204712",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261205204713.jpg"
     },
     {
       "titulo": "La visita",
@@ -1313,6 +880,17 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261124160200.jpg"
     },
     {
+      "sinopsis": "Abrecaminos al Sol – Muestra Anual 2026 Abrecaminos al sol presenta su Muestra Anual 2026, una propuesta que reúne danza y teatro en dos noches llenas de talento, expresión y emoción sobre el escenario.",
+      "titulo": "ABRECAMINOS AL SOL 2026",
+      "fecha": "2026-12-13 20:00:00",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "danza",
+      "url": "https://www.plateaunotickets.com/obra/10113/abrecaminos-al-sol-2026",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3455.jpeg"
+    },
+    {
       "titulo": "Joaco Burgos presenta Desde lo profundo",
       "fecha": "2026-12-13 20:00:00",
       "lugar": "Ciudad de Gatos",
@@ -1323,10 +901,40 @@
       "imagen": ""
     },
     {
+      "titulo": "Hermann + Mal Momento",
+      "fecha": "2026-12-13 20:00:00",
+      "lugar": "Blondie Cultural",
+      "direccion": "Calle 11 N° 1075",
+      "categoria": "musica",
+      "url": "https://delrock.ar/agenda/hermann-y-mal-momento-en-blondie-la-plata-13-diciembre/",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Juguetería “El Escape” - Muestra de alumnos",
+      "fecha": "2026-12-13 20:30:00",
+      "lugar": "Teatro El Escape",
+      "direccion": "44 1443 entre 23 y 24, La Plata",
+      "categoria": "infantil",
+      "url": "https://agendalaplata.ar/evento/jugueteria-el-escape-teatro-el-escape-20261207122643",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207122644.jpg"
+    },
+    {
+      "titulo": "Éramos tan flacos - Dir. Carlos Castro",
+      "fecha": "2026-12-13 20:30:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/eramos-tan-flacos-dir-carlos-castro-cine-club-proyecciones-terrestres-20261203101530",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101531.jpg"
+    },
+    {
       "titulo": "Maybe - Teatro",
       "fecha": "2026-12-13 20:30:00",
       "lugar": "Área Chica",
-      "direccion": "",
+      "direccion": "Boulevard 83 403, La Plata",
       "categoria": "teatro",
       "url": "https://agendalaplata.ar/evento/maybe-teatro-area-chica-20261201155842",
       "fuente": "genda",
@@ -1343,16 +951,6 @@
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/20/000325020.jpg"
     },
     {
-      "titulo": "Juguetería “El Escape” - Muestra de alumnos",
-      "fecha": "2026-12-13 20:30:00",
-      "lugar": "TEATRO EL ESCAPE",
-      "direccion": "44 1443 entre 23 y 24, La Plata",
-      "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104801-jugueteria-el-escape-muestra-de-alumnos?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/66/000325166.jpg"
-    },
-    {
       "precio": 69000,
       "moneda": "ARS",
       "disponibilidad": "disponible",
@@ -1366,6 +964,46 @@
       "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/02a0cc26d293b7db8686a3fe5a5d21f9c4b8ff58.jpg?1786479847"
     },
     {
+      "titulo": "Transitus",
+      "fecha": "2026-12-13 21:00:00",
+      "lugar": "Dynamo Teatro",
+      "direccion": "Calle 17 1754, esquina 68",
+      "categoria": "danza",
+      "url": "https://teatrina.com/obras/transitus",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Fiesta de la Birra — jornada 3",
+      "fecha": "2026-12-13 21:00:00",
+      "lugar": "Parque Cívico",
+      "direccion": "Av. Montevideo y 10",
+      "categoria": "musica",
+      "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+      "fuente": "planilla",
+      "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+    },
+    {
+      "titulo": "Postales de una humanidad ensordecida",
+      "fecha": "2026-12-14 20:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas105098-postales-de-una-humanidad-ensordecida?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/03/000325603.jpg"
+    },
+    {
+      "titulo": "Concierto de grupos de cámara de la Orquesta Escuela",
+      "fecha": "2026-12-15 12:30:00",
+      "lugar": "Sala Piazzolla - Teatro Argentino",
+      "direccion": "Av. 51 entre 9 y 10",
+      "categoria": "musica",
+      "url": "https://www.berissociudad.com.ar/La-Orquesta-Escuela-Municipal-cierra-2026-con-una-gran-agenda-de-conciertos-404903",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
       "titulo": "Gala AB Passion Dance",
       "fecha": "2026-12-15 20:30:00",
       "lugar": "Doble-T",
@@ -1376,12 +1014,94 @@
       "imagen": ""
     },
     {
+      "titulo": "Feliz Navidad, Mr. Lawrence - Dir. Nagisa Ôshima",
+      "fecha": "2026-12-16 20:00:00",
+      "lugar": "Cine Ecoselect (Espacio INCAA)",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/feliz-navidad-mr-lawrence-dir-nagisa-oshima-cine-ecoselect-espacio-incaa-20261206144406",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206144407.jpg"
+    },
+    {
+      "titulo": "Noticias varias de un futuro incierto",
+      "fecha": "2026-12-16 20:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas105099-noticias-varias-de-un-futuro-incierto?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/04/000325604.jpg"
+    },
+    {
+      "titulo": "¡It's a Wonderful Life! - Dir. Frank Capra",
+      "fecha": "2026-12-16 20:30:00",
+      "lugar": "Cine Select (Espacio INCAA)",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/it-s-a-wonderful-life-dir-frank-capra-cine-select-espacio-incaa-20261206144936",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206144937.jpg"
+    },
+    {
       "titulo": "Aladdín - Muestra Taller de montaje Espacio PlanVe",
       "fecha": "2026-12-16 20:30:00",
       "lugar": "Doble-T",
       "direccion": "Calle 23 565, entre 43 y 44",
       "categoria": "teatro",
       "url": "https://teatrina.com/obras/aladdin-muestra-taller-de-montaje-espacio-planve",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "sinopsis": "Muestra Anual de Canto 2026 Llega al Cine-Teatro Municipal Brandsen la Muestra Anual de Canto, a cargo de la profesora Roxana García.",
+      "titulo": "MUESTRA ANUAL DE CANTO",
+      "fecha": "2026-12-16 21:00:00",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://www.plateaunotickets.com/obra/10144/muestra-anual-de-canto",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3488.jpeg"
+    },
+    {
+      "titulo": "Entre dos mundos - Medium",
+      "fecha": "2026-12-17 18:00:00",
+      "lugar": "Sala 30.11.30",
+      "direccion": "",
+      "categoria": "charlas",
+      "url": "https://agendalaplata.ar/evento/entre-dos-mundos-medium-sala-30-11-30-20261207124314",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207124315.jpg"
+    },
+    {
+      "sinopsis": "Fashion Event Brandsen CV Productions presenta Fashion Event Brandsen, una propuesta que reúne desfile, moda y espectáculo en una noche especial para disfrutar de todo el glamour y el talento sobre la pasarela.",
+      "titulo": "FASHION EVENT BRANDSEN",
+      "fecha": "2026-12-17 19:00:00",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "otros",
+      "url": "https://www.plateaunotickets.com/obra/10168/fashion-event-brandsen",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3511.jpeg"
+    },
+    {
+      "titulo": "Jarana Groove #4: CrewRod, Ekathé y Pikaflores",
+      "fecha": "2026-12-17 19:00:00",
+      "lugar": "Casa Jirón",
+      "direccion": "Calle 59 N° 886",
+      "categoria": "musica",
+      "url": "https://www.quehacemos.com.ar/eventos/jarana-groove-4-ekathe-crewrod-pikaflores-81210",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Fran Cadierno y Matías J. Olmedo — doble presentación de disco",
+      "fecha": "2026-12-17 20:00:00",
+      "lugar": "La Maga Club de Arte",
+      "direccion": "Calle 1 N° 177",
+      "categoria": "musica",
+      "url": "https://comunidadfusa.com/fechas/1030-fran-cadierno-matias-j-olmedo-en-la-maga-club-de-arte",
       "fuente": "planilla",
       "imagen": ""
     },
@@ -1396,6 +1116,36 @@
       "imagen": ""
     },
     {
+      "titulo": "Guardianes del Bosque Mágico",
+      "fecha": "2026-12-17 20:30:00",
+      "lugar": "Dynamo Teatro",
+      "direccion": "Calle 17 1754, esquina 68",
+      "categoria": "teatro",
+      "url": "https://teatrina.com/obras/guardianes-del-bosque-magico",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Dum Chica + Miedo Puro",
+      "fecha": "2026-12-18 20:00:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "Calle 71 1099, esquina 17",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/dum-chica-miedo-puro-ciudad-de-gatos-20261203100651",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203100652.jpg"
+    },
+    {
+      "titulo": "Los celos ¿son lógicos?",
+      "fecha": "2026-12-18 20:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "Calle 40 #1180, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/los-celos-son-logicos-escenario-40-20261206141923",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141924.jpg"
+    },
+    {
       "titulo": "Festejo 5 años de Llagas",
       "fecha": "2026-12-18 20:00:00",
       "lugar": "Guajira Bar",
@@ -1406,14 +1156,35 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261126181236.jpg"
     },
     {
-      "titulo": "Los celos son lógicos",
+      "sinopsis": "Kalimba presenta “Instinto Animal” – Primera Gala de Carnaval Kalimba presenta “Instinto Animal”, su primera Gala de Carnaval, una propuesta que invita a disfrutar de la fuerza, el color y la magia del carnaval sobre el escenario.",
+      "titulo": "KALIMBA INSTINTO ANIMAL",
       "fecha": "2026-12-18 20:00:00",
-      "lugar": "ESCENARIO-40",
-      "direccion": "Calle 40 #1180, La Plata",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://www.plateaunotickets.com/obra/10166/kalimba-instinto-animal",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3509.jpeg"
+    },
+    {
+      "titulo": "Los árboles mueren de pie",
+      "fecha": "2026-12-18 20:00:00",
+      "lugar": "Teatro de Cámara de City Bell",
+      "direccion": "Diagonal 4 Urquiza 347",
       "categoria": "teatro",
-      "url": "https://publico.alternativateatral.com/entradas104441-los-celos-son-logicos?o=6",
-      "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/45/000324545.jpg"
+      "url": "https://www.eventbrite.com.ar/e/los-arboles-mueren-de-pie-tickets-2005434770383",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Bratters",
+      "fecha": "2026-12-18 20:00:00",
+      "lugar": "Blondie Cultural",
+      "direccion": "Calle 11 N° 1073",
+      "categoria": "musica",
+      "url": "https://pogo.ar/evento/vie-18-12-la-plata-2026-12-18/",
+      "fuente": "planilla",
+      "imagen": ""
     },
     {
       "titulo": "Noche de danza 2026",
@@ -1424,6 +1195,26 @@
       "url": "https://agendalaplata.ar/evento/noche-de-danza-2026-pasillo-9-20261126120946",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261126120947.jpg"
+    },
+    {
+      "titulo": "Charo López - Cantamos fatal",
+      "fecha": "2026-12-18 21:00:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/charo-lopez-cantamos-fatal-ciudad-de-gatos-20261203094422",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203094423.jpg"
+    },
+    {
+      "titulo": "Sobredosis de soda",
+      "fecha": "2026-12-18 21:00:00",
+      "lugar": "El Teatro BAR",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/sobredosis-de-soda-el-teatro-bar-20261207142143",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261207142144.jpg"
     },
     {
       "titulo": "MATCH- TEATRO DEPORTE Y HUMOR",
@@ -1446,12 +1237,32 @@
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
     },
     {
+      "titulo": "Sueño Stereo",
+      "fecha": "2026-12-18 21:00:00",
+      "lugar": "Casa Suiza",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://www.passline.com/eventos/sueno-stereo-586502",
+      "fuente": "passline",
+      "imagen": "https://www.passline.com/imagenes/eventos/sueno-stereo-586502-rec.jpg"
+    },
+    {
       "titulo": "300 milímetros",
       "fecha": "2026-12-18 21:00:00",
       "lugar": "Dynamo Teatro",
       "direccion": "Calle 17 1754, esquina 68",
       "categoria": "teatro",
       "url": "https://teatrina.com/obras/300-milimetros",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Enemigos del Sol",
+      "fecha": "2026-12-18 21:00:00",
+      "lugar": "Teatro René Favaloro",
+      "direccion": "Calle 67 entre 116 y 117",
+      "categoria": "musica",
+      "url": "https://dondetoca.app/enemigos-del-sol/2026-12-18-teatro-rene-favaloro-la-plata",
       "fuente": "planilla",
       "imagen": ""
     },
@@ -1466,6 +1277,16 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261123011730.jpg"
     },
     {
+      "titulo": "Las de barranco (pasaje escogido) + Ladran, Che + Simón",
+      "fecha": "2026-12-18 21:30:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/las-de-barranco-pasaje-escogido-ladran-che-simon-escenario-40-20261206141709",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141710.jpg"
+    },
+    {
       "titulo": "Muestras 3",
       "fecha": "2026-12-18 21:30:00",
       "lugar": "ESCENARIO-40",
@@ -1476,6 +1297,37 @@
       "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/35/000325535.jpg"
     },
     {
+      "titulo": "La Noche de las Ferias",
+      "fecha": "2026-12-19 17:00:00",
+      "lugar": "Meridiano V",
+      "direccion": "",
+      "categoria": "ferias",
+      "url": "https://agendalaplata.ar/evento/la-noche-de-las-ferias-meridiano-v-20261205131339",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261205131340.jpg"
+    },
+    {
+      "sinopsis": "Glow Up Dance – Muestra Anual 2025. La Dirección de Cultura invita a disfrutar de la Muestra Anual de Glow Up Dance de San Vicente, un evento donde lxs bailarines desplegarán todo su talento sobre el escenario.",
+      "titulo": "MUESTRA ANUAL GLOW UP 2026",
+      "fecha": "2026-12-19 17:00:00",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "direccion": "",
+      "categoria": "danza",
+      "url": "https://www.plateaunotickets.com/obra/10073/muestra-anual-glow-up-2026",
+      "fuente": "plateauno",
+      "imagen": "https://ventas.plateaunotickets.com/img/obras/3422.jpeg"
+    },
+    {
+      "titulo": "Las fiestas de los que no están",
+      "fecha": "2026-12-19 18:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/las-fiestas-de-los-que-no-estan-escenario-40-20261206141023",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141024.jpg"
+    },
+    {
       "titulo": "Muestras 7",
       "fecha": "2026-12-19 18:00:00",
       "lugar": "ESCENARIO-40",
@@ -1483,7 +1335,7 @@
       "categoria": "teatro",
       "url": "https://publico.alternativateatral.com/entradas104446-muestras-7?o=6",
       "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/49/000324549.jpg"
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/56/000325656.jpg"
     },
     {
       "titulo": "Nostalgia fest vol.1 -> Prediccion + Villanueva + Etilica",
@@ -1496,6 +1348,26 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261130102639.jpg"
     },
     {
+      "titulo": "El príncipe de Nanawa - Dir. Clarisa Navas",
+      "fecha": "2026-12-19 20:00:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/el-principe-de-nanawa-dir-clarisa-navas-cine-club-proyecciones-terrestres-20261203101721",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101722.jpg"
+    },
+    {
+      "titulo": "Alma",
+      "fecha": "2026-12-19 20:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/alma-escenario-40-20261206141457",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141458.jpg"
+    },
+    {
       "titulo": "Muestras 4",
       "fecha": "2026-12-19 20:00:00",
       "lugar": "ESCENARIO-40",
@@ -1503,37 +1375,17 @@
       "categoria": "teatro",
       "url": "https://publico.alternativateatral.com/entradas104443-muestras-4?o=6",
       "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/40/000324540.jpg"
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000325633.jpg"
     },
     {
-      "titulo": "La navidad de Baccarat",
-      "fecha": "2026-12-19 21:00:00",
-      "lugar": "Casa Suiza",
-      "direccion": "",
+      "titulo": "Winona Riders",
+      "fecha": "2026-12-19 20:00:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "Calle 71 N° 1099",
       "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/la-navidad-de-baccarat-casa-suiza-20261130095529",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261130095530.jpg"
-    },
-    {
-      "titulo": "1999 pequeño testamento apócrifo",
-      "fecha": "2026-12-19 21:00:00",
-      "lugar": "Sala 420",
-      "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
-      "categoria": "teatro",
-      "url": "https://agendalaplata.ar/evento/1999-pequeno-testamento-apocrifo-sala-420-20261202221059",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261202221100.jpg"
-    },
-    {
-      "titulo": "Fecha Desastrosa Vol. 2",
-      "fecha": "2026-12-19 21:00:00",
-      "lugar": "Guajira Bar",
-      "direccion": "",
-      "categoria": "musica",
-      "url": "https://agendalaplata.ar/evento/fecha-desastrosa-vol-2-guajira-bar-20261126180913",
-      "fuente": "genda",
-      "imagen": "https://agendalaplata.ar/_fotos/20261126180914.jpg"
+      "url": "https://pogo.ar/evento/winona-riders-la-plata-2026-12-19/",
+      "fuente": "planilla",
+      "imagen": ""
     },
     {
       "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
@@ -1546,17 +1398,64 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261128141726.jpg"
     },
     {
-      "precio": 74750,
-      "moneda": "ARS",
+      "titulo": "Fecha Desastrosa Vol. 2",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "Guajira Bar",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/fecha-desastrosa-vol-2-guajira-bar-20261126180913",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261126180914.jpg"
+    },
+    {
+      "titulo": "1999 pequeño testamento apócrifo",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "Sala 420",
+      "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/1999-pequeno-testamento-apocrifo-sala-420-20261202221059",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261202221100.jpg",
       "disponibilidad": "disponible",
+      "elenco": [
+        "Juan Franzese",
+        "Facundo Manuel",
+        "Tatiana Torre Marelli"
+      ],
+      "sinopsis": "Se viene el fin de siglo XX en Taparió y la espera del nuevo milenio motiva a Grosso y a Cámara a realizar el mejor programa de televisión."
+    },
+    {
       "titulo": "Él Mató a un Policía Motorizado en el Hipódromo de La Plata",
       "fecha": "2026-12-19 21:00:00",
       "lugar": "Hipódromo de La Plata",
       "direccion": "Av. 44 y 115, La Plata",
       "categoria": "musica",
-      "url": "https://livepass.com.ar/events/el-mato-a-un-policia-motorizado-en-el-hipodromo-de-la-plata",
-      "fuente": "livepass",
-      "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/19549357c924c647d496f1d09804a130c9a21891.jpg?1790787928"
+      "url": "https://agendalaplata.ar/evento/el-mato-a-un-policia-motorizado-hipodromo-de-la-plata-20261208150758",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261208150759.jpg",
+      "precio": 74750,
+      "moneda": "ARS",
+      "disponibilidad": "disponible"
+    },
+    {
+      "titulo": "La navidad de Baccarat",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "Casa Suiza",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/la-navidad-de-baccarat-casa-suiza-20261130095529",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261130095530.jpg"
+    },
+    {
+      "titulo": "Amor: espejo, ilusión y virtualidad onírica",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas105167-amor-espejo-ilusion-y-virtualidad-onirica?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/35/000325735.jpg"
     },
     {
       "titulo": "Bella en vivo",
@@ -1589,6 +1488,36 @@
       "imagen": ""
     },
     {
+      "titulo": "Perro Andaluz — música de Serú Girán",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "Raíces del Dawson",
+      "direccion": "Nueva York y Marsella",
+      "categoria": "musica",
+      "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
+      "fuente": "planilla",
+      "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
+    },
+    {
+      "titulo": "Delfino + Transeúntes en Trance",
+      "fecha": "2026-12-19 21:00:00",
+      "lugar": "Puerta B",
+      "direccion": "Montevideo y 18",
+      "categoria": "musica",
+      "url": "https://comunidadfusa.com/fechas/1035-delfino-en-puerta-b",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Panteras del '74 + Nos faltaba paz",
+      "fecha": "2026-12-19 21:30:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/panteras-del-74-nos-faltaba-paz-escenario-40-20261206141339",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141340.jpg"
+    },
+    {
       "titulo": "Muestras 5",
       "fecha": "2026-12-19 21:30:00",
       "lugar": "ESCENARIO-40",
@@ -1596,7 +1525,7 @@
       "categoria": "teatro",
       "url": "https://publico.alternativateatral.com/entradas104444-muestras-5?o=6",
       "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000325536.jpg"
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/57/000325657.jpg"
     },
     {
       "titulo": "HUMORISIMAS",
@@ -1609,6 +1538,76 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
     },
     {
+      "titulo": "Esperando la Carroza",
+      "fecha": "2026-12-19 23:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/esperando-la-carroza-escenario-40-20261206141132",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206141133.jpg"
+    },
+    {
+      "titulo": "Miss Bolivia + Sindicato Argentino de Boleros",
+      "fecha": "2026-12-19 23:55:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/miss-bolivia-sindicato-argentino-de-boleros-ciudad-de-gatos-20261203100445",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203100446.jpg"
+    },
+    {
+      "titulo": "Gateo: Sindicato Argentino de Boleros, Miss Bolivia y Denis y las Perlas",
+      "fecha": "2026-12-19 23:59:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "Calle 71 N° 1099",
+      "categoria": "musica",
+      "url": "https://pogo.ar/evento/gateo-ft-sindicato-arg-de-boleros-miss-bolivia-denis-y-las-perlas-la-plata-2026-12-19/",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "La Espera",
+      "fecha": "2026-12-20 18:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/la-espera-escenario-40-20261206142435",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206142436.jpg"
+    },
+    {
+      "titulo": "Club de Lectura Silenciosa",
+      "fecha": "2026-12-20 18:00:00",
+      "lugar": "La Plata",
+      "direccion": "",
+      "categoria": "charlas",
+      "url": "https://agendalaplata.ar/evento/club-de-lectura-silenciosa-20261203091913",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203091914.jpg"
+    },
+    {
+      "titulo": "Movimiento - Dir. Federico Barrios",
+      "fecha": "2026-12-20 20:00:00",
+      "lugar": "Cine Club Proyecciones Terrestres",
+      "direccion": "",
+      "categoria": "cine",
+      "url": "https://agendalaplata.ar/evento/movimiento-dir-federico-barrios-cine-club-proyecciones-terrestres-20261203101916",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203101917.jpg"
+    },
+    {
+      "titulo": "Teatro a la Carta",
+      "fecha": "2026-12-20 20:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/teatro-a-la-carta-escenario-40-20261206140902",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206140903.jpg"
+    },
+    {
       "titulo": "El guionista no aparece en la foto",
       "fecha": "2026-12-20 20:00:00",
       "lugar": "ESCENARIO-40",
@@ -1616,7 +1615,17 @@
       "categoria": "teatro",
       "url": "https://publico.alternativateatral.com/entradas104447-el-guionista-no-aparece-en-la-foto?o=6",
       "fuente": "alternativa",
-      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/41/000324541.jpg"
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/59/000325659.jpg"
+    },
+    {
+      "titulo": "Ella salta con la camisa en llamas de estrella en estrella",
+      "fecha": "2026-12-20 20:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas105168-ella-salta-con-la-camisa-en-llamas-de-estrella-en-estrella?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/36/000325736.jpg"
     },
     {
       "titulo": "300 milímetros",
@@ -1649,6 +1658,16 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261128141726.jpg"
     },
     {
+      "titulo": "Sinfonía de Navidad",
+      "fecha": "2026-12-20 21:00:00",
+      "lugar": "Basílica del Sagrado Corazón de Jesús",
+      "direccion": "Diagonal 73 N° 1397",
+      "categoria": "musica",
+      "url": "https://www.eventbrite.com/e/sinfonia-de-navidad-tickets-2005149429922",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
       "titulo": "Muestra de fin de año",
       "fecha": "2026-12-21 20:30:00",
       "lugar": "Espacio Doble-T",
@@ -1657,6 +1676,54 @@
       "url": "https://agendalaplata.ar/evento/muestra-de-fin-de-ano-espacio-doble-t-20261128140602",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261128140603.jpg"
+    },
+    {
+      "titulo": "Otra estúpida razón para no morir (en otoño)",
+      "fecha": "2026-12-21 21:00:00",
+      "lugar": "TEATRO ABIERTO",
+      "direccion": "38 e/ 20 y 21 n 1263, La Plata",
+      "categoria": "teatro",
+      "url": "https://publico.alternativateatral.com/entradas103620-otra-estupida-razon-para-no-morir-en-otono?o=6",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/00/000322600.jpg",
+      "precio": 25000,
+      "moneda": "ARS",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Chany Cejas",
+        "Franco Luna Serafini"
+      ],
+      "sinopsis": "Harta de vivir en la monotonía de Montesolo, Soledad tiene una idea que revolucionará al pueblo y le dará, por fin, la consagración que ella merece. Su padre estaría orgulloso. Lamentablemente la única persona con la que cuenta es Susana."
+    },
+    {
+      "titulo": "Caracol a Contramano: 20 años — segunda vuelta",
+      "fecha": "2026-12-21 21:00:00",
+      "lugar": "Pura Vida Bar",
+      "direccion": "Diagonal 78",
+      "categoria": "musica",
+      "url": "https://quevibra.com.ar/evento/caracol-a-contramano-20-anos-segunda-vuelta-b424f545-8446-49f7-a328-cd0194ea291e",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "4.ª Muestra de Danzas del Club Deportivo La Plata - Gala de Verano",
+      "fecha": "2026-12-22 20:30:00",
+      "lugar": "Doble-T",
+      "direccion": "Calle 23 565, entre 43 y 44",
+      "categoria": "danza",
+      "url": "https://teatrina.com/obras/4a-muestra-de-danzas-del-club-deportivo-la-plata-gala-de-verano",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "titulo": "Navidad de Todos, Todos, Todos",
+      "fecha": "2026-12-23 21:00:00",
+      "lugar": "Plaza Moreno",
+      "direccion": "Calle 12 y 51",
+      "categoria": "otros",
+      "url": "https://www.labuenainfo.com/noticia/el-mercado-regional-se-suma-a-navidad-de-todos-con-una-colecta-de-alimentos",
+      "fuente": "planilla",
+      "imagen": ""
     },
     {
       "titulo": "HUMORISIMAS",
@@ -1669,6 +1736,43 @@
       "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
     },
     {
+      "titulo": "Navigatos",
+      "fecha": "2026-12-24 23:59:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "Calle 71 N° 1099",
+      "categoria": "musica",
+      "url": "https://pogo.ar/evento/navigatos-la-plata-2026-12-24/",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
+      "precio": 22000,
+      "moneda": "ARS",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Rodrigo Mauregui"
+      ],
+      "sinopsis": "Un actor encerrado en un departamento oscuro, acompañado por un espejo y su propia soledad, revive los personajes que nunca llegó a interpretar.",
+      "titulo": "Luces en el espejo",
+      "fecha": "2026-12-25 19:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "Calle 40 Nº 1180, La Plata",
+      "categoria": "teatro",
+      "url": "https://teatrocerca.com.ar/obra/luces-en-el-espejo/funcion/la-plata/escenario-40/25-diciembre-2026",
+      "fuente": "teatrocerca",
+      "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831182315-a0708146.webp"
+    },
+    {
+      "titulo": "Luces en el espejo - Última función",
+      "fecha": "2026-12-26 19:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "Calle 40 #1180, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/luces-en-el-espejo-ultima-funcion-escenario-40-20261206143353",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206143354.jpg"
+    },
+    {
       "titulo": "Alika - puro Reggae Music",
       "fecha": "2026-12-26 21:00:00",
       "lugar": "Guajira Bar",
@@ -1677,6 +1781,68 @@
       "url": "https://agendalaplata.ar/evento/alika-puro-reggae-music-guajira-bar-20261126181704",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261126181705.jpg"
+    },
+    {
+      "titulo": "Los Hermanos Herrera — Pa las fiestas",
+      "fecha": "2026-12-26 21:00:00",
+      "lugar": "Raíces del Dawson",
+      "direccion": "Nueva York y Marsella",
+      "categoria": "musica",
+      "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
+      "fuente": "planilla",
+      "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
+    },
+    {
+      "titulo": "Empoederadas",
+      "fecha": "2026-12-26 21:30:00",
+      "lugar": "Escenario 40",
+      "direccion": "Calle 40 #1180, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/empoederadas-escenario-40-20261206143141",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206143142.jpg",
+      "precio": 22000,
+      "moneda": "ARS",
+      "disponibilidad": "disponible",
+      "elenco": [
+        "Martín Alvarez",
+        "Ivana Barcelona",
+        "Alana Bilbao",
+        "Cecilia Bucolo",
+        "Sabrina Lauría",
+        "Damián Papasodaro"
+      ],
+      "sinopsis": "La obra presenta cuatro cuentos clásicos de Poe (Corazón delator/ Gato negro/ Berenice/ La máscara de la muerte roja), desde una perspectiva feminista. No es solo una obra de teatro. Es una experiencia de vida"
+    },
+    {
+      "titulo": "Mortal kumbia edición mantecolera",
+      "fecha": "2026-12-26 23:00:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/mortal-kumbia-edicion-mantecolera-ciudad-de-gatos-20261203100324",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203100325.jpg"
+    },
+    {
+      "titulo": "Monstruos",
+      "fecha": "2026-12-27 20:00:00",
+      "lugar": "Escenario 40",
+      "direccion": "Calle 40 #1180, La Plata",
+      "categoria": "teatro",
+      "url": "https://agendalaplata.ar/evento/monstruos-escenario-40-20261206143604",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261206143605.jpg"
+    },
+    {
+      "titulo": "La Isla - Show de Alumnas 2026",
+      "fecha": "2026-12-27 20:30:00",
+      "lugar": "Doble-T",
+      "direccion": "Calle 23 565, entre 43 y 44",
+      "categoria": "musica",
+      "url": "https://teatrina.com/obras/la-isla-show-de-alumnas-2026",
+      "fuente": "planilla",
+      "imagen": ""
     },
     {
       "titulo": "Salí del Garaje — Festival de cierre",
@@ -1689,6 +1855,16 @@
       "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
     },
     {
+      "titulo": "En Bajada",
+      "fecha": "2026-12-30 21:00:00",
+      "lugar": "Pura Vida Bar",
+      "direccion": "Diagonal 78",
+      "categoria": "musica",
+      "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
+      "fuente": "planilla",
+      "imagen": ""
+    },
+    {
       "titulo": "HUMORISIMAS",
       "fecha": "2026-12-30 22:30:00",
       "lugar": "Centro cultural Buena Vista",
@@ -1697,6 +1873,16 @@
       "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
       "fuente": "genda",
       "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
+    },
+    {
+      "titulo": "Post brindis",
+      "fecha": "2026-12-31 23:55:00",
+      "lugar": "Ciudad de Gatos",
+      "direccion": "",
+      "categoria": "musica",
+      "url": "https://agendalaplata.ar/evento/post-brindis-ciudad-de-gatos-20261203094723",
+      "fuente": "genda",
+      "imagen": "https://agendalaplata.ar/_fotos/20261203094724.jpg"
     },
     {
       "titulo": "Essencia Brasil en vivo - Homenaje a Djavan",
@@ -1746,6 +1932,16 @@
       "url": "https://livepass.com.ar/events/marky-ramone-en-el-teatro-opera-lp-2026-05-05",
       "fuente": "livepass",
       "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/289166e3fa0b0d13968d9a399877b45384e2a03f.jpg?1792770200"
+    },
+    {
+      "titulo": "Experiencia Dalia Gutmann",
+      "fecha": "2027-05-08 21:00:00",
+      "lugar": "TEATRO MUNICIPAL COLISEO PODESTÁ",
+      "direccion": "Calle 10 Nº 733, e/ 46 y 47, La Plata",
+      "categoria": "teatro",
+      "url": "https://www.daliagutmann.com.ar/",
+      "fuente": "alternativa",
+      "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/09/000310109.jpg"
     }
   ]
 }

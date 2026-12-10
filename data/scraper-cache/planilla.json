@@ -10,16 +10,6 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
   },
   {
-    "titulo": "Muestra anual Asymmetrical: Pole & Dance",
-    "fecha": "2026-12-08 16:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "danza",
-    "url": "https://teatrina.com/obras/muestra-anual-asymmetrical-pole-y-dance",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "K4 + Jai Yia + Fraxu",
     "fecha": "2026-12-11 20:00:00",
     "lugar": "Ciudad de Gatos",
@@ -36,16 +26,6 @@
     "direccion": "Calle 4, entre 51 y 53",
     "categoria": "musica",
     "url": "https://teatrina.com/obras/xeito-novo",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "El Gran Showman - Muestra Taller de montaje Espacio PlanVe",
-    "fecha": "2026-12-09 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/el-gran-showman-muestra-taller-de-montaje-espacio-planve",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -86,16 +66,6 @@
     "direccion": "Calle 71 1099, esquina 17",
     "categoria": "musica",
     "url": "https://teatrina.com/obras/las-ligas-menores-la-teoria-del-caos-y-ok-piramides",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Gran muestra anual 2026: Studio Phoenix, quinta edición",
-    "fecha": "2026-12-08 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "danza",
-    "url": "https://teatrina.com/obras/gran-muestra-anual-2026-studio-phoenix-quinta-edicion",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -276,6 +246,276 @@
     "direccion": "Calle 23 565, entre 43 y 44",
     "categoria": "musica",
     "url": "https://teatrina.com/obras/la-isla-show-de-alumnas-2026",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Perro Andaluz — música de Serú Girán",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Raíces del Dawson",
+    "direccion": "Nueva York y Marsella",
+    "categoria": "musica",
+    "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
+    "fuente": "planilla",
+    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
+  },
+  {
+    "titulo": "Los Hermanos Herrera — Pa las fiestas",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Raíces del Dawson",
+    "direccion": "Nueva York y Marsella",
+    "categoria": "musica",
+    "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
+    "fuente": "planilla",
+    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
+  },
+  {
+    "titulo": "Fiesta de la Birra — jornada 1",
+    "fecha": "2026-12-11 21:00:00",
+    "lugar": "Parque Cívico",
+    "direccion": "Av. Montevideo y 10",
+    "categoria": "musica",
+    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+    "fuente": "planilla",
+    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+  },
+  {
+    "titulo": "Desoído",
+    "fecha": "2026-12-11 21:30:00",
+    "lugar": "Calle UNO",
+    "direccion": "Calle 1 N° 236",
+    "categoria": "musica",
+    "url": "https://fervorba.com.ar/evento/desoido-calle-uno.html",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Fiesta de la Birra — jornada 2",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "Parque Cívico",
+    "direccion": "Av. Montevideo y 10",
+    "categoria": "musica",
+    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+    "fuente": "planilla",
+    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+  },
+  {
+    "titulo": "Concierto de Orquestas Escuela de Berisso y La Plata",
+    "fecha": "2026-12-12 10:30:00",
+    "lugar": "Colegio Canossiano",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://www.berissociudad.com.ar/La-Orquesta-Escuela-Municipal-cierra-2026-con-una-gran-agenda-de-conciertos-404903",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Marina Fages",
+    "fecha": "2026-12-12 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "Calle 11 N° 1075",
+    "categoria": "musica",
+    "url": "https://fervorba.com.ar/evento/marina-fages-en-blondie-cultural-blondie-cultural.html",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Mis Peores Enemigos",
+    "fecha": "2026-12-12 20:00:00",
+    "lugar": "Pura Vida Bar",
+    "direccion": "Diagonal 78",
+    "categoria": "musica",
+    "url": "https://fervorba.com.ar/evento/mis-peores-enemigos-pura-vida-bar.html",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "La Dimensión + Suplentes",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "Centro Cultural Los Lobos",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://saleplan.ar/buenos-aires/tolosa/planes/EKQE7GMWX7SY/la-dimension-y-suplentes",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Fiesta de la Birra — jornada 3",
+    "fecha": "2026-12-13 21:00:00",
+    "lugar": "Parque Cívico",
+    "direccion": "Av. Montevideo y 10",
+    "categoria": "musica",
+    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
+    "fuente": "planilla",
+    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
+  },
+  {
+    "titulo": "Hermann + Mal Momento",
+    "fecha": "2026-12-13 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "Calle 11 N° 1075",
+    "categoria": "musica",
+    "url": "https://delrock.ar/agenda/hermann-y-mal-momento-en-blondie-la-plata-13-diciembre/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Concierto de grupos de cámara de la Orquesta Escuela",
+    "fecha": "2026-12-15 12:30:00",
+    "lugar": "Sala Piazzolla - Teatro Argentino",
+    "direccion": "Av. 51 entre 9 y 10",
+    "categoria": "musica",
+    "url": "https://www.berissociudad.com.ar/La-Orquesta-Escuela-Municipal-cierra-2026-con-una-gran-agenda-de-conciertos-404903",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Jarana Groove #4: CrewRod, Ekathé y Pikaflores",
+    "fecha": "2026-12-17 19:00:00",
+    "lugar": "Casa Jirón",
+    "direccion": "Calle 59 N° 886",
+    "categoria": "musica",
+    "url": "https://www.quehacemos.com.ar/eventos/jarana-groove-4-ekathe-crewrod-pikaflores-81210",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Fran Cadierno y Matías J. Olmedo — doble presentación de disco",
+    "fecha": "2026-12-17 20:00:00",
+    "lugar": "La Maga Club de Arte",
+    "direccion": "Calle 1 N° 177",
+    "categoria": "musica",
+    "url": "https://comunidadfusa.com/fechas/1030-fran-cadierno-matias-j-olmedo-en-la-maga-club-de-arte",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Enemigos del Sol",
+    "fecha": "2026-12-18 21:00:00",
+    "lugar": "Teatro René Favaloro",
+    "direccion": "Calle 67 entre 116 y 117",
+    "categoria": "musica",
+    "url": "https://dondetoca.app/enemigos-del-sol/2026-12-18-teatro-rene-favaloro-la-plata",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Delfino + Transeúntes en Trance",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Puerta B",
+    "direccion": "Montevideo y 18",
+    "categoria": "musica",
+    "url": "https://comunidadfusa.com/fechas/1035-delfino-en-puerta-b",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Caracol a Contramano: 20 años — segunda vuelta",
+    "fecha": "2026-12-21 21:00:00",
+    "lugar": "Pura Vida Bar",
+    "direccion": "Diagonal 78",
+    "categoria": "musica",
+    "url": "https://quevibra.com.ar/evento/caracol-a-contramano-20-anos-segunda-vuelta-b424f545-8446-49f7-a328-cd0194ea291e",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "En Bajada",
+    "fecha": "2026-12-30 21:00:00",
+    "lugar": "Pura Vida Bar",
+    "direccion": "Diagonal 78",
+    "categoria": "musica",
+    "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Del murciélago al barbero: una noche con los grandes clásicos de la ópera",
+    "fecha": "2026-12-10 20:00:00",
+    "lugar": "Sala Alberto Ginastera - Teatro Argentino",
+    "direccion": "Av. 51 entre 9 y 10",
+    "categoria": "musica",
+    "url": "https://www.planomato.com/es/la-plata/p/del-murcielago-al-barbero-opera-teatro-argentino",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Concierto Misa Criolla & Navidad Nuestra",
+    "fecha": "2026-12-12 19:00:00",
+    "lugar": "Teatro del Colegio Nuestra Señora de la Misericordia",
+    "direccion": "Calle 4 N° 374",
+    "categoria": "musica",
+    "url": "https://www.eventbrite.com.ar/e/concierto-misa-criolla-navidad-nuestra-tickets-2005404520906",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Los árboles mueren de pie",
+    "fecha": "2026-12-18 20:00:00",
+    "lugar": "Teatro de Cámara de City Bell",
+    "direccion": "Diagonal 4 Urquiza 347",
+    "categoria": "teatro",
+    "url": "https://www.eventbrite.com.ar/e/los-arboles-mueren-de-pie-tickets-2005434770383",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Bratters",
+    "fecha": "2026-12-18 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "Calle 11 N° 1073",
+    "categoria": "musica",
+    "url": "https://pogo.ar/evento/vie-18-12-la-plata-2026-12-18/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Winona Riders",
+    "fecha": "2026-12-19 20:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 N° 1099",
+    "categoria": "musica",
+    "url": "https://pogo.ar/evento/winona-riders-la-plata-2026-12-19/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Gateo: Sindicato Argentino de Boleros, Miss Bolivia y Denis y las Perlas",
+    "fecha": "2026-12-19 23:59:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 N° 1099",
+    "categoria": "musica",
+    "url": "https://pogo.ar/evento/gateo-ft-sindicato-arg-de-boleros-miss-bolivia-denis-y-las-perlas-la-plata-2026-12-19/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Sinfonía de Navidad",
+    "fecha": "2026-12-20 21:00:00",
+    "lugar": "Basílica del Sagrado Corazón de Jesús",
+    "direccion": "Diagonal 73 N° 1397",
+    "categoria": "musica",
+    "url": "https://www.eventbrite.com/e/sinfonia-de-navidad-tickets-2005149429922",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Navidad de Todos, Todos, Todos",
+    "fecha": "2026-12-23 21:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "Calle 12 y 51",
+    "categoria": "otros",
+    "url": "https://www.labuenainfo.com/noticia/el-mercado-regional-se-suma-a-navidad-de-todos-con-una-colecta-de-alimentos",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Navigatos",
+    "fecha": "2026-12-24 23:59:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 N° 1099",
+    "categoria": "musica",
+    "url": "https://pogo.ar/evento/navigatos-la-plata-2026-12-24/",
     "fuente": "planilla",
     "imagen": ""
   }

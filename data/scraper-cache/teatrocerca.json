@@ -1,5 +1,73 @@
 [
   {
+    "disponibilidad": "disponible",
+    "elenco": [
+      "Juan Franzese",
+      "Facundo Manuel",
+      "Tatiana Torre Marelli"
+    ],
+    "sinopsis": "Se viene el fin de siglo XX en Taparió y la espera del nuevo milenio motiva a Grosso y a Cámara a realizar el mejor programa de televisión.",
+    "titulo": "1999 pequeño testamento apócrifo",
+    "fecha": "2026-12-19 21:00:00",
+    "lugar": "Sala 420",
+    "direccion": "Calle 42 N° 571, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/1999-pequeno-testamento-apocrifo/funcion/la-plata/sala-420/19-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208125312-4264866e.webp"
+  },
+  {
+    "precio": 20000,
+    "moneda": "ARS",
+    "disponibilidad": "disponible",
+    "titulo": "Dios es mujer",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "Teatro Abierto",
+    "direccion": "Calle 38 entre 20 y 21, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/dios-es-mujer/funcion/la-plata/teatro-abierto/12-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208124940-8ab47c7b.webp"
+  },
+  {
+    "disponibilidad": "disponible",
+    "elenco": [
+      "Luis Millicay",
+      "Analia Sánchez"
+    ],
+    "sinopsis": "Dos relatos se cruzan. Un hombre desde su cuarto cuenta que finalmente - y una vez más - encontró a una mujer posible.",
+    "titulo": "El cielo en una habitación",
+    "fecha": "2026-12-12 20:30:00",
+    "lugar": "Espacio 44",
+    "direccion": "Av. 44 N° 496, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/el-cielo-en-una-habitacion/funcion/la-plata/espacio-44/12-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208122816-85c0292f.webp"
+  },
+  {
+    "precio": 22000,
+    "moneda": "ARS",
+    "disponibilidad": "disponible",
+    "elenco": [
+      "Martín Alvarez",
+      "Ivana Barcelona",
+      "Alana Bilbao",
+      "Cecilia Bucolo",
+      "Sabrina Lauría",
+      "Damián Papasodaro"
+    ],
+    "sinopsis": "La obra presenta cuatro cuentos clásicos de Poe (Corazón delator/ Gato negro/ Berenice/ La máscara de la muerte roja), desde una perspectiva feminista. No es solo una obra de teatro. Es una experiencia de vida",
+    "titulo": "Empoederadas",
+    "fecha": "2026-12-26 21:30:00",
+    "lugar": "Escenario 40",
+    "direccion": "Calle 40 Nº 1180, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/empoederadas/funcion/la-plata/escenario-40/26-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260908001652-c437c833.webp"
+  },
+  {
     "precio": 20000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
@@ -18,6 +86,39 @@
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125060810-903542c7.webp"
   },
   {
+    "precio": 22000,
+    "moneda": "ARS",
+    "disponibilidad": "disponible",
+    "elenco": [
+      "Rodrigo Mauregui"
+    ],
+    "sinopsis": "Un actor encerrado en un departamento oscuro, acompañado por un espejo y su propia soledad, revive los personajes que nunca llegó a interpretar.",
+    "titulo": "Luces en el espejo",
+    "fecha": "2026-12-25 19:00:00",
+    "lugar": "Escenario 40",
+    "direccion": "Calle 40 Nº 1180, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/luces-en-el-espejo/funcion/la-plata/escenario-40/25-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831182315-a0708146.webp"
+  },
+  {
+    "disponibilidad": "agotado",
+    "elenco": [
+      "Lucho Mellera"
+    ],
+    "titulo": "Lucho Mellera",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "Teatro Argentino Centro Provincial de las Arte",
+    "direccion": "51 entre 9 y 10, La Plata",
+    "categoria": "stand-up",
+    "url": "https://teatrocerca.com.ar/obra/lucho-mellera/funcion/la-plata/teatro-argentino-centro-provincial-de-las-arte/12-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208132846-2597002b.webp"
+  },
+  {
+    "precio": 25000,
+    "moneda": "ARS",
     "disponibilidad": "disponible",
     "elenco": [
       "Chany Cejas",
@@ -25,11 +126,11 @@
     ],
     "sinopsis": "Harta de vivir en la monotonía de Montesolo, Soledad tiene una idea que revolucionará al pueblo y le dará, por fin, la consagración que ella merece. Su padre estaría orgulloso. Lamentablemente la única persona con la que cuenta es Susana.",
     "titulo": "Otra estúpida razón para no morir (en otoño)",
-    "fecha": "2026-12-08 20:00:00",
+    "fecha": "2026-12-21 21:00:00",
     "lugar": "Teatro Abierto",
     "direccion": "Calle 38 entre 20 y 21, La Plata",
     "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/otra-estupida-razon-para-no-morir-en-otono/funcion/la-plata/teatro-abierto/8-diciembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/otra-estupida-razon-para-no-morir-en-otono/funcion/la-plata/teatro-abierto/21-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261109024958-f4a6ed55.webp"
   },
@@ -48,5 +149,23 @@
     "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/11-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/revision/d062f501c420293ea65f232f7078c6c95bbc0342.webp"
+  },
+  {
+    "disponibilidad": "disponible",
+    "elenco": [
+      "Agusta Bermudez",
+      "Emilia Iacovino",
+      "María Eugenia Molinuevo",
+      "Sole Morales"
+    ],
+    "sinopsis": "Mezcla humor filoso, fracaso brillante y esa pregunta que nadie quiere hacerse en voz alta ¿ser o no ser? ¿brillar o desaparecer?",
+    "titulo": "Trío Magnolia",
+    "fecha": "2026-12-12 21:00:00",
+    "lugar": "La Mercería Teatro",
+    "direccion": "Av. 1 Nº 210, La Plata",
+    "categoria": "teatro",
+    "url": "https://teatrocerca.com.ar/obra/trio-magnolia/funcion/la-plata/la-merceria-teatro/12-diciembre-2026",
+    "fuente": "teatrocerca",
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208130757-282ba4a4.webp"
   }
 ]
