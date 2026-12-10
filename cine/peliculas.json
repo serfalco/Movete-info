@@ -594,6 +594,32 @@
     "tmdb_id": 44502,
     "trailer": ""
   },
+  "el angel guardian": {
+    "anio": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w780/oG2xaOERbYKs9RtEtOBkkDqqChb.jpg",
+    "director": "William Eubank",
+    "duracion": 90,
+    "elenco": [
+      "Jim Caviezel",
+      "Cameron Gayden",
+      "Olivia Thirlby"
+    ],
+    "generos": [
+      "Acción",
+      "Suspense"
+    ],
+    "paises": [
+      "United States",
+      "Hong Kong SAR China"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+    "score": 8.539,
+    "sinopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+    "titulo": "El Ángel Guardián",
+    "titulo_original": "Ghost Soldier",
+    "tmdb_id": 1562642,
+    "trailer": ""
+  },
   "el arbol magico": {
     "anio": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w780/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
@@ -646,6 +672,28 @@
     "titulo_original": "Beastly",
     "tmdb_id": 38117,
     "trailer": "https://www.youtube.com/watch?v=0WAG4A5Wt5c"
+  },
+  "el despertar del diablo": {
+    "anio": "2011",
+    "backdrop": "https://image.tmdb.org/t/p/w780/hCs6fx1wPsyLJtIZ1toqGiw29bA.jpg",
+    "director": "",
+    "duracion": 85,
+    "elenco": [
+      "Tony Elwood"
+    ],
+    "generos": [
+      "Documental"
+    ],
+    "paises": [
+      "United States"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/6cn59ln0KEG990ofoed1MUgsYGB.jpg",
+    "score": 6.1,
+    "sinopsis": "Visitantes de una cabaña luchan contra espíritus mortales con una sierra eléctrica, una pistola y conjuros egipcios",
+    "titulo": "El despertar del diablo 2",
+    "titulo_original": "Road to Wadesboro",
+    "tmdb_id": 921145,
+    "trailer": ""
   },
   "el dia d bajo presion": {
     "anio": "2026",
@@ -1119,6 +1167,32 @@
     "titulo_original": "ゴジラ-0.0",
     "tmdb_id": 1381071,
     "trailer": ""
+  },
+  "godzilla minus zero minus color": {
+    "anio": "2023",
+    "backdrop": "https://image.tmdb.org/t/p/w780/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
+    "director": "Takashi Yamazaki",
+    "duracion": 125,
+    "elenco": [
+      "Ryunosuke Kamiki",
+      "Minami Hamabe",
+      "山田裕貴"
+    ],
+    "generos": [
+      "Ciencia ficción",
+      "Terror",
+      "Acción"
+    ],
+    "paises": [
+      "Japan"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+    "score": 7.632,
+    "sinopsis": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
+    "titulo": "Godzilla Minus One",
+    "titulo_original": "ゴジラ-1.0",
+    "tmdb_id": 940721,
+    "trailer": "https://www.youtube.com/watch?v=c1UId9OrvN0"
   },
   "guardianes del museo 2": {
     "anio": "2026",
@@ -1728,6 +1802,30 @@
     "titulo": "El Psicópata - El Triángulo de la Muerte",
     "titulo_original": "El Psicópata - El Triángulo de la Muerte",
     "tmdb_id": 1082072,
+    "trailer": ""
+  },
+  "la ultima entrega": {
+    "anio": "1993",
+    "backdrop": null,
+    "director": "Alejandro Todd",
+    "duracion": 83,
+    "elenco": [
+      "Sergio Goyri",
+      "Telly Filippini",
+      "Julio Rasec"
+    ],
+    "generos": [
+      "Acción"
+    ],
+    "paises": [
+      "Mexico"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/pGMOTN5bGEgbXDKYjnGsCngyl5x.jpg",
+    "score": 0.0,
+    "sinopsis": "",
+    "titulo": "La Ultima Entrega",
+    "titulo_original": "La Ultima Entrega",
+    "tmdb_id": 1609583,
     "trailer": ""
   },
   "la vida es asi": {
@@ -2385,6 +2483,33 @@
     "titulo_original": "रामायणम्",
     "tmdb_id": 656908,
     "trailer": "https://www.youtube.com/watch?v=tPf0_b026Ck"
+  },
+  "realmente amor": {
+    "anio": "2003",
+    "backdrop": "https://image.tmdb.org/t/p/w780/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+    "director": "Richard Curtis",
+    "duracion": 135,
+    "elenco": [
+      "Hugh Grant",
+      "Alan Rickman",
+      "Emma Thompson"
+    ],
+    "generos": [
+      "Comedia",
+      "Romance",
+      "Drama"
+    ],
+    "paises": [
+      "France",
+      "United Kingdom"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/5WtOVkLobHRf4RADiRTkF0js7sR.jpg",
+    "score": 7.099,
+    "sinopsis": "En Londres, poco antes de las Navidades, se entrelazan una serie de historias divertidas y conmovedoras. 'Love Actually' es una manera abreviada de decir 'Love Actually Is All Around' y éste es precisamente el argumento de la película: mires a donde mires, encontrarás el amor en todas partes. Todos los personajes, cada uno a su manera (un primer ministro, una vieja estrella del rock, una asistenta portuguesa que sólo habla su idioma), están relacionados con los aspectos más divertidos, tristes, ingenuos y estúpidos del amor.",
+    "titulo": "Love Actually",
+    "titulo_original": "Love Actually",
+    "tmdb_id": 508,
+    "trailer": ""
   },
   "recen por mi la historia de francisco": {
     "anio": "2025",

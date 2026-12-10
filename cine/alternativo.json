@@ -1,26 +1,44 @@
 [
   {
+    "titulo": "El príncipe de Nanawa - Dir. Clarisa Navas",
+    "hora": "20:00",
+    "espacio": "Cine Club Proyecciones Terrestres",
+    "fecha": "2026-12-11"
+  },
+  {
     "titulo": "Éramos tan flacos - Dir. Carlos Castro",
     "hora": "20:00",
     "espacio": "Cine Club Proyecciones Terrestres",
-    "fecha": "2026-12-04"
+    "fecha": "2026-12-12"
+  },
+  {
+    "titulo": "La Noche del Cazador - Dir. Charles Laughton",
+    "hora": "20:30",
+    "espacio": "Cine Select (Espacio INCAA)",
+    "fecha": "2026-12-12"
   },
   {
     "titulo": "Movimiento - Dir. Federico Barrios",
     "hora": "22:00",
     "espacio": "Cine Club Proyecciones Terrestres",
-    "fecha": "2026-12-05"
+    "fecha": "2026-12-12"
   },
   {
     "titulo": "Éramos tan flacos - Dir. Carlos Castro",
-    "hora": "18:00",
+    "hora": "20:30",
     "espacio": "Cine Club Proyecciones Terrestres",
-    "fecha": "2026-12-06"
+    "fecha": "2026-12-13"
   },
   {
-    "titulo": "El príncipe de Nanawa - Dir. Clarisa Navas",
+    "titulo": "Feliz Navidad, Mr. Lawrence - Dir. Nagisa Ôshima",
     "hora": "20:00",
-    "espacio": "Cine Club Proyecciones Terrestres",
-    "fecha": "2026-12-06"
+    "espacio": "Cine Ecoselect (Espacio INCAA)",
+    "fecha": "2026-12-16"
+  },
+  {
+    "titulo": "¡It's a Wonderful Life! - Dir. Frank Capra",
+    "hora": "20:30",
+    "espacio": "Cine Select (Espacio INCAA)",
+    "fecha": "2026-12-16"
   }
 ]
