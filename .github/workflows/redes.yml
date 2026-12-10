@@ -50,7 +50,9 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_PAGE_ID: "1488996694288959"   # página Movete La Plata
-          META_IG_ID: "17841441843041753"    # Instagram @movete.info
+          # Instagram apagado el 10/12/2026 (bloqueos por límite). Para volver a
+          # activarlo, poner el id de @movete.info: "17841441843041753".
+          META_IG_ID: ""
         run: python3 publicar_redes.py --redes ../Movete-info/redes
 
       - name: Guardar lo publicado
