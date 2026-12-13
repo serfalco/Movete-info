@@ -381,7 +381,7 @@
 
     <section class="mv-block" aria-label="Qué hay esta semana">
       <div class="home-section-title">
-        <div><p class="tag">Esta semana</p><h2>Lo que pasa en La Plata</h2></div>
+        <div><p class="tag">Próximos 7 días</p><h2>Lo que pasa en La Plata</h2></div>
         <p>Tocá un filtro. Cada rubro tiene además su página completa.</p>
       </div>
       <div class="mv-chips" role="group" aria-label="Filtros">
@@ -1258,6 +1258,13 @@
       var hoy = new Date();
       var hoyIso = iso(hoy);
       var manIso = iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + 1));
+      // Finde: el proximo bloque viernes-domingo, o el que esta en curso. La
+      // grilla trae 7 dias desde hoy, asi que un domingo tambien trae el
+      // viernes siguiente y no tiene que mezclarse con hoy.
+      var wHoy = hoy.getDay();
+      var masDias = function (n) { return iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + n)); };
+      var findeIni = (wHoy === 6 || wHoy === 0) ? hoyIso : masDias((5 - wHoy + 7) % 7);
+      var findeFin = masDias((7 - wHoy) % 7);
       cards = cards.filter(function (c) {
         if (c.dataset.fecha < hoyIso) { c.remove(); return false; }
         return true;
@@ -1267,7 +1274,7 @@
         if (k === 'todo') return true;
         if (k === 'hoy') return f === hoyIso;
         if (k === 'manana') return f === manIso;
-        if (k === 'finde') return dow === 5 || dow === 6 || dow === 0;
+        if (k === 'finde') return f >= findeIni && f <= findeFin;
         return c.dataset.category === k;
       };
       var aplicar = function (k) {
