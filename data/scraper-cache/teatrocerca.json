@@ -17,35 +17,6 @@
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208125312-4264866e.webp"
   },
   {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "Dios es mujer",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Teatro Abierto",
-    "direccion": "Calle 38 entre 20 y 21, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/dios-es-mujer/funcion/la-plata/teatro-abierto/12-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208124940-8ab47c7b.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Luis Millicay",
-      "Analia Sánchez"
-    ],
-    "sinopsis": "Dos relatos se cruzan. Un hombre desde su cuarto cuenta que finalmente - y una vez más - encontró a una mujer posible.",
-    "titulo": "El cielo en una habitación",
-    "fecha": "2026-12-12 20:30:00",
-    "lugar": "Espacio 44",
-    "direccion": "Av. 44 N° 496, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/el-cielo-en-una-habitacion/funcion/la-plata/espacio-44/12-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208122816-85c0292f.webp"
-  },
-  {
     "precio": 22000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
@@ -68,24 +39,6 @@
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260908001652-c437c833.webp"
   },
   {
-    "precio": 20000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Wanda Fernandez",
-      "Agustina Quarchioni"
-    ],
-    "sinopsis": "Ella intenta reconstruir su historia. La memoria se vuelve escenario y el cuerpo, prueba. Dos realidades entrelazadas pero sólo un desenlace. Una obra que explora el abuso de poder, la violencia de género y la salud mental.",
-    "titulo": "Insignificante: el peso de lo que no se ve",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Viejo Almacén El Obrero",
-    "direccion": "Av 13 N° 1900 Esq. 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/insignificante-el-peso-de-lo-que-no-se-ve/funcion/la-plata/viejo-almacen-el-obrero/11-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261125060810-903542c7.webp"
-  },
-  {
     "precio": 22000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
@@ -101,20 +54,6 @@
     "url": "https://teatrocerca.com.ar/obra/luces-en-el-espejo/funcion/la-plata/escenario-40/25-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831182315-a0708146.webp"
-  },
-  {
-    "disponibilidad": "agotado",
-    "elenco": [
-      "Lucho Mellera"
-    ],
-    "titulo": "Lucho Mellera",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Teatro Argentino Centro Provincial de las Arte",
-    "direccion": "51 entre 9 y 10, La Plata",
-    "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/lucho-mellera/funcion/la-plata/teatro-argentino-centro-provincial-de-las-arte/12-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208132846-2597002b.webp"
   },
   {
     "precio": 25000,
@@ -142,30 +81,12 @@
     ],
     "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia.",
     "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-11 21:00:00",
+    "fecha": "2026-12-18 21:00:00",
     "lugar": "Tres Empanadas Comedia",
     "direccion": "Calle 43 Nº 1349, La Plata",
     "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/11-diciembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/18-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/revision/d062f501c420293ea65f232f7078c6c95bbc0342.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Agusta Bermudez",
-      "Emilia Iacovino",
-      "María Eugenia Molinuevo",
-      "Sole Morales"
-    ],
-    "sinopsis": "Mezcla humor filoso, fracaso brillante y esa pregunta que nadie quiere hacerse en voz alta ¿ser o no ser? ¿brillar o desaparecer?",
-    "titulo": "Trío Magnolia",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "La Mercería Teatro",
-    "direccion": "Av. 1 Nº 210, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/trio-magnolia/funcion/la-plata/la-merceria-teatro/12-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208130757-282ba4a4.webp"
   }
 ]

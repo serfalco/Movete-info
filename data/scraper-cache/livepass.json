@@ -1,35 +1,5 @@
 [
   {
-    "titulo": "USTED SEÑALEMELO",
-    "fecha": "2026-12-10 21:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "",
-    "fuente": "livepass",
-    "imagen": ""
-  },
-  {
-    "titulo": "ESTELARES",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Teatro Argentino La Plata",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "musica",
-    "url": "",
-    "fuente": "livepass",
-    "imagen": ""
-  },
-  {
-    "titulo": "ESTELARES",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Teatro Argentino La Plata",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "musica",
-    "url": "",
-    "fuente": "livepass",
-    "imagen": ""
-  },
-  {
     "titulo": "GUASONES",
     "fecha": "2027-03-06 21:00:00",
     "lugar": "Hipódromo de La Plata",
@@ -48,71 +18,6 @@
     "url": "",
     "fuente": "livepass",
     "imagen": ""
-  },
-  {
-    "precio": 51750,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "USTED SENALEMELO",
-    "fecha": "2026-12-10 20:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/usted-senalemelo-en-el-teatro-opera-lp-2026-12-10-20-00-00-0300",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/3bd4c401c6757daab794e25526da7a90b725b0e8.jpg?1795206711"
-  },
-  {
-    "precio": 34500,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "ATTITUDE, TRIBUTO A GUNS N? ROSES",
-    "fecha": "2026-12-11 20:00:00",
-    "lugar": "Teatro Ópera La Plata",
-    "direccion": "Calle 58 entre 10 y 11, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/attitude-tributo-a-guns-n-roses-en-el-teatro-opera-lp-2026-12-11-20-00-00-0300",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/2228c23ad34f01a1b6ead6544b34431036800d45.jpeg?1795182421"
-  },
-  {
-    "precio": 51750,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "ESTELARES",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Teatro Argentino La Plata",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/estelares-en-la-sala-ginastera-teatro-argentino-la-plata-2026-12-11-21-00-00-0300",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/c3671707f2252f9877795b56c5ddc74fa24a8f22.jpg?1792436256"
-  },
-  {
-    "precio": 51750,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "EL UNIPERSONAL DE LUCHO MELLERA",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Teatro Argentino La Plata",
-    "direccion": "Av. 51 entre 9 y 10, La Plata",
-    "categoria": "teatro",
-    "url": "https://livepass.com.ar/events/el-unipersonal-de-lucho-mellera-en-la-sala-ginastera-teatro-argentino-la-plata",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/d54c6a0243da0216d82ea07b7b7ab75ae162e892.jpg?1792427153"
-  },
-  {
-    "precio": 80500,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "titulo": "TAN BIONICA",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Estadio Jorge Luis Hirschi",
-    "direccion": "Avenida 1, La Plata",
-    "categoria": "musica",
-    "url": "https://livepass.com.ar/events/tan-bionica-en-estadio-uno",
-    "fuente": "livepass",
-    "imagen": "https://livepass-com-ar.uploads.ticketplus.global/images/thumbs/e4b0773ce2bbb204283b39a7714e634f20701791.jpg?1775657669"
   },
   {
     "precio": 69000,

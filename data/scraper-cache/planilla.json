@@ -10,82 +10,12 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
   },
   {
-    "titulo": "K4 + Jai Yia + Fraxu",
-    "fecha": "2026-12-11 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/k4-jai-yia-fraxu",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Xeito Novo",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Sala C - Juan Falú - Casa Metro",
-    "direccion": "Calle 4, entre 51 y 53",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/xeito-novo",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "Joaco Burgos presenta Desde lo profundo",
     "fecha": "2026-12-13 20:00:00",
     "lugar": "Ciudad de Gatos",
     "direccion": "Calle 71 1099, esquina 17",
     "categoria": "musica",
     "url": "https://teatrina.com/obras/joaco-burgos-presenta-desde-lo-profundo",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
-    "fecha": "2026-12-11 19:00:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong-61e3eb",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
-    "fecha": "2026-12-11 21:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong-61e3eb",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Las Ligas Menores, La Teoría del Caos y OK Pirámides",
-    "fecha": "2026-12-12 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/las-ligas-menores-la-teoria-del-caos-y-ok-piramides",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "La nona",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Teatro de la UNLP",
-    "direccion": "Calle 10 1076, entre 54 y 55",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/la-nona",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "La Matilde - Cumbia Club",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/la-matilde-cumbia-club",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -146,16 +76,6 @@
     "direccion": "Calle 23 565, entre 43 y 44",
     "categoria": "danza",
     "url": "https://teatrina.com/obras/gala-ab-passion-dance",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Manual: Drama en tres audios",
-    "fecha": "2026-12-10 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/manual-drama-en-tres-audios",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -270,78 +190,8 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
   },
   {
-    "titulo": "Fiesta de la Birra — jornada 1",
-    "fecha": "2026-12-11 21:00:00",
-    "lugar": "Parque Cívico",
-    "direccion": "Av. Montevideo y 10",
-    "categoria": "musica",
-    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
-    "fuente": "planilla",
-    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
-  },
-  {
-    "titulo": "Desoído",
-    "fecha": "2026-12-11 21:30:00",
-    "lugar": "Calle UNO",
-    "direccion": "Calle 1 N° 236",
-    "categoria": "musica",
-    "url": "https://fervorba.com.ar/evento/desoido-calle-uno.html",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Fiesta de la Birra — jornada 2",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Parque Cívico",
-    "direccion": "Av. Montevideo y 10",
-    "categoria": "musica",
-    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
-    "fuente": "planilla",
-    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
-  },
-  {
-    "titulo": "Concierto de Orquestas Escuela de Berisso y La Plata",
-    "fecha": "2026-12-12 10:30:00",
-    "lugar": "Colegio Canossiano",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.berissociudad.com.ar/La-Orquesta-Escuela-Municipal-cierra-2026-con-una-gran-agenda-de-conciertos-404903",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Marina Fages",
-    "fecha": "2026-12-12 20:00:00",
-    "lugar": "Blondie Cultural",
-    "direccion": "Calle 11 N° 1075",
-    "categoria": "musica",
-    "url": "https://fervorba.com.ar/evento/marina-fages-en-blondie-cultural-blondie-cultural.html",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Mis Peores Enemigos",
-    "fecha": "2026-12-12 20:00:00",
-    "lugar": "Pura Vida Bar",
-    "direccion": "Diagonal 78",
-    "categoria": "musica",
-    "url": "https://fervorba.com.ar/evento/mis-peores-enemigos-pura-vida-bar.html",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "La Dimensión + Suplentes",
-    "fecha": "2026-12-12 21:00:00",
-    "lugar": "Centro Cultural Los Lobos",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://saleplan.ar/buenos-aires/tolosa/planes/EKQE7GMWX7SY/la-dimension-y-suplentes",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "Fiesta de la Birra — jornada 3",
-    "fecha": "2026-12-13 21:00:00",
+    "fecha": "2026-12-13 14:00:00",
     "lugar": "Parque Cívico",
     "direccion": "Av. Montevideo y 10",
     "categoria": "musica",
@@ -426,26 +276,6 @@
     "direccion": "Diagonal 78",
     "categoria": "musica",
     "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Del murciélago al barbero: una noche con los grandes clásicos de la ópera",
-    "fecha": "2026-12-10 20:00:00",
-    "lugar": "Sala Alberto Ginastera - Teatro Argentino",
-    "direccion": "Av. 51 entre 9 y 10",
-    "categoria": "musica",
-    "url": "https://www.planomato.com/es/la-plata/p/del-murcielago-al-barbero-opera-teatro-argentino",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Concierto Misa Criolla & Navidad Nuestra",
-    "fecha": "2026-12-12 19:00:00",
-    "lugar": "Teatro del Colegio Nuestra Señora de la Misericordia",
-    "direccion": "Calle 4 N° 374",
-    "categoria": "musica",
-    "url": "https://www.eventbrite.com.ar/e/concierto-misa-criolla-navidad-nuestra-tickets-2005404520906",
     "fuente": "planilla",
     "imagen": ""
   },
