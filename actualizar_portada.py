@@ -63,6 +63,14 @@ MAX_VIENE = 6
 MAX_POR_RUBRO = 14
 
 
+INICIO_RE = re.compile(r'data-inicio="\d{4}-\d{2}-\d{2}T(\d{2}:\d{2})')
+
+
+def _hora(card: str) -> str:
+    m = INICIO_RE.search(card)
+    return m.group(1) if m else "99:99"
+
+
 def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
     """Devuelve (fecha_iso, html) de las tarjetas de la semana, con imagen primero."""
     candidatas = []
@@ -90,7 +98,9 @@ def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
             por_rubro[cat] = por_rubro.get(cat, 0) + 1
             elegidas.append((iso, cat, card))
     elegidas = elegidas[:MAX_SEMANA]
-    elegidas.sort(key=lambda x: x[0])
+    # Orden cronologico: fecha y despues hora (data-inicio="AAAA-MM-DDTHH:MM").
+    # Sin hora va al final del dia.
+    elegidas.sort(key=lambda x: (x[0], _hora(x[2])))
     out = []
     for iso, cat, card in elegidas:
         card = card.replace('<article class="event-card', f'<article data-fecha="{iso}" class="event-card', 1)

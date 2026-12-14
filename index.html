@@ -361,6 +361,30 @@
     .mv-chips::-webkit-scrollbar{display:none}
     .mv-chip{flex:0 0 auto;font:700 .8rem var(--font-action,inherit);padding:9px 15px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
     .mv-chip.is-on{background:var(--ink);color:var(--paper)}
+    /* Filtros combinables: una fila para cuándo y otra para qué. */
+    .mv-filtros{display:grid;gap:2px}
+    .mv-fila{display:flex;align-items:center;gap:10px;min-width:0}
+    .mv-fila .mv-chips{flex:1 1 auto;min-width:0;padding:4px 0 8px}
+    .mv-fila-nombre{flex:0 0 4.4rem;font:900 .72rem var(--font-action,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text);padding-bottom:4px}
+    .mv-chip[data-rubro]:not([data-rubro="todas"]).is-on{background:var(--cat,var(--ink));border-color:var(--cat,var(--ink));color:#fff}
+    .mv-chip[data-rubro="teatro"]{--cat:var(--c-teatro)}
+    .mv-chip[data-rubro="musica"]{--cat:var(--c-musica)}
+    .mv-chip[data-rubro="stand-up"]{--cat:var(--c-stand-up)}
+    .mv-chip[data-rubro="danza"]{--cat:var(--c-danza)}
+    .mv-chip[data-rubro="infantil"]{--cat:var(--c-infantil)}
+    .mv-chip[data-rubro="humor"]{--cat:var(--c-humor)}
+    .mv-chip[data-rubro="impro"]{--cat:var(--c-impro)}
+    .mv-chip[data-rubro="taller"]{--cat:var(--c-taller)}
+    .mv-chip[data-rubro="a-plasticas"]{--cat:var(--c-a-plasticas)}
+    .mv-chip[data-rubro="ferias"]{--cat:var(--c-ferias)}
+    .mv-chip[data-rubro="charlas"]{--cat:var(--c-charlas)}
+    .mv-chip[data-rubro="otros"]{--cat:var(--c-otros)}
+    .mv-seleccion{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:4px 0 0;font-size:.92rem}
+    .mv-seleccion[hidden]{display:none}
+    .mv-seleccion strong{font-family:var(--font-action);font-weight:900}
+    .mv-limpiar{font:800 .85rem var(--font-action,inherit);background:none;border:0;padding:4px 0;color:var(--accent-text);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .mv-chips .mv-chip:focus-visible,.mv-limpiar:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+    @media (max-width:640px){.mv-fila{gap:8px}.mv-fila-nombre{flex-basis:3.9rem;font-size:.64rem}}
     .mv-more{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
     .mv-about{font-size:.95rem;max-width:720px;color:color-mix(in srgb,var(--ink) 80%,transparent)}
     .mv-empty{padding:18px 0}
@@ -421,15 +445,35 @@
           <input type="search" name="q" placeholder="Artista, obra o sala" aria-label="Buscar en la cartelera" autocomplete="off" enterkeyhint="search">
           <button type="submit" class="home-buscador-boton">Buscar</button>
         </form>
-        <div class="mv-chips" role="group" aria-label="Cuándo">
-          <button type="button" class="mv-chip is-on" data-chip="todo">Todo</button>
-          <button type="button" class="mv-chip" data-chip="hoy">Hoy</button>
-          <button type="button" class="mv-chip" data-chip="manana">Mañana</button>
-          <button type="button" class="mv-chip" data-chip="finde">Este finde</button>
-          <button type="button" class="mv-chip" data-chip="teatro">Teatro</button>
-          <button type="button" class="mv-chip" data-chip="musica">Música</button>
-          <button type="button" class="mv-chip" data-chip="stand-up">Stand up</button>
-          <button type="button" class="mv-chip" data-chip="infantil">Infantil</button>
+        <div class="mv-filtros" data-mv-filtros>
+          <div class="mv-fila">
+            <span class="mv-fila-nombre" id="mv-f-cuando">Cuándo</span>
+            <div class="mv-chips" role="group" aria-labelledby="mv-f-cuando" data-grupo="cuando">
+              <button type="button" class="mv-chip is-on" data-cuando="todo" data-v="" aria-pressed="true">Todos los días</button>
+              <button type="button" class="mv-chip" data-cuando="hoy" data-v="hoy" aria-pressed="false">Hoy</button>
+              <button type="button" class="mv-chip" data-cuando="manana" data-v="manana" aria-pressed="false">Mañana</button>
+              <button type="button" class="mv-chip" data-cuando="finde" data-v="finde" aria-pressed="false">Este finde</button>
+            </div>
+          </div>
+          <div class="mv-fila">
+            <span class="mv-fila-nombre" id="mv-f-que">Qué</span>
+            <div class="mv-chips" role="group" aria-labelledby="mv-f-que" data-grupo="rubro">
+              <button type="button" class="mv-chip is-on" data-rubro="todas" data-v="" aria-pressed="true">Todas</button>
+              <button type="button" class="mv-chip" data-rubro="teatro" data-v="teatro" aria-pressed="false">Teatro</button>
+              <button type="button" class="mv-chip" data-rubro="musica" data-v="musica" aria-pressed="false">Música</button>
+              <button type="button" class="mv-chip" data-rubro="stand-up" data-v="stand-up" aria-pressed="false">Stand up</button>
+              <button type="button" class="mv-chip" data-rubro="infantil" data-v="infantil" aria-pressed="false">Infantil</button>
+              <button type="button" class="mv-chip" data-rubro="danza" data-v="danza" aria-pressed="false">Danza</button>
+              <button type="button" class="mv-chip" data-rubro="humor" data-v="humor" aria-pressed="false">Humor</button>
+              <button type="button" class="mv-chip" data-rubro="impro" data-v="impro" aria-pressed="false">Impro</button>
+              <button type="button" class="mv-chip" data-rubro="ferias" data-v="ferias" aria-pressed="false">Ferias y fiestas</button>
+              <button type="button" class="mv-chip" data-rubro="taller" data-v="taller" aria-pressed="false">Talleres</button>
+              <button type="button" class="mv-chip" data-rubro="a-plasticas" data-v="a-plasticas" aria-pressed="false">Artes plásticas</button>
+              <button type="button" class="mv-chip" data-rubro="charlas" data-v="charlas" aria-pressed="false">Charlas y letras</button>
+              <button type="button" class="mv-chip" data-rubro="otros" data-v="otros" aria-pressed="false">Otros</button>
+            </div>
+          </div>
+          <p class="mv-seleccion" data-mv-seleccion hidden aria-live="polite"><span data-mv-resumen></span> <button type="button" class="mv-limpiar" data-mv-limpiar>Limpiar filtros</button></p>
         </div>
       </div>
     </section>
@@ -757,6 +801,50 @@
       <p class="event-meta">20:00 hs · Brandsen Cine Teatro Munic</p>
       
     </article>
+<article data-fecha="2026-12-13" class="event-card" data-category="musica"
+             data-dia="2026-12-13" data-franja="noche"
+             data-texto="joaco burgos presenta desde lo profundo ciudad de gatos musica"
+             data-titulo="Joaco Burgos presenta Desde lo profundo" data-inicio="2026-12-13T20:00" data-lugar="Ciudad de Gatos"
+             data-direccion="Calle 71 1099, esquina 17" data-link="https://movete.info/en-vivo/obra/joaco-burgos-presenta-desde-lo-profundo/">
+      
+      <div class="event-card-topline">
+        <p class="event-date">13 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/joaco-burgos-presenta-desde-lo-profundo/">Joaco Burgos presenta Desde lo profundo</a></h3>
+      <p class="event-meta">20:00 hs · <a href="/en-vivo/sala/ciudad-de-gatos/">Ciudad de Gatos</a></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+71+1099%2C+esquina+17" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Ciudad de Gatos en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 71 1099, esquina 17</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-13" class="event-card" data-category="musica"
+             data-dia="2026-12-13" data-franja="noche"
+             data-texto="hermann + mal momento blondie cultural musica"
+             data-titulo="Hermann + Mal Momento" data-inicio="2026-12-13T20:00" data-lugar="Blondie Cultural"
+             data-direccion="Calle 11 N° 1075" data-link="https://movete.info/en-vivo/obra/hermann-mal-momento/">
+      
+      <div class="event-card-topline">
+        <p class="event-date">13 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/hermann-mal-momento/">Hermann + Mal Momento</a></h3>
+      <p class="event-meta">20:00 hs · <a href="/en-vivo/sala/blondie-cultural/">Blondie Cultural</a></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+11+N%C2%B0+1075" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Blondie Cultural en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 11 N° 1075</span>
+        </span>
+      </a>
+    </article>
 <article data-fecha="2026-12-13" class="event-card has-media" data-category="infantil"
              data-dia="2026-12-13" data-franja="noche"
              data-texto="jugueteria “el escape” - muestra de alumnos teatro el escape infantil"
@@ -861,50 +949,6 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-13" class="event-card" data-category="musica"
-             data-dia="2026-12-13" data-franja="noche"
-             data-texto="joaco burgos presenta desde lo profundo ciudad de gatos musica"
-             data-titulo="Joaco Burgos presenta Desde lo profundo" data-inicio="2026-12-13T20:00" data-lugar="Ciudad de Gatos"
-             data-direccion="Calle 71 1099, esquina 17" data-link="https://movete.info/en-vivo/obra/joaco-burgos-presenta-desde-lo-profundo/">
-      
-      <div class="event-card-topline">
-        <p class="event-date">13 DIC</p>
-        <p class="pill">Música</p>
-      </div>
-      <h3><a href="/en-vivo/obra/joaco-burgos-presenta-desde-lo-profundo/">Joaco Burgos presenta Desde lo profundo</a></h3>
-      <p class="event-meta">20:00 hs · <a href="/en-vivo/sala/ciudad-de-gatos/">Ciudad de Gatos</a></p>
-      
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+71+1099%2C+esquina+17" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Ciudad de Gatos en Google Maps">
-        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
-        <span class="map-copy">
-          <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 71 1099, esquina 17</span>
-        </span>
-      </a>
-    </article>
-<article data-fecha="2026-12-13" class="event-card" data-category="musica"
-             data-dia="2026-12-13" data-franja="noche"
-             data-texto="hermann + mal momento blondie cultural musica"
-             data-titulo="Hermann + Mal Momento" data-inicio="2026-12-13T20:00" data-lugar="Blondie Cultural"
-             data-direccion="Calle 11 N° 1075" data-link="https://movete.info/en-vivo/obra/hermann-mal-momento/">
-      
-      <div class="event-card-topline">
-        <p class="event-date">13 DIC</p>
-        <p class="pill">Música</p>
-      </div>
-      <h3><a href="/en-vivo/obra/hermann-mal-momento/">Hermann + Mal Momento</a></h3>
-      <p class="event-meta">20:00 hs · <a href="/en-vivo/sala/blondie-cultural/">Blondie Cultural</a></p>
-      
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+11+N%C2%B0+1075" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Blondie Cultural en Google Maps">
-        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
-        <span class="map-copy">
-          <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 11 N° 1075</span>
-        </span>
-      </a>
-    </article>
 <article data-fecha="2026-12-13" class="event-card" data-category="danza"
              data-dia="2026-12-13" data-franja="noche"
              data-texto="transitus dynamo teatro danza"
@@ -997,24 +1041,6 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-15" class="event-card has-media" data-category="musica"
-             data-dia="2026-12-15" data-franja="noche"
-             data-texto="jam de jazz estudio funklp musica"
-             data-titulo="Jam de Jazz" data-inicio="2026-12-15T21:00" data-lugar="Estudio Funklp"
-             data-direccion="" data-link="https://movete.info/en-vivo/obra/jam-de-jazz/">
-      
-      <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/c727535019fc0aa0.webp" alt="Afiche de Jam de Jazz" loading="lazy" decoding="async"
-             onerror="this.style.visibility='hidden'">
-      </div>
-      <div class="event-card-topline">
-        <p class="event-date">15 DIC</p>
-        <p class="pill">Música</p>
-      </div>
-      <h3><a href="/en-vivo/obra/jam-de-jazz/">Jam de Jazz</a></h3>
-      <p class="event-meta">21:00 hs · Estudio Funklp</p>
-      
-    </article>
 <article data-fecha="2026-12-15" class="event-card" data-category="musica"
              data-dia="2026-12-15" data-franja="tarde"
              data-texto="concierto de grupos de camara de la orquesta escuela teatro argentino de la plata musica"
@@ -1058,6 +1084,24 @@
           <span class="map-address">Calle 23 565, entre 43 y 44</span>
         </span>
       </a>
+    </article>
+<article data-fecha="2026-12-15" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-15" data-franja="noche"
+             data-texto="jam de jazz estudio funklp musica"
+             data-titulo="Jam de Jazz" data-inicio="2026-12-15T21:00" data-lugar="Estudio Funklp"
+             data-direccion="" data-link="https://movete.info/en-vivo/obra/jam-de-jazz/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/c727535019fc0aa0.webp" alt="Afiche de Jam de Jazz" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">15 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/jam-de-jazz/">Jam de Jazz</a></h3>
+      <p class="event-meta">21:00 hs · Estudio Funklp</p>
+      
     </article>
 <article data-fecha="2026-12-16" class="event-card has-media" data-category="otros"
              data-dia="2026-12-16" data-franja="noche"
@@ -1127,7 +1171,7 @@
     </article>
 <!-- /PORTADA:SEMANA -->
       </div>
-      <p class="mv-empty" id="mv-empty" hidden>Nada para ese filtro en lo destacado. <a href="/en-vivo/" data-mv-todo>Buscalo en toda la agenda →</a></p>
+      <p class="mv-empty" id="mv-empty" hidden>Nada para esa combinación en lo destacado. <button type="button" class="mv-limpiar" data-mv-limpiar>Limpiar filtros</button> o <a href="/en-vivo/" data-mv-todo>buscalo en toda la agenda →</a></p>
       <p class="mv-more"><a class="button small" href="/en-vivo/">Ver toda la agenda en vivo</a> <a class="button small" href="/cine/">Cartelera de cine</a></p>
     </section>
 
@@ -1316,77 +1360,121 @@
   </footer>
   <script>
     (function () {
-      var chips = document.querySelectorAll('.mv-chip');
-      var cards = [].slice.call(document.querySelectorAll('#mv-grid .event-card'));
-      if (!chips.length || !cards.length) return;
+      var grid = document.getElementById('mv-grid');
+      var cards = grid ? [].slice.call(grid.querySelectorAll('.event-card')) : [];
+      var chipsCuando = [].slice.call(document.querySelectorAll('.mv-chip[data-cuando]'));
+      var chipsRubro = [].slice.call(document.querySelectorAll('.mv-chip[data-rubro]'));
+      if (!cards.length || !chipsCuando.length) return;
       var pad = function (n) { return (n < 10 ? '0' : '') + n; };
       var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
       var hoy = new Date();
       var hoyIso = iso(hoy);
-      var manIso = iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + 1));
+      var masDias = function (n) { return iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + n)); };
+      var manIso = masDias(1);
       // Finde: el proximo bloque viernes-domingo, o el que esta en curso. La
       // grilla trae 7 dias desde hoy, asi que un domingo tambien trae el
       // viernes siguiente y no tiene que mezclarse con hoy.
       var wHoy = hoy.getDay();
-      var masDias = function (n) { return iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + n)); };
       var findeIni = (wHoy === 6 || wHoy === 0) ? hoyIso : masDias((5 - wHoy + 7) % 7);
       var findeFin = masDias((7 - wHoy) % 7);
       cards = cards.filter(function (c) {
         if (c.dataset.fecha < hoyIso) { c.remove(); return false; }
         return true;
       });
-      var ok = function (k, c) {
-        var f = c.dataset.fecha, dow = new Date(f + 'T12:00:00').getDay();
-        if (k === 'todo') return true;
-        if (k === 'hoy') return f === hoyIso;
-        if (k === 'manana') return f === manIso;
-        if (k === 'finde') return f >= findeIni && f <= findeFin;
-        return c.dataset.category === k;
+      // Orden cronologico: fecha y despues hora. Sin hora, al final del dia.
+      var clave = function (c) {
+        var ini = c.dataset.inicio || '';
+        var hora = /T\d\d:\d\d/.test(ini) ? ini.slice(ini.indexOf('T') + 1, ini.indexOf('T') + 6) : '99:99';
+        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + hora;
       };
-      // Buscador de la portada: filtra lo destacado al escribir y, con Enter,
-      // lleva a /en-vivo/?q= (toda la agenda). Lee ?q= para el SearchAction.
+      cards = cards.map(function (c, i) { return { c: c, k: clave(c), i: i }; })
+        .sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : a.i - b.i; })
+        .map(function (x) { return x.c; });
+      cards.forEach(function (c) { grid.appendChild(c); });
+      // Rubros: solo los que tienen algo en la grilla.
+      var hay = {};
+      cards.forEach(function (c) { hay[c.dataset.category] = true; });
+      // Teatro, Musica, Stand up e Infantil quedan siempre; el resto, solo si
+      // hay algo de ese rubro en la grilla.
+      var fijos = { todas: 1, teatro: 1, musica: 1, 'stand-up': 1, infantil: 1 };
+      chipsRubro.forEach(function (b) { if (!fijos[b.dataset.rubro] && !hay[b.dataset.rubro]) b.hidden = true; });
+      chipsRubro = chipsRubro.filter(function (b) { return !b.hidden; });
+
+      var cuando = 'todo', rubro = 'todas', q = '';
+      var okCuando = function (c) {
+        var f = c.dataset.fecha;
+        if (cuando === 'hoy') return f === hoyIso;
+        if (cuando === 'manana') return f === manIso;
+        if (cuando === 'finde') return f >= findeIni && f <= findeFin;
+        return true;
+      };
+      var okRubro = function (c) { return rubro === 'todas' || c.dataset.category === rubro; };
+      // Buscador de la portada: filtra lo destacado al escribir (respetando
+      // cuándo y qué) y, con Enter, lleva a /en-vivo/?q= (toda la agenda).
       var form = document.querySelector('[data-home-buscador]');
       var input = form && form.querySelector('input[name="q"]');
       var cuenta = document.querySelector('.mv-cuenta');
       var todo = document.querySelector('[data-mv-todo]');
+      var seleccion = document.querySelector('[data-mv-seleccion]');
+      var resumen = document.querySelector('[data-mv-resumen]');
       var sinAcentos = function (t) { return (t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
-      var chip = 'todo', q = '';
+      var nombre = function (lista, attr, v) {
+        for (var i = 0; i < lista.length; i++) if (lista[i].dataset[attr] === v) return lista[i].textContent.trim();
+        return v;
+      };
+      var marcar = function (lista, attr, v) {
+        lista.forEach(function (x) {
+          var on = x.dataset[attr] === v;
+          x.classList.toggle('is-on', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+      };
       var aplicar = function () {
         var palabras = sinAcentos(q).split(/\s+/).filter(Boolean);
-        var n = 0, mostrados = 0, libre = chip === 'todo' && !palabras.length;
+        var n = 0, mostrados = 0;
+        var libre = cuando === 'todo' && rubro === 'todas' && !palabras.length;
         cards.forEach(function (c) {
           var texto = sinAcentos((c.dataset.texto || '') + ' ' + (c.dataset.titulo || ''));
-          var s = ok(chip, c) && palabras.every(function (p) { return texto.indexOf(p) !== -1; });
+          var s = okCuando(c) && okRubro(c) && palabras.every(function (p) { return texto.indexOf(p) !== -1; });
           if (s) n++;
           c.hidden = !s || (libre && ++mostrados > 12);
         });
+        marcar(chipsCuando, 'cuando', cuando);
+        marcar(chipsRubro, 'rubro', rubro);
         document.getElementById('mv-empty').hidden = n > 0;
         var destino = '/en-vivo/' + (q.trim() ? '?q=' + encodeURIComponent(q.trim()) : '');
         if (todo) todo.href = destino;
-        if (cuenta) {
-          cuenta.textContent = '';
+        var partes = [];
+        if (cuando !== 'todo') partes.push(nombre(chipsCuando, 'cuando', cuando));
+        if (rubro !== 'todas') partes.push(nombre(chipsRubro, 'rubro', rubro));
+        if (q.trim()) partes.push('“' + q.trim() + '”');
+        if (seleccion && resumen) {
+          seleccion.hidden = libre;
+          resumen.textContent = '';
           if (!libre) {
-            cuenta.appendChild(document.createTextNode(n + (n === 1 ? ' propuesta' : ' propuestas') + ' · '));
-            var limpiar = document.createElement('button');
-            limpiar.type = 'button'; limpiar.textContent = 'ver todo';
-            limpiar.addEventListener('click', function () {
-              q = ''; if (input) input.value = '';
-              chips.forEach(function (x) { x.classList.toggle('is-on', x.dataset.chip === 'todo'); });
-              chip = 'todo'; aplicar();
-            });
-            cuenta.appendChild(limpiar);
-          } else {
-            cuenta.textContent = 'Buscá o tocá un filtro. Cada rubro tiene además su página completa.';
+            var fuerte = document.createElement('strong');
+            fuerte.textContent = partes.join(' + ');
+            resumen.appendChild(fuerte);
+            resumen.appendChild(document.createTextNode(' · ' + n + (n === 1 ? ' propuesta' : ' propuestas')));
           }
         }
+        if (cuenta) {
+          cuenta.textContent = libre
+            ? 'Elegí cuándo y qué: los filtros se combinan. Cada rubro tiene además su página completa.'
+            : n + (n === 1 ? ' propuesta' : ' propuestas') + ' para ' + partes.join(' + ') + '.';
+        }
       };
-      chips.forEach(function (b) {
-        b.addEventListener('click', function () {
-          chips.forEach(function (x) { x.classList.remove('is-on'); });
-          b.classList.add('is-on');
-          chip = b.dataset.chip;
-          aplicar();
-        });
+      var limpiar = function () {
+        q = ''; if (input) input.value = '';
+        cuando = 'todo'; rubro = 'todas';
+        aplicar();
+      };
+      document.querySelectorAll('[data-mv-limpiar]').forEach(function (b) { b.addEventListener('click', limpiar); });
+      chipsCuando.forEach(function (b) {
+        b.addEventListener('click', function () { cuando = b.dataset.cuando; aplicar(); });
+      });
+      chipsRubro.forEach(function (b) {
+        b.addEventListener('click', function () { rubro = b.dataset.rubro; aplicar(); });
       });
       if (input) {
         var espera;
