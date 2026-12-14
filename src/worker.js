@@ -3,6 +3,7 @@
 // Este código solo atiende lo que no es un archivo:
 //   POST /api/sumar           -> guarda un evento cargado desde /sumar/
 //   GET  /api/comunidad.csv   -> lista los eventos futuros; la lee movete-scraper
+//   POST /api/m               -> suma 1 a un contador de uso (ver medir())
 // Los eventos se guardan en la base D1 "movete-comunidad" (binding DB).
 
 const CATEGORIAS = new Set([
@@ -24,6 +25,10 @@ export default {
       return sumar(request, env);
     }
     if (url.pathname === "/api/comunidad.csv") return listarCsv(env);
+    if (url.pathname === "/api/m") {
+      if (request.method !== "POST") return new Response("Método no permitido", { status: 405 });
+      return medir(request, env);
+    }
     return env.ASSETS.fetch(request);
   },
 };
@@ -134,4 +139,40 @@ async function listarCsv(env) {
       "x-robots-tag": "noindex",
     },
   });
+}
+
+// ---- Medición de uso ---------------------------------------------------
+// Contadores por día, sin cookies, sin IP y sin nada que identifique a nadie:
+// solo "qué se usó, cuántas veces". Tabla metricas(dia, tipo, clave, n).
+// Sirve para decidir dónde trabajar y para mostrar números a anunciantes.
+const TIPOS_METRICA = new Set([
+  "busqueda", "busqueda_vacia", "entradas", "plan", "agendar", "whatsapp",
+  "mapa", "filtro",
+]);
+
+async function medir(request, env) {
+  const vacio = new Response(null, { status: 204 });
+  let datos;
+  try {
+    const texto = await request.text();
+    if (texto.length > 500) return vacio;
+    datos = JSON.parse(texto);
+  } catch {
+    return vacio;
+  }
+  const tipo = limpiar(datos && datos.t, 20);
+  if (!TIPOS_METRICA.has(tipo)) return vacio;
+  const clave = limpiar(datos.k, 80).toLowerCase();
+  const sql = `INSERT INTO metricas (dia, tipo, clave, n) VALUES (?1, ?2, ?3, 1)
+               ON CONFLICT (dia, tipo, clave) DO UPDATE SET n = n + 1`;
+  try {
+    await env.DB.prepare(sql).bind(hoyAR(), tipo, clave).run();
+  } catch (e) {
+    if (!String(e).includes("no such table")) return vacio;
+    await env.DB.prepare(`CREATE TABLE IF NOT EXISTS metricas (
+      dia TEXT NOT NULL, tipo TEXT NOT NULL, clave TEXT NOT NULL, n INTEGER NOT NULL,
+      PRIMARY KEY (dia, tipo, clave))`).run();
+    await env.DB.prepare(sql).bind(hoyAR(), tipo, clave).run();
+  }
+  return vacio;
 }
