@@ -60,6 +60,55 @@
     });
   });
 
+  // ---- Gráfica de reemplazo por rubro ------------------------------------
+  // Tarjetas sin afiche (en una grilla donde otras sí tienen) y afiches que no
+  // cargan: en vez de un rectángulo vacío, el ícono y el nombre del rubro.
+  const ICONOS = {
+    teatro: '<path d="M3 4h9v6a4.5 4.5 0 0 1-9 0z"/><path d="M12 9h9v6a4.5 4.5 0 0 1-9 0"/><path d="M5.5 7.5h1M8.5 7.5h1M14.5 12.5h1M17.5 12.5h1"/><path d="M5.8 11a2 2 0 0 0 3.4 0M14.8 16.5a2 2 0 0 1 3.4 0"/>',
+    musica: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+    "stand-up": '<rect x="9" y="2" width="6" height="11" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5M8 22h8"/>',
+    humor: '<circle cx="12" cy="12" r="9"/><path d="M8 14a5 5 0 0 0 8 0M9 9.5h.01M15 9.5h.01"/>',
+    impro: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    danza: '<circle cx="13" cy="4" r="2"/><path d="m4 9 5-1 4 2 5-3M13 10l-2 5 4 3 1 4M11 15l-4 2-2 4"/>',
+    infantil: '<path d="M12 2a6 6 0 0 1 6 6c0 4-3 7-6 8-3-1-6-4-6-8a6 6 0 0 1 6-6z"/><path d="m11 18 1-2 1 2zM12 18c0 2-2 2-2 4"/>',
+    cine: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 8h4M3 16h4M17 8h4M17 16h4"/>',
+    ferias: '<path d="M2 5q10 6 20 0"/><path d="m5 6.6 1 4 2-3.2M11 8l1 4 1-4M16 7.4l1 3.2 2-4"/><path d="M5 21l7-7 7 7M12 14v7"/>',
+    charlas: '<path d="M21 12a8 8 0 0 1-11.5 7.2L4 21l1.8-5A8 8 0 1 1 21 12z"/><path d="M8 11h8M8 14h5"/>',
+    taller: '<path d="m4 20 4-1L19 8l-3-3L5 16z"/><path d="m14 7 3 3"/>',
+    "a-plasticas": '<path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15 15h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+    otros: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+  };
+  const grafica = (card, media) => {
+    const cat = card.dataset.category || "otros";
+    const pill = card.querySelector(".pill");
+    const rubro = (pill && pill.textContent.trim()) || "MoVeTe";
+    const caja = media || document.createElement("div");
+    caja.className = "event-card-media is-grafica";
+    caja.setAttribute("aria-hidden", "true");
+    caja.innerHTML = '<span class="grafica-icono"><svg viewBox="0 0 24 24">' + (ICONOS[cat] || ICONOS.otros) +
+      '</svg></span><span class="grafica-rubro"></span>';
+    caja.querySelector(".grafica-rubro").textContent = rubro;
+    if (!media) card.insertBefore(caja, card.firstChild);
+    card.classList.add("has-media");
+  };
+  const afichesRotos = (img) => {
+    const media = img.closest(".event-card-media");
+    const card = img.closest(".event-card");
+    if (media && card && !media.classList.contains("is-grafica")) grafica(card, media);
+  };
+  document.querySelectorAll(".event-card-media img").forEach((img) => {
+    if (img.complete && img.naturalWidth === 0 && img.getAttribute("src")) afichesRotos(img);
+  });
+  document.addEventListener("error", (ev) => {
+    if (ev.target && ev.target.tagName === "IMG" && ev.target.closest(".event-card-media")) afichesRotos(ev.target);
+  }, true);
+  document.querySelectorAll(".grid.cards").forEach((g) => {
+    if (!g.querySelector(".event-card-media")) return;
+    g.querySelectorAll(".event-card:not(.future)").forEach((card) => {
+      if (!card.querySelector(".event-card-media")) grafica(card);
+    });
+  });
+
   // ---- Medición de uso (sin cookies ni datos personales) -----------------
   // Cuenta qué se usa: búsquedas (y las que no encuentran nada), clics a
   // entradas, Mi plan, agendar, WhatsApp, filtros y el mapa. Va al Worker

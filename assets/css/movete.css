@@ -569,7 +569,10 @@ p {
   margin: -24px -24px 18px;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: color-mix(in srgb, var(--cat, var(--c-otros)) 14%, var(--card));
+  /* Si el afiche no carga, queda la trama del rubro (no un rectángulo vacío). */
+  background:
+    radial-gradient(circle, color-mix(in srgb, var(--cat, var(--c-otros)) 30%, transparent) 2px, transparent 2.6px) 0 0 / 18px 18px,
+    color-mix(in srgb, var(--cat, var(--c-otros)) 14%, var(--card));
 }
 
 .event-card-media img {
@@ -577,6 +580,75 @@ p {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+/* Gráfica de reemplazo por rubro: tarjetas sin afiche o con afiche que no
+   cargó (la arma movete.js). Más baja que una foto para no ocupar pantalla,
+   con la trama de puntos de MoVeTe, el ícono del rubro y su nombre. */
+.event-card-media.is-grafica {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  aspect-ratio: auto;
+  height: 104px;
+  padding: 0 22px;
+  color: color-mix(in srgb, var(--cat, var(--c-otros)) 60%, var(--ink));
+  background:
+    radial-gradient(circle at 100% 0, color-mix(in srgb, var(--cat, var(--c-otros)) 38%, transparent) 0 46px, transparent 47px),
+    radial-gradient(circle, color-mix(in srgb, var(--cat, var(--c-otros)) 26%, transparent) 2px, transparent 2.6px) 0 0 / 16px 16px,
+    color-mix(in srgb, var(--cat, var(--c-otros)) 13%, var(--card));
+}
+
+.event-card-media.is-grafica .grafica-icono {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--cat, var(--c-otros));
+  color: #fff;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--cat, var(--c-otros)) 55%, var(--ink));
+}
+
+.event-card-media.is-grafica svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.event-card-media.is-grafica .grafica-rubro {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.event-card-media.is-grafica .grafica-rubro::after {
+  content: "●";
+  margin-left: 4px;
+  font-size: .6em;
+  vertical-align: .35em;
+  color: var(--accent2);
+}
+
+/* En grillas de varias columnas la gráfica toma la altura de una foto para
+   que las tarjetas de la misma fila arranquen el texto a la misma altura. */
+@media (min-width: 721px) {
+  .grid.cards .event-card-media.is-grafica {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+  }
 }
 
 /* Enlace a la edición vigente, solo en las ediciones archivadas. */
