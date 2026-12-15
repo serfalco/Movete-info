@@ -6,6 +6,12 @@
 /assets/afiches/*
   Cache-Control: public, max-age=31536000, immutable
 
+# Datos de la cartelera insertable (/widget/, /insertar/): cache corta y
+# lectura libre desde otros sitios.
+/widget/eventos.json
+  Cache-Control: public, max-age=600
+  Access-Control-Allow-Origin: *
+
 # max-image-preview:large deja que Google Discover (el feed del celular)
 # muestre la tarjeta con imagen grande. Sin esto casi no muestra el sitio.
 # No cambia la indexacion: un noindex de la pagina sigue mandando.
