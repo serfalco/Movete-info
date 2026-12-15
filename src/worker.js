@@ -148,7 +148,7 @@ async function listarCsv(env) {
 // Sirve para decidir dónde trabajar y para mostrar números a anunciantes.
 const TIPOS_METRICA = new Set([
   "busqueda", "busqueda_vacia", "entradas", "plan", "agendar", "whatsapp",
-  "mapa", "filtro", "visita", "origen",
+  "mapa", "filtro", "visita", "origen", "widget",
 ]);
 // Robots que ejecutan JavaScript (Googlebot, Bing, vistas previas): no cuentan.
 const ES_ROBOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp/i;

@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poné la cartelera de La Plata en tu web · MoVeTe</title>
+  <meta name="description" content="Copiá un código y mostrá en tu sitio las próximas funciones de tu sala o de toda La Plata. Gratis, se actualiza solo.">
+  <link rel="canonical" href="https://movete.info/insertar/">
+  <meta property="og:title" content="Poné la cartelera de La Plata en tu web · MoVeTe">
+  <meta property="og:description" content="Copiá un código y mostrá en tu sitio las próximas funciones de tu sala o de toda La Plata. Gratis, se actualiza solo.">
+  <meta property="og:url" content="https://movete.info/insertar/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/movete.css">
+  <style>
+    .ins-page main { padding-top: 28px; max-width: 980px; }
+    .ins-panel { padding: clamp(22px, 4vw, 40px); border: 1px solid var(--line); border-radius: 28px; background: var(--card); margin: 14px 0 28px; }
+    .ins-panel h1 { font-size: clamp(2.4rem, 6.5vw, 4.2rem); line-height: .92; margin: 8px 0 14px; }
+    .ins-lead { margin: 0 0 22px; font-size: 1.08rem; line-height: 1.5; color: color-mix(in srgb, var(--ink) 78%, transparent); }
+    .ins-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 26px; align-items: start; }
+    .ins-form { display: grid; gap: 14px; }
+    .ins-form label { display: grid; gap: 6px; font-family: var(--font-action); font-weight: 700; font-size: .98rem; }
+    .ins-form select, .ins-form input { font: inherit; font-family: var(--font-body); font-weight: 400; font-size: 1rem; padding: 11px 13px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--paper); color: var(--ink); width: 100%; box-sizing: border-box; }
+    .ins-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .ins-code { font: .85rem/1.45 ui-monospace, Consolas, monospace; width: 100%; min-height: 104px; padding: 12px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); resize: vertical; box-sizing: border-box; }
+    .ins-acciones { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .ins-acciones .button { cursor: pointer; }
+    .ins-ok { color: var(--muted); font-size: .92rem; }
+    .ins-nota { font-size: .92rem; color: var(--muted); line-height: 1.5; }
+    .ins-panel h2 { font-size: 1.5rem; margin: 26px 0 8px; }
+    .ins-panel ul { line-height: 1.6; padding-left: 1.2em; }
+    details.ins-alt { margin-top: 8px; }
+    details.ins-alt summary { cursor: pointer; font-family: var(--font-action); font-weight: 700; }
+    @media (max-width: 760px) { .ins-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="ins-page">
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="MoVeTe inicio">MoVeTe<span>●</span></a>
+    <nav class="site-nav" aria-label="Secciones principales">
+      <a href="/">Inicio</a>
+      <a href="/en-vivo/">En vivo</a>
+      <a href="/mapa/">Mapa</a>
+      <a href="/cine/">Cine</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ins-panel">
+      <p class="eyebrow">Para salas, centros culturales y medios</p>
+      <h1>Poné la cartelera en tu web</h1>
+      <p class="ins-lead">Copiá un código, pegalo en tu sitio y listo: muestra las próximas funciones de tu sala, de un rubro o de toda La Plata. Es gratis y se actualiza solo varias veces por semana.</p>
+
+      <div class="ins-grid">
+        <div>
+          <form class="ins-form" id="ins-form" onsubmit="return false">
+            <label>¿Qué querés mostrar?
+              <select id="ins-sala">
+                <option value="">Toda la cartelera de La Plata</option>
+              </select>
+            </label>
+            <div class="ins-row">
+              <label>Rubro
+                <select id="ins-rubro">
+                  <option value="">Todos</option>
+                  <option value="teatro">Teatro</option>
+                  <option value="musica">Música</option>
+                  <option value="stand-up">Stand up</option>
+                  <option value="humor">Humor</option>
+                  <option value="impro">Impro</option>
+                  <option value="danza">Danza</option>
+                  <option value="infantil">Infantil</option>
+                  <option value="taller">Talleres</option>
+                  <option value="a-plasticas">Artes plásticas</option>
+                  <option value="otros">Otros</option>
+                </select>
+              </label>
+              <label>Cantidad
+                <select id="ins-n">
+                  <option>5</option><option selected>8</option><option>12</option><option>20</option>
+                </select>
+              </label>
+            </div>
+            <div class="ins-row">
+              <label>Colores
+                <select id="ins-tema">
+                  <option value="">Según el visitante</option>
+                  <option value="claro">Claros</option>
+                  <option value="oscuro">Oscuros</option>
+                </select>
+              </label>
+              <label>Afiches
+                <select id="ins-afiches">
+                  <option value="">Mostrar</option>
+                  <option value="0">Ocultar</option>
+                </select>
+              </label>
+            </div>
+            <label>Tu código (copialo y pegalo donde quieras que aparezca)
+              <textarea class="ins-code" id="ins-codigo" readonly></textarea>
+            </label>
+            <div class="ins-acciones">
+              <button class="button" type="button" id="ins-copiar">Copiar código</button>
+              <span class="ins-ok" id="ins-ok" aria-live="polite"></span>
+            </div>
+            <details class="ins-alt">
+              <summary>¿Tu sitio no acepta scripts? Usá este iframe</summary>
+              <p class="ins-nota">Sirve en Wix, Google Sites y similares (bloque "Insertar" o "HTML"). El alto queda fijo; cambialo si hace falta.</p>
+              <textarea class="ins-code" id="ins-iframe" readonly></textarea>
+            </details>
+          </form>
+        </div>
+        <div>
+          <p class="ins-nota" style="margin-top:0">Así se ve:</p>
+          <iframe id="ins-vista" title="Vista previa de la cartelera" style="width:100%;height:520px;border:0;display:block"></iframe>
+        </div>
+      </div>
+
+      <h2>Preguntas</h2>
+      <ul>
+        <li><strong>¿Cuesta algo?</strong> No. Solo pedimos que quede visible el "Cartelera provista por MoVeTe.info".</li>
+        <li><strong>¿De dónde salen las funciones?</strong> De la misma cartelera de MoVeTe. Si a tu sala le falta algo, <a href="/sumar/">sumalo acá</a> y aparece en la próxima actualización.</li>
+        <li><strong>¿Funciona en WordPress?</strong> Sí: pegá el código en un bloque "HTML personalizado".</li>
+        <li><strong>¿No está tu sala en la lista?</strong> Aparece cuando tiene funciones cargadas. Mientras tanto podés mostrar tu rubro o toda la cartelera.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-line">
+      <span class="footer-brand">MoVeTe<span>.</span></span>
+      <span aria-hidden="true">·</span>
+      <span>La Plata</span>
+      <span aria-hidden="true">·</span>
+      <a class="footer-share" href="https://wa.me/5492215247488" target="_blank" rel="noopener" title="Contacto por WhatsApp" aria-label="Contacto por WhatsApp">Contacto <img class="share-icon" src="/assets/icons/whatsapp.svg" alt=""></a>
+    </p>
+  </footer>
+  <script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var campos = ['sala', 'rubro', 'n', 'tema', 'afiches'];
+    var pre = new URLSearchParams(location.search).get('sala') || '';
+    var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+    var valores = function () {
+      var v = {};
+      campos.forEach(function (k) { v[k] = $('ins-' + k).value; });
+      if (v.n === '8') v.n = '';
+      return v;
+    };
+    var actualizar = function () {
+      var v = valores();
+      var attrs = '', q = [];
+      campos.forEach(function (k) {
+        if (v[k]) { attrs += ' data-' + k + '="' + esc(v[k]) + '"'; q.push(k + '=' + encodeURIComponent(v[k])); }
+      });
+      $('ins-codigo').value = '<div data-movete-cartelera' + attrs + '></div>\n<script src="https://movete.info/widget/cartelera.js" async><\/script>';
+      var src = 'https://movete.info/widget/' + (q.length ? '?' + q.join('&') : '');
+      $('ins-iframe').value = '<iframe src="' + src + '" title="Cartelera de MoVeTe" loading="lazy" style="width:100%;max-width:520px;height:620px;border:0"></iframe>';
+      $('ins-vista').src = '/widget/' + (q.length ? '?' + q.join('&') : '');
+      $('ins-ok').textContent = '';
+    };
+    campos.forEach(function (k) { $('ins-' + k).addEventListener('change', actualizar); });
+    $('ins-copiar').addEventListener('click', function () {
+      var t = $('ins-codigo');
+      var listo = function () { $('ins-ok').textContent = 'Copiado. Pegalo en tu sitio.'; };
+      if (navigator.clipboard) navigator.clipboard.writeText(t.value).then(listo, function () { t.select(); document.execCommand('copy'); listo(); });
+      else { t.select(); document.execCommand('copy'); listo(); }
+      if (window.moveteMedir) window.moveteMedir('widget', 'copiar');
+    });
+    window.addEventListener('message', function (ev) {
+      if (ev.origin === location.origin && ev.data && ev.data.movete === 'alto' && ev.data.alto > 0) $('ins-vista').style.height = ev.data.alto + 'px';
+    });
+    fetch('/widget/eventos.json').then(function (r) { return r.json(); }).then(function (d) {
+      var sel = $('ins-sala');
+      (d.salas || []).forEach(function (s) {
+        var o = document.createElement('option');
+        o.value = s.slug; o.textContent = s.nombre;
+        sel.appendChild(o);
+      });
+      if (pre) sel.value = pre;
+      actualizar();
+    }).catch(actualizar);
+    actualizar();
+  })();
+  </script>
+  <script src="/assets/js/movete.js" defer></script>
+</body>
+</html>
