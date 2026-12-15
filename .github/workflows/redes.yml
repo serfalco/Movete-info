@@ -50,9 +50,11 @@ jobs:
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           META_PAGE_ID: "1488996694288959"   # página Movete La Plata
-          # Instagram apagado el 10/12/2026 (bloqueos por límite). Para volver a
-          # activarlo, poner el id de @movete.info: "17841441843041753".
-          META_IG_ID: ""
+          # Instagram (@movete.info). Estuvo apagado del 10 al 15/12/2026 por
+          # bloqueos del carrusel; publicar_redes.py ahora publica de a un post
+          # de feed por corrida y, si IG bloquea, no insiste y pausa 6 días.
+          # Para apagarlo: dejarlo en "".
+          META_IG_ID: "17841441843041753"
         run: python3 publicar_redes.py --redes ../Movete-info/redes
 
       - name: Guardar lo publicado
