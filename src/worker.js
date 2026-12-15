@@ -25,6 +25,7 @@ export default {
       return sumar(request, env);
     }
     if (url.pathname === "/api/comunidad.csv") return listarCsv(env);
+    if (url.pathname === "/api/resumen") return resumen(url, env);
     if (url.pathname === "/api/m") {
       if (request.method !== "POST") return new Response("Método no permitido", { status: 405 });
       return medir(request, env);
@@ -178,4 +179,45 @@ async function medir(request, env) {
     await env.DB.prepare(sql).bind(hoyAR(), tipo, clave).run();
   }
   return vacio;
+}
+
+// ---- Resumen semanal (privado) -------------------------------------------
+// Lo lee el chequeo de los martes. No está enlazado en ningún lado y pide una
+// clave: acá solo se guarda su SHA-256, la clave la tiene el chequeo.
+const CLAVE_RESUMEN_SHA256 = "1b15ebc412940cebcd2706c015595df084be441b26212557e289840d3d8dcba1";
+
+async function sha256hex(texto) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(texto));
+  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function diaMenos(dia, n) {
+  const d = new Date(dia + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() - n);
+  return d.toISOString().slice(0, 10);
+}
+
+async function resumen(url, env) {
+  const noEncontrado = new Response("No encontrado", { status: 404 });
+  if ((await sha256hex(url.searchParams.get("k") || "")) !== CLAVE_RESUMEN_SHA256) return noEncontrado;
+  const hoy = hoyAR();
+  const desde = diaMenos(hoy, 7), antes = diaMenos(hoy, 14);
+  const q = (sql, ...b) => env.DB.prepare(sql).bind(...b).all().then((r) => r.results || []);
+  const porTipo = (d, h) => q(`SELECT tipo, SUM(n) AS n FROM metricas WHERE dia >= ?1 AND dia < ?2 GROUP BY tipo`, d, h);
+  const [esta, previa, dias, paginas, origenes, busquedas] = await Promise.all([
+    porTipo(desde, hoy), porTipo(antes, desde),
+    q(`SELECT dia, SUM(n) AS n FROM metricas WHERE tipo = 'visita' AND dia >= ?1 AND dia < ?2 GROUP BY dia ORDER BY dia`, desde, hoy),
+    q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'visita' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 10`, desde, hoy),
+    q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'origen' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 8`, desde, hoy),
+    q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'busqueda' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 8`, desde, hoy),
+  ]);
+  const mapa = (filas) => Object.fromEntries(filas.map((f) => [f.tipo, f.n]));
+  const json = {
+    periodo: { desde, hasta: diaMenos(hoy, 1) },
+    totales: mapa(esta), semana_anterior: mapa(previa),
+    visitas_por_dia: dias, paginas_top: paginas, origenes_top: origenes, busquedas_top: busquedas,
+  };
+  return new Response(JSON.stringify(json, null, 1), {
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" },
+  });
 }
