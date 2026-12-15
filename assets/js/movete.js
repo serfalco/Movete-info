@@ -125,6 +125,14 @@
 
   if (pagina.startsWith("/mapa")) medir("mapa", "vista");
 
+  // Visitas: una por página cargada, y de dónde vino la persona (Google,
+  // Instagram, WhatsApp...). No se muestra en el sitio; se lee en D1.
+  medir("visita", pagina);
+  try {
+    const ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "";
+    if (ref !== window.location.hostname.replace(/^www\./, "")) medir("origen", ref || "directo");
+  } catch (e) {}
+
   document.addEventListener("click", (ev) => {
     const el = ev.target.closest("a, button");
     if (!el) return;

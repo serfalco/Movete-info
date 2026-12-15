@@ -3,7 +3,7 @@
 // Este código solo atiende lo que no es un archivo:
 //   POST /api/sumar           -> guarda un evento cargado desde /sumar/
 //   GET  /api/comunidad.csv   -> lista los eventos futuros; la lee movete-scraper
-//   POST /api/m               -> suma 1 a un contador de uso (ver medir())
+//   POST /api/m               -> suma 1 a un contador de uso o de visitas (ver medir())
 // Los eventos se guardan en la base D1 "movete-comunidad" (binding DB).
 
 const CATEGORIAS = new Set([
@@ -147,8 +147,10 @@ async function listarCsv(env) {
 // Sirve para decidir dónde trabajar y para mostrar números a anunciantes.
 const TIPOS_METRICA = new Set([
   "busqueda", "busqueda_vacia", "entradas", "plan", "agendar", "whatsapp",
-  "mapa", "filtro",
+  "mapa", "filtro", "visita", "origen",
 ]);
+// Robots que ejecutan JavaScript (Googlebot, Bing, vistas previas): no cuentan.
+const ES_ROBOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp/i;
 
 async function medir(request, env) {
   const vacio = new Response(null, { status: 204 });
@@ -162,6 +164,7 @@ async function medir(request, env) {
   }
   const tipo = limpiar(datos && datos.t, 20);
   if (!TIPOS_METRICA.has(tipo)) return vacio;
+  if (ES_ROBOT.test(request.headers.get("user-agent") || "")) return vacio;
   const clave = limpiar(datos.k, 80).toLowerCase();
   const sql = `INSERT INTO metricas (dia, tipo, clave, n) VALUES (?1, ?2, ?3, 1)
                ON CONFLICT (dia, tipo, clave) DO UPDATE SET n = n + 1`;
