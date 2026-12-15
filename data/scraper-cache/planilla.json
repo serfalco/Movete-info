@@ -10,16 +10,6 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
   },
   {
-    "titulo": "Joaco Burgos presenta Desde lo profundo",
-    "fecha": "2026-12-13 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/joaco-burgos-presenta-desde-lo-profundo",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "300 milímetros",
     "fecha": "2026-12-18 21:00:00",
     "lugar": "Dynamo Teatro",
@@ -140,16 +130,6 @@
     "imagen": ""
   },
   {
-    "titulo": "Transitus",
-    "fecha": "2026-12-13 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "danza",
-    "url": "https://teatrina.com/obras/transitus",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "Dum Chica",
     "fecha": "2026-12-18 20:00:00",
     "lugar": "Ciudad de Gatos",
@@ -188,26 +168,6 @@
     "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
     "fuente": "planilla",
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
-  },
-  {
-    "titulo": "Fiesta de la Birra — jornada 3",
-    "fecha": "2026-12-13 14:00:00",
-    "lugar": "Parque Cívico",
-    "direccion": "Av. Montevideo y 10",
-    "categoria": "musica",
-    "url": "https://berisso.gob.ar/noticia/berisso-presento-una-nueva-edicion-de-la-fiesta-de-la-birra",
-    "fuente": "planilla",
-    "imagen": "https://berisso.gob.ar/storage/post/header_images/1ZPL7DBRnauw1zr3amWsiMhYvoRY7Wsm9O7E6Wop.jpg"
-  },
-  {
-    "titulo": "Hermann + Mal Momento",
-    "fecha": "2026-12-13 20:00:00",
-    "lugar": "Blondie Cultural",
-    "direccion": "Calle 11 N° 1075",
-    "categoria": "musica",
-    "url": "https://delrock.ar/agenda/hermann-y-mal-momento-en-blondie-la-plata-13-diciembre/",
-    "fuente": "planilla",
-    "imagen": ""
   },
   {
     "titulo": "Concierto de grupos de cámara de la Orquesta Escuela",
@@ -348,5 +308,45 @@
     "url": "https://pogo.ar/evento/navigatos-la-plata-2026-12-24/",
     "fuente": "planilla",
     "imagen": ""
+  },
+  {
+    "titulo": "Muestra final de canto 2026 El Puente Musical. Taller de Canto",
+    "fecha": "2026-12-20 20:30:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/muestra-final-de-canto-2026-el-puente-musical-taller-de-canto",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Muestra de canto - Alumnos Espacio PlanVe",
+    "fecha": "2026-12-18 21:00:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 565, entre 43 y 44",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/muestra-de-canto-alumnos-espacio-planve",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Sociedad Platense de Stand Up",
+    "fecha": "2026-12-17 21:30:00",
+    "lugar": "Tres Empanadas Comedia",
+    "direccion": "Calle 43 N° 1349, esquina 22",
+    "categoria": "stand-up",
+    "url": "https://tresempanadas.com.ar/reservas/2026-12-17-sociedad-platense-de-stand-up/",
+    "fuente": "planilla",
+    "imagen": "https://tresempanadas.com.ar/data/flyers/2026-12-17-sociedad-platense-de-stand-up.jpg"
+  },
+  {
+    "titulo": "Edición Especial — Show de Alumnos",
+    "fecha": "2026-12-20 21:00:00",
+    "lugar": "Tres Empanadas Comedia",
+    "direccion": "Calle 43 N° 1349, esquina 22",
+    "categoria": "stand-up",
+    "url": "https://tresempanadas.com.ar/reservas/2026-12-20-edicion-especial-show-de-alumnos/",
+    "fuente": "planilla",
+    "imagen": "https://tresempanadas.com.ar/data/flyers/2026-12-20-edicion-especial-show-de-alumnos.jpg"
   }
 ]

@@ -1,18 +1,18 @@
 {
-  "fecha": "2026-12-10",
-  "total": 181,
+  "fecha": "2026-12-15",
+  "total": 121,
   "por_fuente": {
-    "genda": 95,
-    "livepass": 15,
-    "alternativa": 37,
+    "genda": 66,
+    "livepass": 6,
+    "alternativa": 23,
     "teatro_metro": 0,
     "coliseo": 0,
     "opera": 0,
-    "plateauno": 7,
-    "passline": 8,
-    "teatrocerca": 10,
+    "plateauno": 4,
+    "passline": 4,
+    "teatrocerca": 5,
     "comunidad": 0,
-    "planilla": 52
+    "planilla": 35
   },
   "estado": {
     "genda": "ok",

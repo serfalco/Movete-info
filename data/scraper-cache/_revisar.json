@@ -1,0 +1,50 @@
+{
+  "generado": "2026-12-15T07:07:58",
+  "horarios_en_conflicto": [
+    {
+      "dia": "2026-12-20",
+      "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
+      "lugar": "Dynamo Teatro",
+      "se_publica": "21:00 (genda)",
+      "otra_fuente": "20:00 (planilla)"
+    }
+  ],
+  "correcciones_de_rubro": [],
+  "rubros_dudosos": [
+    {
+      "titulo": "Cata de vermú",
+      "lugar": "Corner El Bar",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Peroncho - Humor Político sin anestesia",
+      "lugar": "Ateneo Néstor Kirchner",
+      "fuente": "genda",
+      "rubro": "stand-up",
+      "el_titulo_sugiere": "humor"
+    },
+    {
+      "titulo": "HUMORISIMAS",
+      "lugar": "Centro cultural Buena Vista",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "FASHION EVENT BRANDSEN",
+      "lugar": "Brandsen Cine Teatro Munic",
+      "fuente": "plateauno",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Navidad de Todos, Todos, Todos",
+      "lugar": "Plaza Moreno",
+      "fuente": "planilla",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    }
+  ]
+}
