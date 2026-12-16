@@ -9,7 +9,8 @@
    Escena independiente (16/12/2026, Tres: "que el caro traccione al barato";
    sin mostrar la palabra "under" en ningún lado): algunos lugares
    de la cadena son para shows del under (n=1 en /widget/eventos.json, criterio
-   es_under de movete-espectaculos). Si la ficha de origen NO es del under (un
+   es_under de movete-espectaculos), del mismo rubro y lo más cerca posible
+   en fecha y hora. Si la ficha de origen NO es del under (un
    show grande o caro), el 1.º, 3.º, 5.º y 7.º lugar van al under; si ya es del
    under, el 3.º y el 6.º. El 2.º es un espacio promocional identificado de
    Tres Empanadas Comedia (DECISIONES.md: publicidad identificada). */
@@ -115,18 +116,25 @@
   var tarjeta = main.querySelector(".event-card[data-lugar]");
   var lugarOrigen = tarjeta ? tarjeta.dataset.lugar : "";
 
-  // Show del under para un lugar reservado: mismo día que la ficha de origen
-  // primero, después los próximos 3 días y después el resto; al azar dentro
-  // de cada grupo, para repartir las visitas entre muchas salas chicas.
+  // Show independiente para un lugar reservado, lo más parecido posible al
+  // de origen (Tres: "música con música, fecha con fecha, hora con hora"):
+  // primero mismo rubro, después mismo día, después la hora más cercana
+  // (o el día más cercano). Rubros vecinos (stand up/humor/impro) cuentan
+  // como el mismo.
+  var familia = { "stand-up": "comedia", humor: "comedia", impro: "comedia" };
+  function fam(c) { return familia[c] || c || ""; }
+  var inicioOrigen = tarjeta ? tarjeta.dataset.inicio || "" : "";
+  function minutos(f) { var t = Date.parse(f + ":00"); return isNaN(t) ? NaN : t / 60000; }
   function elegirUnder() {
     return datosSitio().then(function (evs) {
       var cand = evs.filter(function (e) { var r = ruta(e.u); return e.n === 1 && r && !mostradas[r]; });
-      var tope = masDias(3);
+      var m0 = minutos(inicioOrigen || (origen.dia ? origen.dia + "T21:00" : hoyIso + "T21:00"));
       cand.forEach(function (e) {
-        var d = e.f.slice(0, 10);
-        e._u = (origen.dia && d === origen.dia ? 0 : d <= tope ? 1 : 2) + Math.random();
+        var dist = Math.abs(minutos(e.f) - m0);
+        e._k = [fam(e.c) === fam(origen.cat) ? 0 : 1, origen.dia && e.f.slice(0, 10) === origen.dia ? 0 : 1,
+                isNaN(dist) ? 1e9 : dist];
       });
-      cand.sort(function (a, b) { return a._u - b._u; });
+      cand.sort(function (a, b) { return a._k[0] - b._k[0] || a._k[1] - b._k[1] || a._k[2] - b._k[2]; });
       return cand.length ? ruta(cand[0].u) : "";
     });
   }
