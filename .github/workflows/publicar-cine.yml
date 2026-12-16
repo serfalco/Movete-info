@@ -32,6 +32,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: serfalco/movete-cine
+          token: ${{ secrets.MOVETE_REPOS_TOKEN || github.token }}
           path: movete-cine
 
       - name: Setup Python
