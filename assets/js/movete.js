@@ -142,7 +142,7 @@
       '<img src="/assets/images/tres-empanadas-comedia.png" alt="Tres Empanadas Comedia" width="40" height="40">' +
       '<span class="mv-banner-pie__txt"><strong>Vení a reír</strong>' +
       '<span>Jueves y viernes con el stand up de la ciudad</span></span>' +
-      '<span class="mv-banner-pie__cta">Reservá</span></a>' +
+      '<span class="mv-banner-pie__cta">Más info</span></a>' +
       '<button type="button" class="mv-banner-pie__x" aria-label="Cerrar publicidad">&times;</button>' +
       '<span class="mv-banner-pie__ad">Publicidad</span>';
     document.body.appendChild(b);
