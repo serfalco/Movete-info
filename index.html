@@ -379,6 +379,7 @@
     .mv-chip[data-rubro="ferias"]{--cat:var(--c-ferias)}
     .mv-chip[data-rubro="charlas"]{--cat:var(--c-charlas)}
     .mv-chip[data-rubro="otros"]{--cat:var(--c-otros)}
+    .mv-chip[data-rubro="under"]{--cat:var(--ink)}
     .mv-seleccion{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:4px 0 0;font-size:.92rem}
     .mv-seleccion[hidden]{display:none}
     .mv-seleccion strong{font-family:var(--font-action);font-weight:900}
@@ -459,6 +460,7 @@
             <span class="mv-fila-nombre" id="mv-f-que">Qué</span>
             <div class="mv-chips" role="group" aria-labelledby="mv-f-que" data-grupo="rubro">
               <button type="button" class="mv-chip is-on" data-rubro="todas" data-v="" aria-pressed="true">Todas</button>
+              <button type="button" class="mv-chip" data-rubro="under" data-v="under" aria-pressed="false" title="Salas independientes: sin teatros oficiales, estadios ni grandes ticketeras">Del under</button>
               <button type="button" class="mv-chip" data-rubro="teatro" data-v="teatro" aria-pressed="false">Teatro</button>
               <button type="button" class="mv-chip" data-rubro="musica" data-v="musica" aria-pressed="false">Música</button>
               <button type="button" class="mv-chip" data-rubro="stand-up" data-v="stand-up" aria-pressed="false">Stand up</button>
@@ -1764,6 +1766,7 @@
           <a href="/en-vivo/stand-up/">Stand up</a>
           <a href="/en-vivo/infantil/">Infantil</a>
           <a href="/en-vivo/gratis/">Gratis y a la gorra</a>
+          <a href="/en-vivo/under/">Del under</a>
           <a href="/en-vivo/city-bell/">City Bell y Gonnet</a>
         </div>
       </article>
@@ -1906,7 +1909,7 @@
       cards.forEach(function (c) { grid.appendChild(c); });
       // Rubros: solo los que tienen algo en la grilla.
       var hay = {};
-      cards.forEach(function (c) { hay[c.dataset.category] = true; });
+      cards.forEach(function (c) { hay[c.dataset.category] = true; if (c.dataset.under) hay.under = true; });
       // Teatro, Musica, Stand up e Infantil quedan siempre; el resto, solo si
       // hay algo de ese rubro en la grilla.
       var fijos = { todas: 1, teatro: 1, musica: 1, 'stand-up': 1, infantil: 1 };
@@ -1921,7 +1924,9 @@
         if (cuando === 'finde') return f >= findeIni && f <= findeFin;
         return true;
       };
-      var okRubro = function (c) { return rubro === 'todas' || c.dataset.category === rubro; };
+      // "Del under": salas independientes (data-under, criterio es_under de
+      // movete-espectaculos), combinable con cuándo y la búsqueda.
+      var okRubro = function (c) { return rubro === 'todas' || (rubro === 'under' ? c.dataset.under === '1' : c.dataset.category === rubro); };
       // Buscador de la portada: filtra lo destacado al escribir (respetando
       // cuándo y qué) y, con Enter, lleva a /en-vivo/?q= (toda la agenda).
       var form = document.querySelector('[data-home-buscador]');

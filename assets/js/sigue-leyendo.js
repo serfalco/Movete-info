@@ -5,7 +5,13 @@
    SEO: cada ficha sigue teniendo su URL y su HTML completo; esto solo agrega
    contenido en el navegador. La barra de direcciones y el título se actualizan
    con history.replaceState según la ficha que se está leyendo, sin llenar el
-   historial (el botón Atrás vuelve a donde estaba la persona). */
+   historial (el botón Atrás vuelve a donde estaba la persona).
+   Under (16/12/2026, Tres: "que el caro traccione al barato"): algunos lugares
+   de la cadena son para shows del under (n=1 en /widget/eventos.json, criterio
+   es_under de movete-espectaculos). Si la ficha de origen NO es del under (un
+   show grande o caro), el 1.º, 3.º, 5.º y 7.º lugar van al under; si ya es del
+   under, el 3.º y el 6.º. El 2.º es un espacio promocional identificado de
+   Tres Empanadas Comedia (DECISIONES.md: publicidad identificada). */
 (function () {
   var main = document.querySelector("main");
   if (!main || !window.fetch || !window.IntersectionObserver || !window.DOMParser) return;
@@ -15,6 +21,19 @@
   var cola = []; // rutas candidatas, en orden de preferencia
   var cargadas = 0, cargando = false, terminado = false, jsonPedido = null;
   var medir = window.moveteMedir || function () {};
+  var PROMO = "tres-empanadas-comedia";
+  var hoyIso = new Date().toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 10);
+  function masDias(n) { var d = new Date(hoyIso + "T12:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  function datosSitio() {
+    if (!jsonPedido) {
+      jsonPedido = fetch("/widget/eventos.json").then(function (r) { return r.ok ? r.json() : { eventos: [] }; })
+        .catch(function () { return { eventos: [] }; })
+        .then(function (d) {
+          return (d.eventos || []).filter(function (e) { return e.u && e.f && e.f.slice(0, 10) >= hoyIso; });
+        });
+    }
+    return jsonPedido;
+  }
 
   function ruta(href) {
     try {
@@ -44,13 +63,8 @@
 
   // Respaldo: próximas funciones del sitio, mismo día y rubro primero.
   function sumarDelSitio(info) {
-    if (!jsonPedido) {
-      jsonPedido = fetch("/widget/eventos.json").then(function (r) { return r.ok ? r.json() : { eventos: [] }; })
-        .catch(function () { return { eventos: [] }; });
-    }
-    return jsonPedido.then(function (d) {
-      var hoy = new Date().toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 10);
-      var evs = (d.eventos || []).filter(function (e) { return e.u && e.f && e.f.slice(0, 10) >= hoy; });
+    return datosSitio().then(function (evs) {
+      evs = evs.slice();
       evs.forEach(function (e) {
         e._p = (info.dia && e.f.slice(0, 10) === info.dia ? 0 : 2) + (info.cat && e.c === info.cat ? 0 : 1);
       });
@@ -93,7 +107,54 @@
     if (!pendiente) { pendiente = true; requestAnimationFrame(actualizar); }
   }, { passive: true });
 
+  // ¿La ficha de origen es del under? La tarjeta lo dice (data-under) o, si
+  // no, el JSON del sitio.
+  var origenUnder = !!main.querySelector(".event-card[data-under]");
+  var origen = datosFicha(main);
+  var tarjeta = main.querySelector(".event-card[data-lugar]");
+  var lugarOrigen = tarjeta ? tarjeta.dataset.lugar : "";
+
+  // Show del under para un lugar reservado: mismo día que la ficha de origen
+  // primero, después los próximos 3 días y después el resto; al azar dentro
+  // de cada grupo, para repartir las visitas entre muchas salas chicas.
+  function elegirUnder() {
+    return datosSitio().then(function (evs) {
+      var cand = evs.filter(function (e) { var r = ruta(e.u); return e.n === 1 && r && !mostradas[r]; });
+      var tope = masDias(3);
+      cand.forEach(function (e) {
+        var d = e.f.slice(0, 10);
+        e._u = (origen.dia && d === origen.dia ? 0 : d <= tope ? 1 : 2) + Math.random();
+      });
+      cand.sort(function (a, b) { return a._u - b._u; });
+      return cand.length ? ruta(cand[0].u) : "";
+    });
+  }
+  function elegirPromo() {
+    return datosSitio().then(function (evs) {
+      for (var i = 0; i < evs.length; i++) {
+        var r = ruta(evs[i].u);
+        if (evs[i].ss === PROMO && r && !mostradas[r]) return r;
+      }
+      return "";
+    });
+  }
+  function tipoLugar(k) { // k: 0 = primera ficha agregada
+    if (k === 1 && !/tres empanadas/i.test(lugarOrigen)) return "promo";
+    if (origenUnder ? (k === 2 || k === 5) : k % 2 === 0) return "under";
+    return "";
+  }
+  var rotulos = { "": "Sigue leyendo", under: "Del under platense", promo: "Espacio promocional · Tres Empanadas Comedia" };
+
   function siguiente() {
+    var tipo = tipoLugar(cargadas);
+    var especial = tipo === "promo" ? elegirPromo() : tipo === "under" ? elegirUnder() : Promise.resolve("");
+    return especial.then(function (r) {
+      if (r) return { r: r, tipo: tipo };
+      return comun().then(function (r2) { return { r: r2, tipo: "" }; });
+    });
+  }
+
+  function comun() {
     while (cola.length && mostradas[cola[0]]) cola.shift();
     if (cola.length) return Promise.resolve(cola.shift());
     return sumarDelSitio(datosFicha(main)).then(function () {
@@ -106,23 +167,24 @@
     if (cargando || terminado) return;
     if (cargadas >= MAXIMO) { fin(); return; }
     cargando = true;
-    siguiente().then(function (r) {
+    siguiente().then(function (sig) {
+      var r = sig.r, tipo = sig.tipo;
       if (!r) { fin(); return null; }
       mostradas[r] = true;
       return fetch(r, { credentials: "same-origin" }).then(function (resp) {
         if (!resp.ok) return null;
         var final = ruta(resp.url) || r;
         mostradas[final] = true;
-        return resp.text().then(function (html) { return { r: final, html: html }; });
+        return resp.text().then(function (html) { return { r: final, html: html, tipo: tipo }; });
       });
     }).then(function (res) {
       cargando = false;
-      if (res) pintar(res.r, res.html);
+      if (res) pintar(res.r, res.html, res.tipo);
       if (!terminado) revisar();
     }).catch(function () { cargando = false; });
   }
 
-  function pintar(r, html) {
+  function pintar(r, html, tipo) {
     var doc = new DOMParser().parseFromString(html, "text/html");
     if (doc.querySelector('meta[http-equiv="refresh"]')) return;
     var m = doc.querySelector("main"), hero = m && m.querySelector(".hero"), h1 = hero && hero.querySelector("h1");
@@ -132,7 +194,8 @@
     item.dataset.url = r;
     var rotulo = document.createElement("p");
     rotulo.className = "sigue-rotulo";
-    rotulo.textContent = "Sigue leyendo";
+    rotulo.textContent = rotulos[tipo || ""];
+    if (tipo) item.dataset.lugar = tipo;
     item.appendChild(rotulo);
     var cuerpo = m.querySelector(".section");
     [hero, cuerpo].forEach(function (s) {
@@ -156,7 +219,7 @@
     items.push({ el: item, url: r, titulo: doc.title || h1.textContent });
     cargadas++;
     sumarRecos(item);
-    medir("sigue", r.replace(/^\/en-vivo\/obra\//, "").replace(/\/$/, ""));
+    medir("sigue", (tipo ? tipo + ":" : "") + r.replace(/^\/en-vivo\/obra\//, "").replace(/\/$/, ""));
   }
 
   function fin() { terminado = true; obs.disconnect(); }
