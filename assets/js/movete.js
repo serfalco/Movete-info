@@ -139,10 +139,10 @@
     b.setAttribute("aria-label", "Publicidad");
     b.innerHTML =
       '<a class="mv-banner-pie__link" href="' + destino + '" target="_blank" rel="noopener">' +
-      '<img src="/assets/images/tres-empanadas-comedia.png" alt="" width="40" height="40">' +
-      '<span class="mv-banner-pie__txt"><strong>Stand up jueves y viernes</strong>' +
-      '<span>Tres Empanadas Comedia · consultá</span></span>' +
-      '<span class="mv-banner-pie__cta">Ver</span></a>' +
+      '<img src="/assets/images/tres-empanadas-comedia.png" alt="Tres Empanadas Comedia" width="40" height="40">' +
+      '<span class="mv-banner-pie__txt"><strong>Vení a reír</strong>' +
+      '<span>Jueves y viernes con el stand up de la ciudad</span></span>' +
+      '<span class="mv-banner-pie__cta">Reservá</span></a>' +
       '<button type="button" class="mv-banner-pie__x" aria-label="Cerrar publicidad">&times;</button>' +
       '<span class="mv-banner-pie__ad">Publicidad</span>';
     document.body.appendChild(b);
