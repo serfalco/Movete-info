@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T04:27:17",
+  "generado": "2026-12-16T10:41:39",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-20",
@@ -11,6 +11,20 @@
   ],
   "correcciones_de_rubro": [],
   "rubros_dudosos": [
+    {
+      "titulo": "El Sueño de Cacho y otros cuentos - Daniel López",
+      "lugar": "Centro Cultural Islas Malvinas - Museo Y Galería Fotográfica Mugafo",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Bicicleatada nocturna a la isla",
+      "lugar": "Plaza Moreno",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
     {
       "titulo": "Cata de vermú",
       "lugar": "Corner El Bar",
