@@ -3737,6 +3737,19 @@
     "imagen": "https://img.quehaylp.com/f/import-08cab5bd3ad4a6269d6b/1080.webp"
   },
   {
+    "precio": 18000,
+    "moneda": "ARS",
+    "sinopsis": "Fiesta de Año Nuevo de Picheo 808 en el Club San Luis de La Plata para recibir el nuevo año con música y show en vivo.",
+    "titulo": "Picheo 808 - Año Nuevo en La Plata",
+    "fecha": "2026-12-31 23:59:00",
+    "lugar": "Club San Luis",
+    "direccion": "Av. 520, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/picheo-808-ano-nuevo-en-la-plata-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-932215bf-3148-47db-b5a3-66a154bd3d33-68c9ef6a/1080.webp"
+  },
+  {
     "precio": 120000,
     "moneda": "ARS",
     "sinopsis": "El reconocido DJ y productor alemán Claptone se presenta en Vonharv para celebrar Año Nuevo (New Year's Eve 2027) presentado por Destino Arena.",
@@ -3774,19 +3787,6 @@
     "url": "https://www.quehaylp.com/evento/ano-nuevo-2027-en-hipico-music-bar-2026-12-31",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-3fa22cd2-e80a-414d-babe-7dc35eb999c8-dcc49362/1080.webp"
-  },
-  {
-    "precio": 18000,
-    "moneda": "ARS",
-    "sinopsis": "Fiesta de Año Nuevo de Picheo 808 en el Club San Luis de La Plata para recibir el nuevo año con música y show en vivo.",
-    "titulo": "Picheo 808 - Año Nuevo en La Plata",
-    "fecha": "2026-12-31 23:59:00",
-    "lugar": "Club San Luis",
-    "direccion": "Av. 520, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/picheo-808-ano-nuevo-en-la-plata-2026-12-31",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-932215bf-3148-47db-b5a3-66a154bd3d33-68c9ef6a/1080.webp"
   },
   {
     "sinopsis": "Taller de análisis y diálogo con el cine de todos los tiempos (Cineclub de verano - Edición Enero), a cargo de Amancio Daniel Morel (Lic. y Prof. en Artes Audiovisuales, UNLP).",
@@ -4030,17 +4030,6 @@
     "imagen": "https://img.quehaylp.com/f/import-38f3e41c82ba56d4ddcf/1080.webp"
   },
   {
-    "sinopsis": "UNA BUENA MUJER El universo de Chéjov llega al teatro platense Con dramaturgia y dirección de Sebastián Ojea y la actuación de Vanesa Ruggieri, el unipersonal propone una mirada contemporánea sobre el amor, la dependencia emocional y las…",
-    "titulo": "Una Buena Mujer",
-    "fecha": "2027-03-06 21:00:00",
-    "lugar": "Escenario 40",
-    "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata",
-    "categoria": "teatro",
-    "url": "https://www.quehaylp.com/evento/una-buena-mujer-2027-03-06",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-421202c6756672f6fae1/1080.webp"
-  },
-  {
     "sinopsis": "Entradas oficiales por Livepass para GUASONES en el Hipódromo de La Plata.",
     "titulo": "Guasones en el Hipódromo de La Plata",
     "fecha": "2027-03-06 21:00:00",
@@ -4050,6 +4039,17 @@
     "url": "https://www.quehaylp.com/evento/guasones-en-el-hipodromo-de-la-plata-2027-03-06",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-74d6bbc13aeed1d66fc4/1080.webp"
+  },
+  {
+    "sinopsis": "UNA BUENA MUJER El universo de Chéjov llega al teatro platense Con dramaturgia y dirección de Sebastián Ojea y la actuación de Vanesa Ruggieri, el unipersonal propone una mirada contemporánea sobre el amor, la dependencia emocional y las…",
+    "titulo": "Una Buena Mujer",
+    "fecha": "2027-03-06 21:00:00",
+    "lugar": "Escenario 40",
+    "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/una-buena-mujer-2027-03-06",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-421202c6756672f6fae1/1080.webp"
   },
   {
     "precio": 35000,

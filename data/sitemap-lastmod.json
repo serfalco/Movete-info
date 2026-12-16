@@ -1,7 +1,7 @@
 {
 "/": {
 "fecha": "2026-12-16",
-"huella": "e89dca119bb4a617"
+"huella": "c3a8c2e287cfb88d"
 },
 "/cine/": {
 "fecha": "2026-12-13",
@@ -53,7 +53,7 @@
 },
 "/en-vivo/": {
 "fecha": "2026-12-16",
-"huella": "cff3df6995076d0c"
+"huella": "f2c376148e8a3427"
 },
 "/en-vivo/2026-11-12/": {
 "fecha": "2026-11-12",
@@ -85,11 +85,11 @@
 },
 "/en-vivo/archivo/": {
 "fecha": "2026-12-16",
-"huella": "c39ec5466c32e887"
+"huella": "a6661d5cb77d87bb"
 },
 "/en-vivo/charlas/": {
 "fecha": "2026-12-16",
-"huella": "b96f8852e424b660"
+"huella": "961e70b5564054b1"
 },
 "/en-vivo/city-bell/": {
 "fecha": "2026-12-16",
@@ -105,11 +105,11 @@
 },
 "/en-vivo/fiestas/": {
 "fecha": "2026-12-16",
-"huella": "c7994dcd78cae255"
+"huella": "68cd7228512b8e1a"
 },
 "/en-vivo/fin-de-semana/": {
 "fecha": "2026-12-16",
-"huella": "110215e97cd58a43"
+"huella": "ad9a406ec17bf098"
 },
 "/en-vivo/gratis/": {
 "fecha": "2026-12-16",
@@ -117,7 +117,7 @@
 },
 "/en-vivo/hoy/": {
 "fecha": "2026-12-16",
-"huella": "20fc80ef6e698467"
+"huella": "2435c2665021ff56"
 },
 "/en-vivo/impro/": {
 "fecha": "2026-12-16",
@@ -1021,7 +1021,7 @@
 },
 "/en-vivo/obra/club-de-lectura-silenciosa/": {
 "fecha": "2026-12-16",
-"huella": "d5615ef74a3f3377"
+"huella": "513878fa53d96186"
 },
 "/en-vivo/obra/con-las-manos-atadas/": {
 "fecha": "2026-12-15",
@@ -5689,7 +5689,7 @@
 },
 "/en-vivo/sala/": {
 "fecha": "2026-12-16",
-"huella": "524671be72b0b759"
+"huella": "5ceadb497fceac4c"
 },
 "/en-vivo/sala/area-chica/": {
 "fecha": "2026-12-15",
@@ -5830,6 +5830,10 @@
 "/en-vivo/sala/crisoles/": {
 "fecha": "2026-12-16",
 "huella": "c1052892904cc18e"
+},
+"/en-vivo/sala/cuarto-propio-libros/": {
+"fecha": "2026-12-16",
+"huella": "f00836c439c68bee"
 },
 "/en-vivo/sala/desafinado-club/": {
 "fecha": "2026-12-16",
@@ -6117,6 +6121,6 @@
 },
 "/en-vivo/verano/": {
 "fecha": "2026-12-16",
-"huella": "199a1396c5d3159e"
+"huella": "2d3bcdf3d45d0970"
 }
 }
