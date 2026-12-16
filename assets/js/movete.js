@@ -125,6 +125,14 @@
 
   if (pagina.startsWith("/mapa")) medir("mapa", "vista");
 
+  // Fichas de shows: al terminar una, se carga abajo la siguiente relevante.
+  if (/^\/en-vivo\/obra\/[^/]+\/$/.test(pagina)) {
+    const s = document.createElement("script");
+    s.src = "/assets/js/sigue-leyendo.js";
+    s.defer = true;
+    document.head.appendChild(s);
+  }
+
   // Visitas: una por página cargada, y de dónde vino la persona (Google,
   // Instagram, WhatsApp...). No se muestra en el sitio; se lee en D1.
   medir("visita", pagina);
