@@ -150,7 +150,8 @@
     });
   }
   function tipoLugar(k) { // k: 0 = primera ficha agregada
-    if (k === 1 && !/tres empanadas/i.test(lugarOrigen)) return "promo";
+    // En celular ya está el banner de pie de Tres Empanadas: no se repite acá.
+    if (k === 1 && !/tres empanadas/i.test(lugarOrigen) && !window.matchMedia("(max-width: 720px)").matches) return "promo";
     if (origenUnder || k % 2 === 0) return "under";
     return "";
   }
