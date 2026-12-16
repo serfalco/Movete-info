@@ -12,7 +12,7 @@
    es_under de movete-espectaculos), del mismo rubro y lo más cerca posible
    en fecha y hora. Si la ficha de origen NO es del under (un
    show grande o caro), el 1.º, 3.º, 5.º y 7.º lugar van al under; si ya es del
-   under, el 3.º y el 6.º. El 2.º es un espacio promocional identificado de
+   under, TODOS (Tres: "nunca al revés": lo chico no deriva a lo grande). El 2.º es un espacio promocional identificado de
    Tres Empanadas Comedia (DECISIONES.md: publicidad identificada). */
 (function () {
   var main = document.querySelector("main");
@@ -44,7 +44,8 @@
       return u.pathname;
     } catch (e) { return ""; }
   }
-  mostradas[location.pathname] = true;
+  var rutaOrigen = location.pathname; // la URL cambia con replaceState al leer
+  mostradas[rutaOrigen] = true;
 
   function datosFicha(raiz, doc) {
     var card = raiz.querySelector(".event-card[data-category]");
@@ -111,6 +112,7 @@
 
   // ¿La ficha de origen es del under? La tarjeta lo dice (data-under) o, si
   // no, el JSON del sitio.
+  var origenVisto = false;
   var origenUnder = !!main.querySelector(".event-card[data-under]");
   var origen = datosFicha(main);
   var tarjeta = main.querySelector(".event-card[data-lugar]");
@@ -149,17 +151,27 @@
   }
   function tipoLugar(k) { // k: 0 = primera ficha agregada
     if (k === 1 && !/tres empanadas/i.test(lugarOrigen)) return "promo";
-    if (origenUnder ? (k === 2 || k === 5) : k % 2 === 0) return "under";
+    if (origenUnder || k % 2 === 0) return "under";
     return "";
   }
   // Sin rótulo "under": Tres pidió no mencionarlo, solo derivarle público.
   var rotulos = { "": "Sigue leyendo", under: "Sigue leyendo", promo: "Espacio promocional · Tres Empanadas Comedia" };
 
   function siguiente() {
+    // Si la tarjeta no trae data-under, se mira el JSON del sitio.
+    return datosSitio().then(function (evs) {
+      if (!origenUnder && !origenVisto) origenUnder = evs.some(function (e) { return e.n === 1 && ruta(e.u) === rutaOrigen; });
+      origenVisto = true;
+      return siguienteTipo();
+    });
+  }
+  function siguienteTipo() {
     var tipo = tipoLugar(cargadas);
     var especial = tipo === "promo" ? elegirPromo() : tipo === "under" ? elegirUnder() : Promise.resolve("");
     return especial.then(function (r) {
       if (r) return { r: r, tipo: tipo };
+      // "Nunca al revés": desde una ficha independiente no se cae a shows grandes.
+      if (origenUnder) return { r: "", tipo: "" };
       return comun().then(function (r2) { return { r: r2, tipo: "" }; });
     });
   }
