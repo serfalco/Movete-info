@@ -125,6 +125,38 @@
 
   if (pagina.startsWith("/mapa")) medir("mapa", "vista");
 
+  // Banner de pie solo en celular: publicidad propia de Tres Empanadas.
+  // Se cierra con la X y no vuelve a aparecer en esa visita (sessionStorage).
+  (() => {
+    const clave = "mv-banner-te";
+    let cerrado = false;
+    try { cerrado = sessionStorage.getItem(clave) === "1"; } catch (e) {}
+    if (cerrado || !window.matchMedia("(max-width: 720px)").matches) return;
+    if (pagina.startsWith("/en-vivo/sala/tres-empanadas-comedia/")) return;
+    const destino = "https://tresempanadas.com.ar/reservas/?utm_source=movete&utm_medium=banner&utm_campaign=pie-celular";
+    const b = document.createElement("aside");
+    b.className = "mv-banner-pie";
+    b.setAttribute("aria-label", "Publicidad");
+    b.innerHTML =
+      '<a class="mv-banner-pie__link" href="' + destino + '" target="_blank" rel="noopener">' +
+      '<img src="/assets/images/tres-empanadas-comedia.png" alt="" width="40" height="40">' +
+      '<span class="mv-banner-pie__txt"><strong>Stand up jueves y viernes</strong>' +
+      '<span>Tres Empanadas Comedia · consultá</span></span>' +
+      '<span class="mv-banner-pie__cta">Ver</span></a>' +
+      '<button type="button" class="mv-banner-pie__x" aria-label="Cerrar publicidad">&times;</button>' +
+      '<span class="mv-banner-pie__ad">Publicidad</span>';
+    document.body.appendChild(b);
+    document.body.classList.add("con-banner-pie");
+    medir("banner", "vista");
+    b.querySelector("a").addEventListener("click", () => medir("banner", "clic"));
+    b.querySelector("button").addEventListener("click", () => {
+      try { sessionStorage.setItem(clave, "1"); } catch (e) {}
+      b.remove();
+      document.body.classList.remove("con-banner-pie");
+      medir("banner", "cerrar");
+    });
+  })();
+
   // Fichas de shows: al terminar una, se carga abajo la siguiente relevante.
   if (/^\/en-vivo\/obra\/[^/]+\/$/.test(pagina)) {
     const s = document.createElement("script");
