@@ -42,6 +42,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: serfalco/movete-espectaculos
+          token: ${{ secrets.MOVETE_REPOS_TOKEN || github.token }}
           path: movete-espectaculos
 
       - name: Publicar lo de hoy
