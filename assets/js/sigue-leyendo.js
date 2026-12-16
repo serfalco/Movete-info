@@ -6,7 +6,8 @@
    contenido en el navegador. La barra de direcciones y el título se actualizan
    con history.replaceState según la ficha que se está leyendo, sin llenar el
    historial (el botón Atrás vuelve a donde estaba la persona).
-   Under (16/12/2026, Tres: "que el caro traccione al barato"): algunos lugares
+   Escena independiente (16/12/2026, Tres: "que el caro traccione al barato";
+   sin mostrar la palabra "under" en ningún lado): algunos lugares
    de la cadena son para shows del under (n=1 en /widget/eventos.json, criterio
    es_under de movete-espectaculos). Si la ficha de origen NO es del under (un
    show grande o caro), el 1.º, 3.º, 5.º y 7.º lugar van al under; si ya es del
@@ -143,7 +144,8 @@
     if (origenUnder ? (k === 2 || k === 5) : k % 2 === 0) return "under";
     return "";
   }
-  var rotulos = { "": "Sigue leyendo", under: "Del under platense", promo: "Espacio promocional · Tres Empanadas Comedia" };
+  // Sin rótulo "under": Tres pidió no mencionarlo, solo derivarle público.
+  var rotulos = { "": "Sigue leyendo", under: "Sigue leyendo", promo: "Espacio promocional · Tres Empanadas Comedia" };
 
   function siguiente() {
     var tipo = tipoLugar(cargadas);
