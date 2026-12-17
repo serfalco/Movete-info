@@ -1824,181 +1824,6 @@
     },
     "ultima_semana": "2026-08-27"
   },
-  "44502": {
-    "tmdb": {
-      "tmdb_id": 44502,
-      "titulo": "El afinador de terremotos",
-      "titulo_original": "The Piano Tuner of Earthquakes",
-      "tagline": "",
-      "anio": "2005",
-      "estreno": "2005-09-09",
-      "duracion": 99,
-      "generos": [
-        "Romance",
-        "Fantasía",
-        "Drama",
-        "Música"
-      ],
-      "score": 6.303,
-      "votos": 33,
-      "certificacion": "",
-      "sinopsis": "Ambientada en el siglo XVIII, en un mundo imaginario de atmósferas y paisajes crepusculares, transcurre la historia de la cantante de ópera Malvina van Stille, que es asesinada en el escenario por el nefasto Dr. Emmanuel Droz. Su intención es crear una \"ópera diabólica\", haciendo resucitar a Malvina con la ayuda de un afinador de pianos llamado Felisberto, que deberá reajustar unos autómatas de metal que Droz tiene instalados alrededor de los jardines de su Villa.",
-      "poster": "https://image.tmdb.org/t/p/w342/a3vfQ4tsbw6qcw7RJC16RFLwlaX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/q5Dw0lwoyyPOFzHGqx28TXsYCNc.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/q5Dw0lwoyyPOFzHGqx28TXsYCNc.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/q5Dw0lwoyyPOFzHGqx28TXsYCNc.jpg"
-      ],
-      "director": "Stephen Quay",
-      "guionistas": [
-        "Alan Passes",
-        "Stephen Quay",
-        "Timothy Quay"
-      ],
-      "musica": "Christopher Slaski",
-      "elenco": [
-        {
-          "nombre": "Amira Casar",
-          "personaje": "Malvina van Stille",
-          "foto": "https://image.tmdb.org/t/p/w185/lTvuFkDI67DA68mLEjF8Tvrza6E.jpg",
-          "iniciales": "AC"
-        },
-        {
-          "nombre": "Gottfried John",
-          "personaje": "Dr. Emmanuel Droz",
-          "foto": "https://image.tmdb.org/t/p/w185/duXWjkperrnUq094bgsYddJeIG0.jpg",
-          "iniciales": "GJ"
-        },
-        {
-          "nombre": "Assumpta Serna",
-          "personaje": "Assumpta",
-          "foto": "https://image.tmdb.org/t/p/w185/bSiZG1PQAhdBjF0ucubXvTA7fuV.jpg",
-          "iniciales": "AS"
-        },
-        {
-          "nombre": "César Saratxu",
-          "personaje": "Adolfo Blin / Don Felisberto Fernandez",
-          "foto": "https://image.tmdb.org/t/p/w185/g2yWVI7w4aoeZnvZfKYvT39rrhk.jpg",
-          "iniciales": "CS"
-        },
-        {
-          "nombre": "Ljubisa Gruicic",
-          "personaje": "Holz (gardener)",
-          "foto": null,
-          "iniciales": "LG"
-        },
-        {
-          "nombre": "Marc Bischoff",
-          "personaje": "Marc (gardener)",
-          "foto": "https://image.tmdb.org/t/p/w185/gdWWE17SL2h9GFBinCOz3aIyH2I.jpg",
-          "iniciales": "MB"
-        },
-        {
-          "nombre": "Henning Peker",
-          "personaje": "Henning (gardener)",
-          "foto": "https://image.tmdb.org/t/p/w185/vAtZTarZEr2q4mkDdaNBsYpsZTA.jpg",
-          "iniciales": "HP"
-        },
-        {
-          "nombre": "Gilles Gavois",
-          "personaje": "Echeverria (gardener)",
-          "foto": null,
-          "iniciales": "GG"
-        }
-      ],
-      "paises": [
-        "France",
-        "Germany",
-        "United Kingdom"
-      ],
-      "idiomas": [
-        "English",
-        "Português"
-      ],
-      "productoras": [
-        "Koninck Studios",
-        "ZDF",
-        "Lumen Films",
-        "Mediopolis Film- und Fernsehproduktion",
-        "ARTE France Cinéma",
-        "ARTE"
-      ],
-      "temas": [
-        "Opera",
-        "Inventor",
-        "Manager",
-        "Singer",
-        "Murder",
-        "Clinic",
-        "Wedding",
-        "Machine"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt0342882",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 300041,
-          "titulo": "A Little Bit of Heaven",
-          "anio": "1940",
-          "poster": "https://image.tmdb.org/t/p/w342/i7nuKX7bwqktVZrcfpOXoIXr5p2.jpg",
-          "score": 4.5
-        },
-        {
-          "tmdb_id": 480909,
-          "titulo": "Judita",
-          "anio": "2000",
-          "poster": "https://image.tmdb.org/t/p/w342/az5LGSkbb3x0oj8kMmDwqINmQfz.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 299862,
-          "titulo": "Her Private Affair",
-          "anio": "1929",
-          "poster": "https://image.tmdb.org/t/p/w342/uGCPA8qA4cMN9qou10IjldQtSNW.jpg",
-          "score": 4.111
-        },
-        {
-          "tmdb_id": 847419,
-          "titulo": "Sealed With a Kiss: Wedding March 6",
-          "anio": "2021",
-          "poster": "https://image.tmdb.org/t/p/w342/7AdUgs44VZUUeXLFOX0vB882ZaL.jpg",
-          "score": 6.3
-        },
-        {
-          "tmdb_id": 49498,
-          "titulo": "The Crooked Web",
-          "anio": "1955",
-          "poster": "https://image.tmdb.org/t/p/w342/dfIVsRcEBo8bhSglTV9112hBBAN.jpg",
-          "score": 6.0
-        },
-        {
-          "tmdb_id": 49267,
-          "titulo": "Just One Time",
-          "anio": "1999",
-          "poster": "https://image.tmdb.org/t/p/w342/cAdV1mRjpkrqp8Y72iRH3khJQZH.jpg",
-          "score": 4.786
-        },
-        {
-          "tmdb_id": 480784,
-          "titulo": "Resurrection",
-          "anio": "2017",
-          "poster": "https://image.tmdb.org/t/p/w342/dS6ssHE8z4Pvc1aLLXZ9tGRXWrE.jpg",
-          "score": 5.3
-        },
-        {
-          "tmdb_id": 49168,
-          "titulo": "عرس الجليل",
-          "anio": "1987",
-          "poster": "https://image.tmdb.org/t/p/w342/6aFXQi3E149JnhJN2TR8vYet0ii.jpg",
-          "score": 6.194
-        }
-      ]
-    },
-    "ultima_semana": "2026-07-23"
-  },
   "1088548": {
     "tmdb": {
       "tmdb_id": 1088548,
@@ -3247,175 +3072,6 @@
       ]
     },
     "ultima_semana": "2026-12-10"
-  },
-  "18775": {
-    "tmdb": {
-      "tmdb_id": 18775,
-      "titulo": "Engendro mecánico",
-      "titulo_original": "Demon Seed",
-      "tagline": "La máquina quiere un hijo. Pero necesita una mujer",
-      "anio": "1977",
-      "estreno": "1977-04-07",
-      "duracion": 95,
-      "generos": [
-        "Terror",
-        "Ciencia ficción"
-      ],
-      "score": 5.9,
-      "votos": 274,
-      "certificacion": "R",
-      "sinopsis": "Susan Harris está sola en casa cuando, de repente, la puerta se cierra con llave, las ventanas se cierran de golpe y el teléfono deja de funcionar. Susan ha sido atrapada por un intruso… pero no se trata de un matón ordinario. No, el intruso es un ordenador llamado Proteus, un cerebro artificial que ha aprendido a razonar. Y a aterrorizar.",
-      "poster": "https://image.tmdb.org/t/p/w342/tmu0cKX4w4X1jTuFGSFWVjyh13X.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/UJZePu7YMnmj4B6d7ilmXMI0c5.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/UJZePu7YMnmj4B6d7ilmXMI0c5.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/UJZePu7YMnmj4B6d7ilmXMI0c5.jpg",
-        "https://image.tmdb.org/t/p/w780/w3HwEVXjTlQCseVoLcNXSMBZFi7.jpg",
-        "https://image.tmdb.org/t/p/w780/7rTbAaVI1M3gbx5h9QENFy5H0aG.jpg",
-        "https://image.tmdb.org/t/p/w780/gZnYAzOakSL5QK519ixYKF2Qben.jpg",
-        "https://image.tmdb.org/t/p/w780/p6jk4rMLnmef6jqN95hb6w0nmi0.jpg",
-        "https://image.tmdb.org/t/p/w780/e7rSO2lRF4y7XGtwlpq1TfylqpE.jpg"
-      ],
-      "director": "Donald Cammell",
-      "guionistas": [
-        "Roger O. Hirson",
-        "Robert Jaffe"
-      ],
-      "musica": "Jerry Fielding",
-      "elenco": [
-        {
-          "nombre": "Julie Christie",
-          "personaje": "Susan Harris",
-          "foto": "https://image.tmdb.org/t/p/w185/o4yCBrDoUGSFGG02A1yMBRE36SF.jpg",
-          "iniciales": "JC"
-        },
-        {
-          "nombre": "Fritz Weaver",
-          "personaje": "Alex Harris",
-          "foto": "https://image.tmdb.org/t/p/w185/gjudPIeWyMJaxDvkRgx0HoTf2zG.jpg",
-          "iniciales": "FW"
-        },
-        {
-          "nombre": "Gerrit Graham",
-          "personaje": "Walter Gabler",
-          "foto": "https://image.tmdb.org/t/p/w185/itz1a5P3RxCt8BySFbMxKCQ5yeZ.jpg",
-          "iniciales": "GG"
-        },
-        {
-          "nombre": "Berry Kroeger",
-          "personaje": "Petrosian",
-          "foto": "https://image.tmdb.org/t/p/w185/egarsq9nJe61ligHIhOsrCSnd9d.jpg",
-          "iniciales": "BK"
-        },
-        {
-          "nombre": "Lisa Lu",
-          "personaje": "Soong Yen",
-          "foto": "https://image.tmdb.org/t/p/w185/8z1ZyQ8eRPpBU5wgSnmeajYPaXT.jpg",
-          "iniciales": "LL"
-        },
-        {
-          "nombre": "Larry J. Blake",
-          "personaje": "Cameron",
-          "foto": "https://image.tmdb.org/t/p/w185/b4dfz0xLUHJJJEPmAmAI2jrzXBj.jpg",
-          "iniciales": "LB"
-        },
-        {
-          "nombre": "John O'Leary",
-          "personaje": "Royce",
-          "foto": null,
-          "iniciales": "JO"
-        },
-        {
-          "nombre": "Alfred Dennis",
-          "personaje": "Mokri",
-          "foto": "https://image.tmdb.org/t/p/w185/m1pu0VnayenM9N6Beun0LS413X.jpg",
-          "iniciales": "AD"
-        }
-      ],
-      "paises": [
-        "United States of America"
-      ],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [
-        "Metro-Goldwyn-Mayer"
-      ],
-      "temas": [
-        "Man vs machine",
-        "Rape",
-        "Artificial intelligence (a.i.)",
-        "Computer",
-        "Technology",
-        "Held captive",
-        "Computer scientist",
-        "Confinement"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt0075931",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 283566,
-          "titulo": "Evangelion: 3.0+1.01 Thrice Upon a Time",
-          "anio": "2021",
-          "poster": "https://image.tmdb.org/t/p/w342/2QiEVEePwGGwzCWaxrVR5B4LLnu.jpg",
-          "score": 8.2
-        },
-        {
-          "tmdb_id": 28067,
-          "titulo": "El buque maldito",
-          "anio": "1974",
-          "poster": "https://image.tmdb.org/t/p/w342/gGewrxJIhsZ0q6GET6plNUzRKCe.jpg",
-          "score": 4.917
-        },
-        {
-          "tmdb_id": 28230,
-          "titulo": "Serial Killer Massacre",
-          "anio": "1997",
-          "poster": "https://image.tmdb.org/t/p/w342/k0ikkfEbFhpys54OOUJqmqmtkHd.jpg",
-          "score": 2.5
-        },
-        {
-          "tmdb_id": 28325,
-          "titulo": "Emanuelle alrededor del mundo",
-          "anio": "1977",
-          "poster": "https://image.tmdb.org/t/p/w342/Ad0kNLtoC4nq7NFAhY29zrqk0kV.jpg",
-          "score": 5.621
-        },
-        {
-          "tmdb_id": 28340,
-          "titulo": "El maníaco invisible",
-          "anio": "1990",
-          "poster": "https://image.tmdb.org/t/p/w342/222vdW3EfMXoQuLYEvAzxgt3EiM.jpg",
-          "score": 4.336
-        },
-        {
-          "tmdb_id": 644756,
-          "titulo": "e-Virus",
-          "anio": "2015",
-          "poster": "https://image.tmdb.org/t/p/w342/h9GRl2vYMvz2wR5QmIF4zXjs36M.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 27601,
-          "titulo": "El vengador tóxico IV: Ciudadano Toxie",
-          "anio": "2001",
-          "poster": "https://image.tmdb.org/t/p/w342/dT9TjmI3ajlC37naax53DWvXsAF.jpg",
-          "score": 6.075
-        },
-        {
-          "tmdb_id": 463325,
-          "titulo": "Genesis: The Fall of Eden",
-          "anio": "2018",
-          "poster": "https://image.tmdb.org/t/p/w342/tOgWvHRZGH9SdEG33ScuMSPtuK3.jpg",
-          "score": 3.6
-        }
-      ]
-    },
-    "ultima_semana": "2026-08-06"
   },
   "1318413": {
     "tmdb": {
@@ -5303,178 +4959,6 @@
     },
     "ultima_semana": "2026-08-27"
   },
-  "255157": {
-    "tmdb": {
-      "tmdb_id": 255157,
-      "titulo": "El falsificador",
-      "titulo_original": "The Forger",
-      "tagline": "Nunca es demasiado tarde para un último golpe.",
-      "anio": "2014",
-      "estreno": "2014-09-10",
-      "duracion": 92,
-      "generos": [
-        "Suspense",
-        "Crimen",
-        "Drama"
-      ],
-      "score": 5.809,
-      "votos": 403,
-      "certificacion": "R",
-      "sinopsis": "Liberado de la prisión para que pueda pasar tiempo con su moribundo hijo (Tye Sheridan, Barro), un experto falsificador de arte (John Travolta) es obligado a participar en un importante atraco a un museo, en este thriller dramático co-protagonizada por Christopher Plummer, Abigail Spencer y Jennifer Ehle.",
-      "poster": "https://image.tmdb.org/t/p/w342/b6o29UVbV3czrygLygVzcpXaMq.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/brb00GEHqtkDetey1nNSsOEvDq8.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/brb00GEHqtkDetey1nNSsOEvDq8.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/rUo5zA1F2U1YghDvGxgtqzPXhT6.jpg",
-        "https://image.tmdb.org/t/p/w780/brb00GEHqtkDetey1nNSsOEvDq8.jpg",
-        "https://image.tmdb.org/t/p/w780/pvekngeqxqwyy5dhvIFK8QztXXe.jpg",
-        "https://image.tmdb.org/t/p/w780/1rUoGPxKAo5ChrUPtcMKh8xIDq.jpg",
-        "https://image.tmdb.org/t/p/w780/rZ7JjFQuxReZMjWLRBUPK6EzK1j.jpg",
-        "https://image.tmdb.org/t/p/w780/3uhiilHEN5BC1pm8rsxhlMSXd6F.jpg"
-      ],
-      "director": "Philip Martin",
-      "guionistas": [
-        "Richard D'Ovidio"
-      ],
-      "musica": "Rob Cairns",
-      "elenco": [
-        {
-          "nombre": "John Travolta",
-          "personaje": "Raymond Cutter",
-          "foto": "https://image.tmdb.org/t/p/w185/ap8eEYfBKTLixmVVpRlq4NslDD5.jpg",
-          "iniciales": "JT"
-        },
-        {
-          "nombre": "Christopher Plummer",
-          "personaje": "Joseph Cutter",
-          "foto": "https://image.tmdb.org/t/p/w185/u0YBwss0ebEUp8sjRtQKnK2wZdR.jpg",
-          "iniciales": "CP"
-        },
-        {
-          "nombre": "Tye Sheridan",
-          "personaje": "Will Cutter",
-          "foto": "https://image.tmdb.org/t/p/w185/d5ZS2fjqC98cIGkhEGX0fRYhku4.jpg",
-          "iniciales": "TS"
-        },
-        {
-          "nombre": "Abigail Spencer",
-          "personaje": "DEA Agent Catherine Paisley",
-          "foto": "https://image.tmdb.org/t/p/w185/uf96FDHVoFMwoiP5He4SPLCmwri.jpg",
-          "iniciales": "AS"
-        },
-        {
-          "nombre": "Marcus Thomas",
-          "personaje": "Carl",
-          "foto": "https://image.tmdb.org/t/p/w185/wpsm5roIsSqaOX9ApIJqCxDAqgD.jpg",
-          "iniciales": "MT"
-        },
-        {
-          "nombre": "Travis Aaron Wade",
-          "personaje": "Detective Devlin",
-          "foto": "https://image.tmdb.org/t/p/w185/cizv0GEeiXMSUADPAlssfqUmbfm.jpg",
-          "iniciales": "TW"
-        },
-        {
-          "nombre": "Lyndon Smith",
-          "personaje": "Melanie",
-          "foto": "https://image.tmdb.org/t/p/w185/rGuDBD6bevBGBEwICbaqsBtopHz.jpg",
-          "iniciales": "LS"
-        },
-        {
-          "nombre": "Anson Mount",
-          "personaje": "Tommy Keegan",
-          "foto": "https://image.tmdb.org/t/p/w185/A4YBdwnzJKRcZXfodjT4UalHOK9.jpg",
-          "iniciales": "AM"
-        }
-      ],
-      "paises": [
-        "United States of America"
-      ],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [
-        "The Solution",
-        "Freedom Media",
-        "Code Entertainment",
-        "Siren Digital - Hollywood"
-      ],
-      "temas": [
-        "Organized crime",
-        "Family drama",
-        "Theft",
-        "Second chance",
-        "Art theft",
-        "Law enforcement",
-        "Police surveillance",
-        "Crime syndicate"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt2376218",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 1386128,
-          "titulo": "La fianza",
-          "anio": "2024",
-          "poster": "https://image.tmdb.org/t/p/w342/3CknYu11R1wZslUQ07G1hNcPUUJ.jpg",
-          "score": 5.5
-        },
-        {
-          "tmdb_id": 261793,
-          "titulo": "அந்த நாள்",
-          "anio": "1954",
-          "poster": "https://image.tmdb.org/t/p/w342/udRWICwrJZVyQqXDSbrC47fbZ88.jpg",
-          "score": 6.333
-        },
-        {
-          "tmdb_id": 1422,
-          "titulo": "Infiltrados",
-          "anio": "2006",
-          "poster": "https://image.tmdb.org/t/p/w342/hf0Hgw1snmBwinkHYLCxGIs6DgO.jpg",
-          "score": 8.159
-        },
-        {
-          "tmdb_id": 1537,
-          "titulo": "Al límite de la verdad",
-          "anio": "2002",
-          "poster": "https://image.tmdb.org/t/p/w342/xYFryu4D7UrYmB7Vqk3CPWgC87K.jpg",
-          "score": 6.281
-        },
-        {
-          "tmdb_id": 1018,
-          "titulo": "Mulholland Drive",
-          "anio": "2001",
-          "poster": "https://image.tmdb.org/t/p/w342/kLpwkbimTwTbsYixCO3eAdNCQJ8.jpg",
-          "score": 7.798
-        },
-        {
-          "tmdb_id": 1248,
-          "titulo": "Hannibal, el origen del mal",
-          "anio": "2007",
-          "poster": "https://image.tmdb.org/t/p/w342/AfIIQ5lMbqpCa3UQCwHVieLRpyE.jpg",
-          "score": 6.268
-        },
-        {
-          "tmdb_id": 1402,
-          "titulo": "En busca de la felicidad",
-          "anio": "2006",
-          "poster": "https://image.tmdb.org/t/p/w342/qF6JFr6IdfNep0x6yw3i7S8avAb.jpg",
-          "score": 7.884
-        },
-        {
-          "tmdb_id": 1192934,
-          "titulo": "The Wedding Weekend",
-          "anio": "2023",
-          "poster": "https://image.tmdb.org/t/p/w342/lfqwtwCnUft1DYSONsgfeKoaxDR.jpg",
-          "score": 0.0
-        }
-      ]
-    },
-    "ultima_semana": "2026-08-27"
-  },
   "1523145": {
     "tmdb": {
       "tmdb_id": 1523145,
@@ -5992,54 +5476,6 @@
       ]
     },
     "ultima_semana": "2026-09-24"
-  },
-  "1273495": {
-    "tmdb": {
-      "tmdb_id": 1273495,
-      "titulo": "Sólo por una noche: Yesica Duvali",
-      "titulo_original": "Sólo por una noche: Yesica Duvali",
-      "tagline": "",
-      "anio": "",
-      "estreno": "",
-      "duracion": 22,
-      "generos": [],
-      "score": 0.0,
-      "votos": 0,
-      "certificacion": "",
-      "sinopsis": "",
-      "poster": "https://image.tmdb.org/t/p/w342/eYrFjBcRk2zD7Tx6qnduoUhWdCq.jpg",
-      "backdrop": null,
-      "hero": null,
-      "galeria": [],
-      "director": "Leonardo Marín Núñez",
-      "guionistas": [],
-      "musica": "",
-      "elenco": [
-        {
-          "nombre": "Emma Yesica Duvali",
-          "personaje": "",
-          "foto": null,
-          "iniciales": "ED"
-        }
-      ],
-      "paises": [
-        "Mexico"
-      ],
-      "idiomas": [
-        "Español"
-      ],
-      "productoras": [
-        "SAE Institute"
-      ],
-      "temas": [],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "",
-      "homepage": "",
-      "coleccion": null,
-      "similares": []
-    },
-    "ultima_semana": "2026-09-17"
   },
   "280": {
     "tmdb": {
@@ -6671,99 +6107,6 @@
       ]
     },
     "ultima_semana": "2026-09-17"
-  },
-  "188834": {
-    "tmdb": {
-      "tmdb_id": 188834,
-      "titulo": "Código de venganza",
-      "titulo_original": "Hitters",
-      "tagline": "",
-      "anio": "2002",
-      "estreno": "2002-12-01",
-      "duracion": 88,
-      "generos": [
-        "Acción",
-        "Crimen"
-      ],
-      "score": 3.3,
-      "votos": 6,
-      "certificacion": "",
-      "sinopsis": "Un respetado hombre de negocios se ve atrapado en mitad de una guerra entre dos familias rivales del crimen organizado. Tendrá que elegir entre ser fiel a la tradición familiar o ser fiel a sí mismo.",
-      "poster": "https://image.tmdb.org/t/p/w342/qplSfNUwaQJ4RwT2NNjNEFIdhQK.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/hgbmiB48M4GSDINTyqTvg7KbmMt.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/hgbmiB48M4GSDINTyqTvg7KbmMt.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/hgbmiB48M4GSDINTyqTvg7KbmMt.jpg"
-      ],
-      "director": "Eric Weston",
-      "guionistas": [
-        "Eric Weston"
-      ],
-      "musica": "",
-      "elenco": [
-        {
-          "nombre": "Robert Davi",
-          "personaje": "Nick",
-          "foto": "https://image.tmdb.org/t/p/w185/yizOUAKs59CwKM6pU30gIP9gTup.jpg",
-          "iniciales": "RD"
-        },
-        {
-          "nombre": "Costas Mandylor",
-          "personaje": "Tony",
-          "foto": "https://image.tmdb.org/t/p/w185/yPkQdbhCj2EJM0cjDtkuJTlFp86.jpg",
-          "iniciales": "CM"
-        },
-        {
-          "nombre": "Joey DePinto",
-          "personaje": "Vince",
-          "foto": null,
-          "iniciales": "JD"
-        },
-        {
-          "nombre": "Richard C. Sarafian",
-          "personaje": "",
-          "foto": "https://image.tmdb.org/t/p/w185/5r4AFht3ecnl4V2w8KvfmV7A4yB.jpg",
-          "iniciales": "RS"
-        },
-        {
-          "nombre": "Frank Stallone Jr.",
-          "personaje": "Spilotri",
-          "foto": "https://image.tmdb.org/t/p/w185/kuohZkcSd7g7TdEHbR4UVKPfwDU.jpg",
-          "iniciales": "FJ"
-        },
-        {
-          "nombre": "Frank D'Amico",
-          "personaje": "Tommy Crapisi",
-          "foto": null,
-          "iniciales": "FD"
-        },
-        {
-          "nombre": "Louis Mandylor",
-          "personaje": "Detective Monroy",
-          "foto": "https://image.tmdb.org/t/p/w185/skvNBR83wxjbFj6XuLxWAhCZTmh.jpg",
-          "iniciales": "LM"
-        },
-        {
-          "nombre": "Craig Vincent",
-          "personaje": "Joey Crapisi",
-          "foto": null,
-          "iniciales": "CV"
-        }
-      ],
-      "paises": [],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [],
-      "temas": [],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt0311284",
-      "homepage": "",
-      "coleccion": null,
-      "similares": []
-    },
-    "ultima_semana": "2026-09-10"
   },
   "565581": {
     "tmdb": {
@@ -10841,114 +10184,6 @@
     },
     "ultima_semana": "2026-10-15"
   },
-  "627661": {
-    "tmdb": {
-      "tmdb_id": 627661,
-      "titulo": "Academia Cranston: Escuela de Monstruos",
-      "titulo_original": "Cranston Academy: Monster Zone",
-      "tagline": "",
-      "anio": "2020",
-      "estreno": "2020-04-29",
-      "duracion": 80,
-      "generos": [
-        "Animación",
-        "Aventura",
-        "Ciencia ficción",
-        "Fantasía",
-        "Terror"
-      ],
-      "score": 6.0,
-      "votos": 110,
-      "certificacion": "PG",
-      "sinopsis": "Un inteligente estudiante de secundaria de 15 años es trasladado inesperadamente a un internado donde abre un portal de monstruos de otra dimensión.",
-      "poster": "https://image.tmdb.org/t/p/w342/oEGs9e5O42grRG2boT9BhjEAYT0.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/lvNQKZUsw7pg79CROCFlIk8PT67.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/lvNQKZUsw7pg79CROCFlIk8PT67.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/lvNQKZUsw7pg79CROCFlIk8PT67.jpg",
-        "https://image.tmdb.org/t/p/w780/A9SI2Flxs2OhN3rI2sAweChqIXi.jpg",
-        "https://image.tmdb.org/t/p/w780/2FG9kblqkuiHI7dByR0rTnoc7gn.jpg",
-        "https://image.tmdb.org/t/p/w780/fBbxHaaPAFgCo3nlCUNCOhux4FI.jpg"
-      ],
-      "director": "Leopoldo Aguilar",
-      "guionistas": [
-        "Bob Barlen",
-        "Cal Brunker"
-      ],
-      "musica": "Jody Jenkins",
-      "elenco": [
-        {
-          "nombre": "Jamie Bell",
-          "personaje": "Danny (Voice)",
-          "foto": "https://image.tmdb.org/t/p/w185/xAfNYOJYOy5ee9PHbBF8Y6xzZ9I.jpg",
-          "iniciales": "JB"
-        },
-        {
-          "nombre": "Ruby Rose",
-          "personaje": "Liz (Voice)",
-          "foto": "https://image.tmdb.org/t/p/w185/djhT0A2hZxpYKPnCeRtim8qUdPi.jpg",
-          "iniciales": "RR"
-        },
-        {
-          "nombre": "Idzi Dutkiewicz",
-          "personaje": "Mothman",
-          "foto": "https://image.tmdb.org/t/p/w185/pcqmyvTmz1naOGyNbcBpkTRD4dX.jpg",
-          "iniciales": "ID"
-        },
-        {
-          "nombre": "Ellie Piercy",
-          "personaje": "Ms. Evans",
-          "foto": "https://image.tmdb.org/t/p/w185/xASISRQYOoIhfqDOeouwNe5HyIc.jpg",
-          "iniciales": "EP"
-        },
-        {
-          "nombre": "Terry Mynott",
-          "personaje": "Professor Stern",
-          "foto": "https://image.tmdb.org/t/p/w185/33y58dNeu5pRz5keZvxJIvKhOSx.jpg",
-          "iniciales": "TM"
-        },
-        {
-          "nombre": "Ryan Samson",
-          "personaje": "",
-          "foto": null,
-          "iniciales": "RS"
-        },
-        {
-          "nombre": "Ellie Pierce",
-          "personaje": "",
-          "foto": null,
-          "iniciales": "EP"
-        },
-        {
-          "nombre": "Bianca Hendrickse",
-          "personaje": "",
-          "foto": null,
-          "iniciales": "BH"
-        }
-      ],
-      "paises": [
-        "Mexico",
-        "United Kingdom",
-        "Canada"
-      ],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [
-        "Ánima Estudios",
-        "ReDefine",
-        "Virtuso Productions"
-      ],
-      "temas": [],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt8524650",
-      "homepage": "",
-      "coleccion": null,
-      "similares": []
-    },
-    "ultima_semana": "2026-10-22"
-  },
   "1288059": {
     "tmdb": {
       "tmdb_id": 1288059,
@@ -12708,115 +11943,6 @@
     },
     "ultima_semana": "2026-10-22"
   },
-  "430357": {
-    "tmdb": {
-      "tmdb_id": 430357,
-      "titulo": "Good Vibrations",
-      "titulo_original": "Good Vibrations",
-      "tagline": "",
-      "anio": "2009",
-      "estreno": "2009-12-15",
-      "duracion": 4,
-      "generos": [
-        "Animación"
-      ],
-      "score": 6.0,
-      "votos": 1,
-      "certificacion": "",
-      "sinopsis": "",
-      "poster": "https://image.tmdb.org/t/p/w342/nlCESoyGL8NtXNMGCkmSDp7Baly.jpg",
-      "backdrop": null,
-      "hero": null,
-      "galeria": [],
-      "director": "Jérémy Clapin",
-      "guionistas": [
-        "Jérémy Clapin"
-      ],
-      "musica": "",
-      "elenco": [],
-      "paises": [
-        "France"
-      ],
-      "idiomas": [
-        "No Language"
-      ],
-      "productoras": [
-        "Acme Filmworks"
-      ],
-      "temas": [
-        "Employee",
-        "Old man",
-        "Construction",
-        "Drill",
-        "Sidewalk",
-        "Short film"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 454256,
-          "titulo": "Autótortúra",
-          "anio": "1982",
-          "poster": "https://image.tmdb.org/t/p/w342/gvdD3g1V4KDLRn9Twh1A3isJafm.jpg",
-          "score": 6.5
-        },
-        {
-          "tmdb_id": 454328,
-          "titulo": "Labirintus",
-          "anio": "1999",
-          "poster": "https://image.tmdb.org/t/p/w342/4hLh21G19RK4UobeRdarTbedlyZ.jpg",
-          "score": 7.5
-        },
-        {
-          "tmdb_id": 454333,
-          "titulo": "Pszichoparádé",
-          "anio": "2002",
-          "poster": "https://image.tmdb.org/t/p/w342/kAuCUCYQbJbgQBgO1WwaDi8lPJE.jpg",
-          "score": 5.7
-        },
-        {
-          "tmdb_id": 454337,
-          "titulo": "Randevú",
-          "anio": "2004",
-          "poster": "https://image.tmdb.org/t/p/w342/sITX4v3YVzEGZAK095F2QQwyFR8.jpg",
-          "score": 5.0
-        },
-        {
-          "tmdb_id": 454339,
-          "titulo": "Quiero que Plutón vuelva a ser un planeta",
-          "anio": "2016",
-          "poster": "https://image.tmdb.org/t/p/w342/eQjbm8hmdXKOeIJTi7pXfWF3hWZ.jpg",
-          "score": 6.5
-        },
-        {
-          "tmdb_id": 454340,
-          "titulo": "Hé, S.O.S.",
-          "anio": "2005",
-          "poster": "https://image.tmdb.org/t/p/w342/tr2P3zsOf114cWzOnQcnhs0R00A.jpg",
-          "score": 5.0
-        },
-        {
-          "tmdb_id": 833013,
-          "titulo": "劇場版 キノの旅 the Beautiful World 病気の国 -For You-",
-          "anio": "2007",
-          "poster": "https://image.tmdb.org/t/p/w342/xgEKfldUm15WR9IKR4870SE86Ib.jpg",
-          "score": 8.0
-        },
-        {
-          "tmdb_id": 1607706,
-          "titulo": "Jersey",
-          "anio": "2025",
-          "poster": "https://image.tmdb.org/t/p/w342/slXj6NBOAzLeF1bwERrWWFclnHJ.jpg",
-          "score": 10.0
-        }
-      ]
-    },
-    "ultima_semana": "2026-10-22"
-  },
   "1779106": {
     "tmdb": {
       "tmdb_id": 1779106,
@@ -12894,170 +12020,6 @@
       "similares": []
     },
     "ultima_semana": "2026-11-05"
-  },
-  "996525": {
-    "tmdb": {
-      "tmdb_id": 996525,
-      "titulo": "Gangnam Zombie",
-      "titulo_original": "강남좀비",
-      "tagline": "",
-      "anio": "2023",
-      "estreno": "2023-01-05",
-      "duracion": 81,
-      "generos": [
-        "Terror",
-        "Drama",
-        "Acción"
-      ],
-      "score": 5.4,
-      "votos": 106,
-      "certificacion": "",
-      "sinopsis": "Los ciudadanos del lujoso barrio de Gangnam, en Seúl, comienzan a experimentar síntomas inusuales y aterradores, convirtiéndose en criaturas inhumanas, y sólo unos pocos supervivientes tienen la posibilidad de salir con vida.",
-      "poster": "https://image.tmdb.org/t/p/w342/wj2ktqf6hSgZG0MwIrkAarKGRBV.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/tqfCPKN92JSXAz5VU33N2yTQef7.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/tqfCPKN92JSXAz5VU33N2yTQef7.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/tqfCPKN92JSXAz5VU33N2yTQef7.jpg",
-        "https://image.tmdb.org/t/p/w780/8l0sSbZ4Kt2a7s0wQf0hXwXwW9a.jpg",
-        "https://image.tmdb.org/t/p/w780/fWFoVHReSRKjM8t2QM9o7lNzzJx.jpg",
-        "https://image.tmdb.org/t/p/w780/mkazNMobONIHjqsimHurTilhPna.jpg",
-        "https://image.tmdb.org/t/p/w780/1f8qJZXF7Q5PoeBAFEdU8P3oqzN.jpg",
-        "https://image.tmdb.org/t/p/w780/6f1S3JXHmN5zMX1fSMShL4NqoxX.jpg"
-      ],
-      "director": "이수성",
-      "guionistas": [
-        "최승호"
-      ],
-      "musica": "Ilsik Byun",
-      "elenco": [
-        {
-          "nombre": "지일주",
-          "personaje": "Hyeon-suk",
-          "foto": "https://image.tmdb.org/t/p/w185/wFp3Af5MD4MrGMD3ro2Gis4tAe7.jpg",
-          "iniciales": "지일"
-        },
-        {
-          "nombre": "박지연",
-          "personaje": "Min-jung",
-          "foto": "https://image.tmdb.org/t/p/w185/j7WqJCpDlcOx9mGOQDsVYR9q8LW.jpg",
-          "iniciales": "박지"
-        },
-        {
-          "nombre": "탁트인",
-          "personaje": "Dae-yeong",
-          "foto": "https://image.tmdb.org/t/p/w185/zbbWneapeeJl6IqeFkeEMjdmvXh.jpg",
-          "iniciales": "탁트"
-        },
-        {
-          "nombre": "조경훈",
-          "personaje": "Wang-i",
-          "foto": null,
-          "iniciales": "조경"
-        },
-        {
-          "nombre": "Jung Yi-joo",
-          "personaje": "",
-          "foto": null,
-          "iniciales": "JY"
-        },
-        {
-          "nombre": "정창환",
-          "personaje": "Zombie Chang-hwan",
-          "foto": "https://image.tmdb.org/t/p/w185/qUorPZw0dEYyyw8PBqL5VVO17jm.jpg",
-          "iniciales": "정창"
-        },
-        {
-          "nombre": "이시안",
-          "personaje": "Zombie Si-an",
-          "foto": null,
-          "iniciales": "이시"
-        },
-        {
-          "nombre": "배윤민",
-          "personaje": "Zombie Yoon-min",
-          "foto": null,
-          "iniciales": "배윤"
-        }
-      ],
-      "paises": [
-        "South Korea"
-      ],
-      "idiomas": [
-        "한국어/조선말"
-      ],
-      "productoras": [
-        "Lee Film",
-        "JNC Media Group"
-      ],
-      "temas": [
-        "Zombie",
-        "Seoul, south korea"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt21109552",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 451718,
-          "titulo": "Quédate conmigo",
-          "anio": "2010",
-          "poster": "https://image.tmdb.org/t/p/w342/ctnk3P13ExMFqvoXcwNUycImEjn.jpg",
-          "score": 5.0
-        },
-        {
-          "tmdb_id": 270064,
-          "titulo": "April Apocalypse",
-          "anio": "2013",
-          "poster": "https://image.tmdb.org/t/p/w342/A9FB6gCQLpTKQFtI4SCSQbSeA0q.jpg",
-          "score": 6.0
-        },
-        {
-          "tmdb_id": 641764,
-          "titulo": "First Date of the Dead",
-          "anio": "",
-          "poster": "https://image.tmdb.org/t/p/w342/lqJCDf0hZKnMKIT4jTqG0LARTF0.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 13812,
-          "titulo": "Cuarentena",
-          "anio": "2008",
-          "poster": "https://image.tmdb.org/t/p/w342/i0XtSYrilMps0e4ntE5CoZLTBwj.jpg",
-          "score": 5.8
-        },
-        {
-          "tmdb_id": 279525,
-          "titulo": "Bombshell Bloodbath",
-          "anio": "2014",
-          "poster": "https://image.tmdb.org/t/p/w342/nSd7sRuLPiWYvss6MX8YLFSVwYO.jpg",
-          "score": 3.7
-        },
-        {
-          "tmdb_id": 13613,
-          "titulo": "Day of the Dead",
-          "anio": "2008",
-          "poster": "https://image.tmdb.org/t/p/w342/mlQSg6FXWHzUeqLQrrbe3hyPV4X.jpg",
-          "score": 5.2
-        },
-        {
-          "tmdb_id": 279764,
-          "titulo": "The Resurrection Game",
-          "anio": "2001",
-          "poster": "https://image.tmdb.org/t/p/w342/7um4deKukPeOJ9OVxhCs9wuUUR4.jpg",
-          "score": 3.5
-        },
-        {
-          "tmdb_id": 13648,
-          "titulo": "Resident Evil: Degeneración",
-          "anio": "2008",
-          "poster": "https://image.tmdb.org/t/p/w342/19Oj8E8OQiFvs63u4uN8tjAYAsQ.jpg",
-          "score": 6.8
-        }
-      ]
-    },
-    "ultima_semana": "2026-10-29"
   },
   "1232569": {
     "tmdb": {
@@ -14250,7 +13212,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "1377237": {
     "tmdb": {
@@ -14610,175 +13572,6 @@
       ]
     },
     "ultima_semana": "2026-11-05"
-  },
-  "4584": {
-    "tmdb": {
-      "tmdb_id": 4584,
-      "titulo": "Sentido y sensibilidad",
-      "titulo_original": "Sense and Sensibility",
-      "tagline": "Dos hermanas. Una es la razón. La otra, la pasión. Pero cuando el amor llega, ambas siguen el dictado del corazón.",
-      "anio": "1995",
-      "estreno": "1995-12-13",
-      "duracion": 131,
-      "generos": [
-        "Drama",
-        "Romance"
-      ],
-      "score": 7.416,
-      "votos": 1933,
-      "certificacion": "PG",
-      "sinopsis": "Inglaterra, siglo XIX. Dos hermanas completamente distintas: una, pura razón y sentido común; la otra, pura sensibilidad y pasión, se enfrentan al amor y a las adversidades de la vida. Al morir su padre, deben abandonar su hogar, que pasa a manos de un hermanastro, hijo del primer matrimonio de su padre. Se mudan al campo y, allí, tendrán experiencias amorosas que producirán en ellas un cambio profundo.",
-      "poster": "https://image.tmdb.org/t/p/w342/eAhOt2FExPlLRtkln6mAZEOFU3T.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
-        "https://image.tmdb.org/t/p/w780/7oaMtkM9P4u5DWDkedeUlKnleYK.jpg",
-        "https://image.tmdb.org/t/p/w780/kT3XwEag0hs5VCZraHRsizdWBVY.jpg",
-        "https://image.tmdb.org/t/p/w780/aiInkWLYpFeReQhQpIpD4uXu9Y.jpg",
-        "https://image.tmdb.org/t/p/w780/r4TL5GE5zexj0neTNhPoydPqhMc.jpg",
-        "https://image.tmdb.org/t/p/w780/iHR9miZb29XiiIFaG963EUpsZPs.jpg"
-      ],
-      "director": "Ang Lee",
-      "guionistas": [
-        "Emma Thompson"
-      ],
-      "musica": "Patrick Doyle",
-      "elenco": [
-        {
-          "nombre": "Emma Thompson",
-          "personaje": "Elinor Dashwood",
-          "foto": "https://image.tmdb.org/t/p/w185/zQ0hWHh3tzaOOziPbABQI8s9WCu.jpg",
-          "iniciales": "ET"
-        },
-        {
-          "nombre": "Kate Winslet",
-          "personaje": "Marianne Dashwood",
-          "foto": "https://image.tmdb.org/t/p/w185/6qNnMsKtKz9si5rabpUEG85UfHp.jpg",
-          "iniciales": "KW"
-        },
-        {
-          "nombre": "Alan Rickman",
-          "personaje": "Colonel Christopher Brandon",
-          "foto": "https://image.tmdb.org/t/p/w185/1EearzPgXkmYFKvECfWNrctIFT9.jpg",
-          "iniciales": "AR"
-        },
-        {
-          "nombre": "Hugh Grant",
-          "personaje": "Edward Ferrars",
-          "foto": "https://image.tmdb.org/t/p/w185/dvV843fOuzsEPXHtFvdzsHpy1rC.jpg",
-          "iniciales": "HG"
-        },
-        {
-          "nombre": "Gemma Jones",
-          "personaje": "Mrs. Dashwood",
-          "foto": "https://image.tmdb.org/t/p/w185/hFApnOEWXyE55ONGGXis6a0PPHM.jpg",
-          "iniciales": "GJ"
-        },
-        {
-          "nombre": "Greg Wise",
-          "personaje": "John Willoughby",
-          "foto": "https://image.tmdb.org/t/p/w185/3yjzOyFVc8TpPW0Q8svr4ykD2kW.jpg",
-          "iniciales": "GW"
-        },
-        {
-          "nombre": "Elizabeth Spriggs",
-          "personaje": "Mrs. Jennings",
-          "foto": "https://image.tmdb.org/t/p/w185/aXyhNX3nqrtrwtIHTwU8brmbdrq.jpg",
-          "iniciales": "ES"
-        },
-        {
-          "nombre": "Imogen Stubbs",
-          "personaje": "Lucy Steele",
-          "foto": "https://image.tmdb.org/t/p/w185/gdhBQfUMZbEs1XH3qozHLXoYhzM.jpg",
-          "iniciales": "IS"
-        }
-      ],
-      "paises": [
-        "United States of America"
-      ],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [
-        "Columbia Pictures",
-        "Mirage Enterprises"
-      ],
-      "temas": [
-        "Secret love",
-        "London, england",
-        "Countryside",
-        "Based on novel or book",
-        "Widow",
-        "Military officer",
-        "Servant",
-        "Country life"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt0114388",
-      "homepage": "",
-      "coleccion": null,
-      "similares": [
-        {
-          "tmdb_id": 5769,
-          "titulo": "Tom Jones",
-          "anio": "1963",
-          "poster": "https://image.tmdb.org/t/p/w342/jKlKNxu79GnQKJuHEJUloyzU4GQ.jpg",
-          "score": 5.9
-        },
-        {
-          "tmdb_id": 5928,
-          "titulo": "Los rateros",
-          "anio": "1969",
-          "poster": "https://image.tmdb.org/t/p/w342/cJXSYqm3rMFXTSIheXkClhHxHPR.jpg",
-          "score": 6.4
-        },
-        {
-          "tmdb_id": 5951,
-          "titulo": "Conociendo a Jane Austen",
-          "anio": "2007",
-          "poster": "https://image.tmdb.org/t/p/w342/8vJgNXzTqbJq7kjUNP1BkCigLh9.jpg",
-          "score": 6.5
-        },
-        {
-          "tmdb_id": 5916,
-          "titulo": "La huida",
-          "anio": "1972",
-          "poster": "https://image.tmdb.org/t/p/w342/jf83VqRRFpZte67FiZviq6U3Nfs.jpg",
-          "score": 7.151
-        },
-        {
-          "tmdb_id": 5925,
-          "titulo": "La gran evasión",
-          "anio": "1963",
-          "poster": "https://image.tmdb.org/t/p/w342/zyXTt4nDNBbS0oULtDuiFpzhA4x.jpg",
-          "score": 7.922
-        },
-        {
-          "tmdb_id": 5972,
-          "titulo": "Testigo de cargo",
-          "anio": "1982",
-          "poster": "https://image.tmdb.org/t/p/w342/kw7hn71Lxx88FhHcpg14HsCIFT4.jpg",
-          "score": 6.6
-        },
-        {
-          "tmdb_id": 5991,
-          "titulo": "El último",
-          "anio": "1924",
-          "poster": "https://image.tmdb.org/t/p/w342/r23jNChGtptT7elVDbBaBH6TwsK.jpg",
-          "score": 7.763
-        },
-        {
-          "tmdb_id": 6000,
-          "titulo": "Kiss of Life",
-          "anio": "2003",
-          "poster": "https://image.tmdb.org/t/p/w342/m5b9mnelmdD6HwMmLTGeolafLL0.jpg",
-          "score": 5.7
-        }
-      ]
-    },
-    "ultima_semana": "2026-11-19"
   },
   "1381071": {
     "tmdb": {
@@ -15305,190 +14098,6 @@
     },
     "ultima_semana": "2026-11-12"
   },
-  "259233": {
-    "tmdb": {
-      "tmdb_id": 259233,
-      "titulo": "Ju-on: Beginning of the End",
-      "titulo_original": "呪怨－終わりの始まり－",
-      "tagline": "",
-      "anio": "2014",
-      "estreno": "2014-06-28",
-      "duracion": 91,
-      "generos": [
-        "Terror"
-      ],
-      "score": 6.0,
-      "votos": 82,
-      "certificacion": "",
-      "sinopsis": "Una maestra de escuela llamada Yui visita la casa de un chico llamado Toshio Saeki, que ha estado ausente del colegio por un largo periodo de tiempo. Cuando llega, revive el terrible drama que se produjo en el hogar de Saeki hace 10 años. Una caja de carton en un armario es la clave para revelar una verdad oculta por mucho tiempo.",
-      "poster": "https://image.tmdb.org/t/p/w342/wJHee7DW3NACAsBXsEqlTofbb0Q.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/8v7CBqnCIyaQejMV8rh87NjX5sE.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/8v7CBqnCIyaQejMV8rh87NjX5sE.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/8v7CBqnCIyaQejMV8rh87NjX5sE.jpg",
-        "https://image.tmdb.org/t/p/w780/lexf8Uiw9SfhcfcX4Wlm7gRR7hf.jpg",
-        "https://image.tmdb.org/t/p/w780/qpKbMy8kW8HqQyQu7MtO6n7pTdH.jpg",
-        "https://image.tmdb.org/t/p/w780/vbFLT6qg5vgQpO05fHmEQfvB8nO.jpg",
-        "https://image.tmdb.org/t/p/w780/e11KofsEK1EfsW1rSH10oQHLdMw.jpg",
-        "https://image.tmdb.org/t/p/w780/tXDGBpOZ4F3jLOYJsGxILfTEhDc.jpg"
-      ],
-      "director": "落合正幸",
-      "guionistas": [
-        "一瀬隆重",
-        "落合正幸"
-      ],
-      "musica": "上野耕路",
-      "elenco": [
-        {
-          "nombre": "Nozomi Sasaki",
-          "personaje": "Yui Shono",
-          "foto": "https://image.tmdb.org/t/p/w185/k5WCvK8Zrakp6uPizXYxPoPrxIq.jpg",
-          "iniciales": "NS"
-        },
-        {
-          "nombre": "青柳翔",
-          "personaje": "Naoto Miyakoshi",
-          "foto": "https://image.tmdb.org/t/p/w185/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg",
-          "iniciales": "青柳"
-        },
-        {
-          "nombre": "トリンドル玲奈",
-          "personaje": "Nanami",
-          "foto": "https://image.tmdb.org/t/p/w185/avsYzZD97RVMwRMkgfUJTK4cMw6.jpg",
-          "iniciales": "トリ"
-        },
-        {
-          "nombre": "金澤美穂",
-          "personaje": "Rina",
-          "foto": "https://image.tmdb.org/t/p/w185/fNsq3u2Sne6iuQSIAQ3TS2JouDM.jpg",
-          "iniciales": "金澤"
-        },
-        {
-          "nombre": "Haori Takahashi",
-          "personaje": "Aoi",
-          "foto": "https://image.tmdb.org/t/p/w185/70pwiTWf3YX01XQGB3DBKUCLunv.jpg",
-          "iniciales": "HT"
-        },
-        {
-          "nombre": "黒島結菜",
-          "personaje": "Yayoi",
-          "foto": "https://image.tmdb.org/t/p/w185/AlWBUgpb2hQUMc7O3901PbFr0JU.jpg",
-          "iniciales": "黒島"
-        },
-        {
-          "nombre": "小林颯",
-          "personaje": "Toshio Saeki",
-          "foto": "https://image.tmdb.org/t/p/w185/fRE3hD8QcWIIIqOLeWcs6fplxPj.jpg",
-          "iniciales": "小林"
-        },
-        {
-          "nombre": "Misaki Saisho",
-          "personaje": "Kayako Saeki",
-          "foto": "https://image.tmdb.org/t/p/w185/v4kTzs2tbdhH60FsAHwFs5q8gyr.jpg",
-          "iniciales": "MS"
-        }
-      ],
-      "paises": [
-        "Japan"
-      ],
-      "idiomas": [
-        "日本語"
-      ],
-      "productoras": [
-        "Altemate",
-        "Fujishoji",
-        "Gambit",
-        "NBCUniversal Entertainment Japan",
-        "Showgate",
-        "W Field"
-      ],
-      "temas": [
-        "Japan"
-      ],
-      "trailer": "https://www.youtube.com/watch?v=Hvw5oOiIpHo",
-      "teaser": "",
-      "imdb_id": "tt3572132",
-      "homepage": "",
-      "coleccion": {
-        "nombre": "Ju-on (Reboot) Collection",
-        "partes": [
-          {
-            "tmdb_id": 259233,
-            "titulo": "Ju-on: Beginning of the End",
-            "anio": "2014",
-            "poster": "https://image.tmdb.org/t/p/w342/wJHee7DW3NACAsBXsEqlTofbb0Q.jpg",
-            "fecha": "2014-06-28"
-          },
-          {
-            "tmdb_id": 347946,
-            "titulo": "Ju-on 4: The Final Curse",
-            "anio": "2015",
-            "poster": "https://image.tmdb.org/t/p/w342/myzAeMLToWV9CGXdbB85vfYra7X.jpg",
-            "fecha": "2015-06-20"
-          }
-        ]
-      },
-      "similares": [
-        {
-          "tmdb_id": 2671,
-          "titulo": "El círculo",
-          "anio": "1998",
-          "poster": "https://image.tmdb.org/t/p/w342/hOSYIl1y76ZxGJR72urrtD1fKCN.jpg",
-          "score": 7.101
-        },
-        {
-          "tmdb_id": 26693,
-          "titulo": "The Grudge: Old Lady in White",
-          "anio": "2009",
-          "poster": "https://image.tmdb.org/t/p/w342/rDBxCaUyRl8rfiUMUBPLLdd0nLu.jpg",
-          "score": 6.2
-        },
-        {
-          "tmdb_id": 297186,
-          "titulo": "Fatal Frame",
-          "anio": "2014",
-          "poster": "https://image.tmdb.org/t/p/w342/qKmsC2Gw0aTqo3OtS35AfKc5Yo5.jpg",
-          "score": 5.991
-        },
-        {
-          "tmdb_id": 488008,
-          "titulo": "The Viper's Hex",
-          "anio": "2017",
-          "poster": "https://image.tmdb.org/t/p/w342/mJvbteurtsaMaBOYl0G5eqXaFnh.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 30959,
-          "titulo": "El más allá",
-          "anio": "1965",
-          "poster": "https://image.tmdb.org/t/p/w342/l22SG9evZiz3wp7E29dpl16XSO5.jpg",
-          "score": 7.738
-        },
-        {
-          "tmdb_id": 29909,
-          "titulo": "La bestia y la espada mágica",
-          "anio": "1983",
-          "poster": "https://image.tmdb.org/t/p/w342/wz8fFeVHZGzreZ4xzE6ttO8ZvRE.jpg",
-          "score": 5.333
-        },
-        {
-          "tmdb_id": 42712,
-          "titulo": "X del Espacio Exterior, The X from Outer Space",
-          "anio": "1967",
-          "poster": "https://image.tmdb.org/t/p/w342/qWy25F7iM0HMePcD8I6wK2SMlMk.jpg",
-          "score": 5.2
-        },
-        {
-          "tmdb_id": 10885,
-          "titulo": "Retratos del más allá",
-          "anio": "2008",
-          "poster": "https://image.tmdb.org/t/p/w342/llLDEE5fEEtW8zQwnwzjSVPtGXN.jpg",
-          "score": 5.527
-        }
-      ]
-    },
-    "ultima_semana": "2026-11-12"
-  },
   "1567605": {
     "tmdb": {
       "tmdb_id": 1567605,
@@ -15660,218 +14269,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
-  },
-  "145247": {
-    "tmdb": {
-      "tmdb_id": 145247,
-      "titulo": "El abuelo que saltó por la ventana y se largó",
-      "titulo_original": "Hundraåringen som klev ut genom fönstret och försvann",
-      "tagline": "Durante un siglo ha generado incertidumbre en el mundo y ahora vuelve a andar suelto.",
-      "anio": "2013",
-      "estreno": "2013-12-25",
-      "duracion": 114,
-      "generos": [
-        "Aventura",
-        "Comedia",
-        "Drama"
-      ],
-      "score": 6.816,
-      "votos": 1055,
-      "certificacion": "PG",
-      "sinopsis": "Allan Karlsson acaba de cumplir 100 años. Durante su larga vida, le han pasado muchas cosas y ha conocido a mucha gente. Puede presumir de haberse encontrado con personas de todo tipo, como, por ejemplo, Franco, Churchill, Stalin o incluso con la mujer de Mao, con la que estableció una comprometedora amistad. Por si eso no fuese suficiente, Allan también participó en la creación de la bomba atómica, ayudando a Oppenheimer a elaborarla, y trabajó como agente de la CIA, aparte de otras muchas actividades peligrosas que hicieron de su vida toda una aventura.",
-      "poster": "https://image.tmdb.org/t/p/w342/qLspQ1VFWeR4tFPnXCZwih2qjBv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/pf4SWYA5LH0Byho5PusLTtfZljq.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/pf4SWYA5LH0Byho5PusLTtfZljq.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/y5svXc8urnyPihMBbd0PFDd3ZPq.jpg",
-        "https://image.tmdb.org/t/p/w780/pf4SWYA5LH0Byho5PusLTtfZljq.jpg",
-        "https://image.tmdb.org/t/p/w780/xEwzTC86KVp8sbwsYZZX2sNTkWR.jpg",
-        "https://image.tmdb.org/t/p/w780/xG6os6i71B8hNbwGyecnT74rWf4.jpg",
-        "https://image.tmdb.org/t/p/w780/xxYziYqk7aq9OVXK9BCx6aA9d3J.jpg"
-      ],
-      "director": "Felix Herngren",
-      "guionistas": [
-        "Hans Ingemansson",
-        "Felix Herngren"
-      ],
-      "musica": "Matti Bye",
-      "elenco": [
-        {
-          "nombre": "Robert Gustafsson",
-          "personaje": "Allan Karlsson",
-          "foto": "https://image.tmdb.org/t/p/w185/uiNOp6QjVjaQTDJjbAtpNgZQXQr.jpg",
-          "iniciales": "RG"
-        },
-        {
-          "nombre": "Iwar Wiklander",
-          "personaje": "Julius",
-          "foto": "https://image.tmdb.org/t/p/w185/s0EjghuTpefXlof3AvRDNZOkuzA.jpg",
-          "iniciales": "IW"
-        },
-        {
-          "nombre": "David Wiberg",
-          "personaje": "Benny",
-          "foto": "https://image.tmdb.org/t/p/w185/hcob7OvvtwG107j2suu5Z0GYAqt.jpg",
-          "iniciales": "DW"
-        },
-        {
-          "nombre": "Mia Skäringer",
-          "personaje": "Gunilla",
-          "foto": "https://image.tmdb.org/t/p/w185/382hw1VL4x7cTl8kxnRRsavCoXB.jpg",
-          "iniciales": "MS"
-        },
-        {
-          "nombre": "Jens Hultén",
-          "personaje": "Gunnar \"Gäddan\" Gärdin",
-          "foto": "https://image.tmdb.org/t/p/w185/iw8oSLUaKl0zjjwRHXkpeGmtAfk.jpg",
-          "iniciales": "JH"
-        },
-        {
-          "nombre": "Sven Lönn",
-          "personaje": "Hans \"Hinken\" Claesson",
-          "foto": null,
-          "iniciales": "SL"
-        },
-        {
-          "nombre": "Bianca Cruzeiro",
-          "personaje": "Caracas",
-          "foto": "https://image.tmdb.org/t/p/w185/bj6Y7kvFoNOf2jCwHU2UeL2pLHv.jpg",
-          "iniciales": "BC"
-        },
-        {
-          "nombre": "Alan Ford",
-          "personaje": "Pim",
-          "foto": "https://image.tmdb.org/t/p/w185/nSlngfcFsCPENxiqCwZnB1twKuC.jpg",
-          "iniciales": "AF"
-        }
-      ],
-      "paises": [
-        "Sweden",
-        "Hungary",
-        "Croatia",
-        "Turkey",
-        "Denmark",
-        "Netherlands",
-        "United States of America",
-        "France"
-      ],
-      "idiomas": [
-        "svenska",
-        "Deutsch",
-        "English",
-        "Español",
-        "Français",
-        "Pусский"
-      ],
-      "productoras": [
-        "FLX",
-        "Nice Drama",
-        "Nice FLX Pictures",
-        "Film i Väst",
-        "TV4",
-        "Svenska Filminstitutet",
-        "Buena Vista International",
-        "Elmalma Marka Iletisim",
-        "Embassy Films Associates",
-        "Film i Västerbotten",
-        "Nordisk Film & TV Fond",
-        "Wild Bunch",
-        "Creative Europe Media",
-        "StudioCanal",
-        "MEDIA Programme of the European Union"
-      ],
-      "temas": [
-        "Escape",
-        "Cold war",
-        "Dark comedy",
-        "Old man",
-        "Nonlinear timeline",
-        "Retirement home"
-      ],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "tt2113681",
-      "homepage": "",
-      "coleccion": {
-        "nombre": "El abuelo que - Colección",
-        "partes": [
-          {
-            "tmdb_id": 145247,
-            "titulo": "El abuelo que saltó por la ventana y se largó",
-            "anio": "2013",
-            "poster": "https://image.tmdb.org/t/p/w342/qLspQ1VFWeR4tFPnXCZwih2qjBv.jpg",
-            "fecha": "2013-12-25"
-          },
-          {
-            "tmdb_id": 404791,
-            "titulo": "El abuelo que no pagó la cuenta y se largó",
-            "anio": "2016",
-            "poster": "https://image.tmdb.org/t/p/w342/1Pwx5glj8ho22ak1RmR2JFyCq3f.jpg",
-            "fecha": "2016-12-25"
-          }
-        ]
-      },
-      "similares": [
-        {
-          "tmdb_id": 446,
-          "titulo": "Distant Lights",
-          "anio": "2003",
-          "poster": "https://image.tmdb.org/t/p/w342/AaXd5vObMDJVle4cVwquz8gnqZR.jpg",
-          "score": 7.4
-        },
-        {
-          "tmdb_id": 275,
-          "titulo": "Fargo",
-          "anio": "1996",
-          "poster": "https://image.tmdb.org/t/p/w342/e25EHAVCA16rnbeAYl8qrSrc942.jpg",
-          "score": 7.849
-        },
-        {
-          "tmdb_id": 289,
-          "titulo": "Casablanca",
-          "anio": "1943",
-          "poster": "https://image.tmdb.org/t/p/w342/a7EjycGNSYw6QqJqDooD9eQGZ4r.jpg",
-          "score": 8.143
-        },
-        {
-          "tmdb_id": 430,
-          "titulo": "Uno, dos, tres",
-          "anio": "1961",
-          "poster": "https://image.tmdb.org/t/p/w342/toTjc11iO3tgdKLAIeLGse1LTk9.jpg",
-          "score": 7.497
-        },
-        {
-          "tmdb_id": 300,
-          "titulo": "La ciencia del sueño",
-          "anio": "2006",
-          "poster": "https://image.tmdb.org/t/p/w342/ThCUP7DrSyQtpzJ4obUQzapjB5.jpg",
-          "score": 7.0
-        },
-        {
-          "tmdb_id": 1429044,
-          "titulo": "Chameleon",
-          "anio": "2025",
-          "poster": "https://image.tmdb.org/t/p/w342/tug85NN2dVnnjVer32eIbT40rFR.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 502,
-          "titulo": "Punto límite",
-          "anio": "1964",
-          "poster": "https://image.tmdb.org/t/p/w342/qu15bkb6ii5LVnMjS8UVcO17G7a.jpg",
-          "score": 7.833
-        },
-        {
-          "tmdb_id": 503,
-          "titulo": "Poseidón",
-          "anio": "2006",
-          "poster": "https://image.tmdb.org/t/p/w342/4OlwVoSxeeP9TuZ5OdKWnIPLvsO.jpg",
-          "score": 5.908
-        }
-      ]
-    },
-    "ultima_semana": "2026-11-12"
+    "ultima_semana": "2026-12-17"
   },
   "891621": {
     "tmdb": {
@@ -16385,7 +14783,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "1568": {
     "tmdb": {
@@ -16761,7 +15159,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "1510295": {
     "tmdb": {
@@ -17235,7 +15633,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "1797377": {
     "tmdb": {
@@ -17500,7 +15898,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "1765072": {
     "tmdb": {
@@ -17667,7 +16065,7 @@
         }
       ]
     },
-    "ultima_semana": "2026-12-10"
+    "ultima_semana": "2026-12-17"
   },
   "323677": {
     "tmdb": {
@@ -18130,72 +16528,6 @@
       "similares": []
     },
     "ultima_semana": "2026-12-03"
-  },
-  "1082072": {
-    "tmdb": {
-      "tmdb_id": 1082072,
-      "titulo": "El Psicópata - El Triángulo de la Muerte",
-      "titulo_original": "El Psicópata - El Triángulo de la Muerte",
-      "tagline": "",
-      "anio": "2008",
-      "estreno": "2008-10-24",
-      "duracion": 127,
-      "generos": [
-        "Drama",
-        "Suspense",
-        "Terror"
-      ],
-      "score": 0.0,
-      "votos": 0,
-      "certificacion": "",
-      "sinopsis": "",
-      "poster": "https://image.tmdb.org/t/p/w342/pze9PW75lkLkGrn5NDsp43eq6Rj.jpg",
-      "backdrop": null,
-      "hero": null,
-      "galeria": [],
-      "director": "Luis Mena",
-      "guionistas": [
-        "Luis Mena"
-      ],
-      "musica": "",
-      "elenco": [
-        {
-          "nombre": "Jainer Sandi",
-          "personaje": "Ángel Martínez",
-          "foto": null,
-          "iniciales": "JS"
-        },
-        {
-          "nombre": "Luis Mena",
-          "personaje": "Reinaldo",
-          "foto": null,
-          "iniciales": "LM"
-        },
-        {
-          "nombre": "Allen Carvajal",
-          "personaje": "",
-          "foto": "https://image.tmdb.org/t/p/w185/wUHoy7P7m3yt4z15M9fpzJtNfei.jpg",
-          "iniciales": "AC"
-        }
-      ],
-      "paises": [
-        "Costa Rica"
-      ],
-      "idiomas": [
-        "Español"
-      ],
-      "productoras": [
-        "Cineacos"
-      ],
-      "temas": [],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "",
-      "homepage": "",
-      "coleccion": null,
-      "similares": []
-    },
-    "ultima_semana": "2026-12-10"
   },
   "1477104": {
     "tmdb": {
@@ -18935,249 +17267,6 @@
     },
     "ultima_semana": "2026-12-10"
   },
-  "940721": {
-    "tmdb": {
-      "tmdb_id": 940721,
-      "titulo": "Godzilla Minus One",
-      "titulo_original": "ゴジラ-1.0",
-      "tagline": "Vive y lucha. Sobrevive y resiste.",
-      "anio": "2023",
-      "estreno": "2023-11-03",
-      "duracion": 125,
-      "generos": [
-        "Ciencia ficción",
-        "Terror",
-        "Acción"
-      ],
-      "score": 7.632,
-      "votos": 3812,
-      "certificacion": "+13",
-      "sinopsis": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
-      "poster": "https://image.tmdb.org/t/p/w342/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
-        "https://image.tmdb.org/t/p/w780/oHBhHoNe59VH6bUMazDtJmWOFSS.jpg",
-        "https://image.tmdb.org/t/p/w780/bWIIWhnaoWx3FTVXv6GkYDv3djL.jpg",
-        "https://image.tmdb.org/t/p/w780/fY3lD0jM5AoHJMunjGWqJ0hRteI.jpg",
-        "https://image.tmdb.org/t/p/w780/pu6twJJq87vzYvtu0OftcN0AkNU.jpg",
-        "https://image.tmdb.org/t/p/w780/88jdqvwNV6uJx8Y9V4zvoN30MuY.jpg"
-      ],
-      "director": "Takashi Yamazaki",
-      "guionistas": [
-        "Takashi Yamazaki"
-      ],
-      "musica": "佐藤直紀, Akira Ifukube",
-      "elenco": [
-        {
-          "nombre": "Ryunosuke Kamiki",
-          "personaje": "Koichi Shikishima",
-          "foto": "https://image.tmdb.org/t/p/w185/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg",
-          "iniciales": "RK"
-        },
-        {
-          "nombre": "Minami Hamabe",
-          "personaje": "Noriko Oishi",
-          "foto": "https://image.tmdb.org/t/p/w185/eQN8N2chINckvQDiNqzDXI0v9vN.jpg",
-          "iniciales": "MH"
-        },
-        {
-          "nombre": "山田裕貴",
-          "personaje": "Shiro Mizushima",
-          "foto": "https://image.tmdb.org/t/p/w185/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg",
-          "iniciales": "山田"
-        },
-        {
-          "nombre": "Munetaka Aoki",
-          "personaje": "Sosaku Tachibana",
-          "foto": "https://image.tmdb.org/t/p/w185/l5GdFPBBz717Kiimyqp5ieaglVo.jpg",
-          "iniciales": "MA"
-        },
-        {
-          "nombre": "吉岡秀隆",
-          "personaje": "Kenji Noda",
-          "foto": "https://image.tmdb.org/t/p/w185/xWNS6qStVthhWoxmKDfNS729BjJ.jpg",
-          "iniciales": "吉岡"
-        },
-        {
-          "nombre": "Sakura Ando",
-          "personaje": "Sumiko Ota",
-          "foto": "https://image.tmdb.org/t/p/w185/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg",
-          "iniciales": "SA"
-        },
-        {
-          "nombre": "Kuranosuke Sasaki",
-          "personaje": "Yoji Akitsu",
-          "foto": "https://image.tmdb.org/t/p/w185/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg",
-          "iniciales": "KS"
-        },
-        {
-          "nombre": "永谷咲笑",
-          "personaje": "Akiko",
-          "foto": "https://image.tmdb.org/t/p/w185/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg",
-          "iniciales": "永谷"
-        }
-      ],
-      "paises": [
-        "Japan"
-      ],
-      "idiomas": [
-        "English",
-        "日本語"
-      ],
-      "productoras": [
-        "TOHO",
-        "TOHO Studios",
-        "Robot Communications"
-      ],
-      "temas": [
-        "Monster",
-        "Loss of loved one",
-        "Giant monster",
-        "Kamikaze",
-        "Duty",
-        "Atomic bomb test",
-        "Radioactivity",
-        "Naval combat"
-      ],
-      "trailer": "https://www.youtube.com/watch?v=c1UId9OrvN0",
-      "teaser": "",
-      "imdb_id": "tt23289160",
-      "homepage": "",
-      "coleccion": {
-        "nombre": "Godzilla (Minus) Colección",
-        "partes": [
-          {
-            "tmdb_id": 940721,
-            "titulo": "Godzilla Minus One",
-            "anio": "2023",
-            "poster": "https://image.tmdb.org/t/p/w342/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-            "fecha": "2023-11-03"
-          },
-          {
-            "tmdb_id": 1381071,
-            "titulo": "Godzilla Minus Zero",
-            "anio": "2026",
-            "poster": "https://image.tmdb.org/t/p/w342/2B7ZSUutCgwUAE5U0X7WlD8yiun.jpg",
-            "fecha": "2026-11-03"
-          }
-        ]
-      },
-      "similares": [
-        {
-          "tmdb_id": 268896,
-          "titulo": "Pacific Rim: Insurrección",
-          "anio": "2018",
-          "poster": "https://image.tmdb.org/t/p/w342/cAQRgMxyuy3qhjCitR0hHJhEPAI.jpg",
-          "score": 6.103
-        },
-        {
-          "tmdb_id": 1242702,
-          "titulo": "Operation Dynamo",
-          "anio": "2024",
-          "poster": "https://image.tmdb.org/t/p/w342/rPJHsOfoMEohsKpWBu7YmUXSSye.jpg",
-          "score": 0.0
-        },
-        {
-          "tmdb_id": 2312,
-          "titulo": "En el nombre del rey",
-          "anio": "2007",
-          "poster": "https://image.tmdb.org/t/p/w342/A7cyYbKkXClWb5oFB3lHa5E80xU.jpg",
-          "score": 4.781
-        },
-        {
-          "tmdb_id": 271833,
-          "titulo": "透明人間",
-          "anio": "1954",
-          "poster": "https://image.tmdb.org/t/p/w342/104lxKglckFTuDKLKBImxtQ87jD.jpg",
-          "score": 6.7
-        },
-        {
-          "tmdb_id": 271783,
-          "titulo": "仮面ライダーG",
-          "anio": "2009",
-          "poster": "https://image.tmdb.org/t/p/w342/7uQfrXVYXrZBB6m5Ng9mvzjIgzF.jpg",
-          "score": 5.5
-        },
-        {
-          "tmdb_id": 272157,
-          "titulo": "Ressha Sentai Tokkyuger - La película: Galaxy Line SOS",
-          "anio": "2014",
-          "poster": "https://image.tmdb.org/t/p/w342/cJKYymElIYuErghF8KxAQ65Moy9.jpg",
-          "score": 7.0
-        },
-        {
-          "tmdb_id": 2929,
-          "titulo": "Frankenstein",
-          "anio": "1910",
-          "poster": "https://image.tmdb.org/t/p/w342/xPzF7qW6FFZEzfsnsKqNOncxJNU.jpg",
-          "score": 6.09
-        },
-        {
-          "tmdb_id": 2969,
-          "titulo": "Mandrágora",
-          "anio": "1928",
-          "poster": "https://image.tmdb.org/t/p/w342/x8AXrCFJ0BSTMx7tNy4ecu7xEvd.jpg",
-          "score": 6.4
-        }
-      ]
-    },
-    "ultima_semana": "2026-12-10"
-  },
-  "921145": {
-    "tmdb": {
-      "tmdb_id": 921145,
-      "titulo": "El despertar del diablo 2",
-      "titulo_original": "Road to Wadesboro",
-      "tagline": "",
-      "anio": "2011",
-      "estreno": "2011-11-15",
-      "duracion": 85,
-      "generos": [
-        "Documental"
-      ],
-      "score": 6.1,
-      "votos": 4,
-      "certificacion": "G",
-      "sinopsis": "Visitantes de una cabaña luchan contra espíritus mortales con una sierra eléctrica, una pistola y conjuros egipcios",
-      "poster": "https://image.tmdb.org/t/p/w342/6cn59ln0KEG990ofoed1MUgsYGB.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w780/hCs6fx1wPsyLJtIZ1toqGiw29bA.jpg",
-      "hero": "https://image.tmdb.org/t/p/w1280/hCs6fx1wPsyLJtIZ1toqGiw29bA.jpg",
-      "galeria": [
-        "https://image.tmdb.org/t/p/w780/hCs6fx1wPsyLJtIZ1toqGiw29bA.jpg"
-      ],
-      "director": "",
-      "guionistas": [],
-      "musica": "",
-      "elenco": [
-        {
-          "nombre": "Tony Elwood",
-          "personaje": "Self",
-          "foto": "https://image.tmdb.org/t/p/w185/cvJriCy66tAtKKWrqTtScze56Bx.jpg",
-          "iniciales": "TE"
-        }
-      ],
-      "paises": [
-        "United States"
-      ],
-      "idiomas": [
-        "English"
-      ],
-      "productoras": [
-        "Lions Gate Films",
-        "Red Shirt Pictures"
-      ],
-      "temas": [],
-      "trailer": "",
-      "teaser": "",
-      "imdb_id": "",
-      "homepage": "",
-      "coleccion": null,
-      "similares": []
-    },
-    "ultima_semana": "2026-12-10"
-  },
   "508": {
     "tmdb": {
       "tmdb_id": 508,
@@ -19443,5 +17532,420 @@
       "similares": []
     },
     "ultima_semana": "2026-12-10"
+  },
+  "1003596": {
+    "tmdb": {
+      "tmdb_id": 1003596,
+      "titulo": "Vengadores: Doomsday",
+      "titulo_original": "Avengers: Doomsday",
+      "tagline": "Te espera tu fin.",
+      "anio": "2026",
+      "estreno": "2026-12-16",
+      "duracion": 165,
+      "generos": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "score": 6.876,
+      "votos": 230,
+      "certificacion": "+13",
+      "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "hero": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "galeria": [
+        "https://image.tmdb.org/t/p/w780/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg",
+        "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+        "https://image.tmdb.org/t/p/w780/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+        "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+        "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "https://image.tmdb.org/t/p/w780/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+      ],
+      "director": "Joe Russo",
+      "guionistas": [
+        "Stephen McFeely",
+        "Michael Waldron"
+      ],
+      "musica": "Alan Silvestri",
+      "elenco": [
+        {
+          "nombre": "Robert Downey Jr.",
+          "personaje": "Victor von Doom  / Doctor Doom",
+          "foto": "https://image.tmdb.org/t/p/w185/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+          "iniciales": "RJ"
+        },
+        {
+          "nombre": "Chris Evans",
+          "personaje": "Steve Rogers",
+          "foto": "https://image.tmdb.org/t/p/w185/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
+          "iniciales": "CE"
+        },
+        {
+          "nombre": "Chris Hemsworth",
+          "personaje": "Thor",
+          "foto": "https://image.tmdb.org/t/p/w185/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
+          "iniciales": "CH"
+        },
+        {
+          "nombre": "Pedro Pascal",
+          "personaje": "Reed Richards / Mister Fantastic",
+          "foto": "https://image.tmdb.org/t/p/w185/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg",
+          "iniciales": "PP"
+        },
+        {
+          "nombre": "Paul Rudd",
+          "personaje": "Scott Lang / Ant-Man",
+          "foto": "https://image.tmdb.org/t/p/w185/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg",
+          "iniciales": "PR"
+        },
+        {
+          "nombre": "Anthony Mackie",
+          "personaje": "Sam Wilson / Captain America",
+          "foto": "https://image.tmdb.org/t/p/w185/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
+          "iniciales": "AM"
+        },
+        {
+          "nombre": "Florence Pugh",
+          "personaje": "Yelena Belova",
+          "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+          "iniciales": "FP"
+        },
+        {
+          "nombre": "Vanessa Kirby",
+          "personaje": "Sue Storm / Invisible Woman",
+          "foto": "https://image.tmdb.org/t/p/w185/a8a9U00KL2JJkkekzhNnueIGKKF.jpg",
+          "iniciales": "VK"
+        }
+      ],
+      "paises": [
+        "United States"
+      ],
+      "idiomas": [
+        "English",
+        "Español",
+        "shqip"
+      ],
+      "productoras": [
+        "Marvel Studios",
+        "Kevin Feige Productions",
+        "AGBO"
+      ],
+      "temas": [
+        "Superhero",
+        "Based on comic",
+        "Sequel",
+        "Superhero team",
+        "Marvel cinematic universe (mcu)",
+        "Team up",
+        "Multiverse"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+      "teaser": "https://www.youtube.com/watch?v=Ikd3NSMY058",
+      "imdb_id": "tt21357150",
+      "homepage": "https://www.disney.es/peliculas/vengadores-doomsday",
+      "coleccion": {
+        "nombre": "Los Vengadores - Colección",
+        "partes": [
+          {
+            "tmdb_id": 24428,
+            "titulo": "Vengadores",
+            "anio": "2012",
+            "poster": "https://image.tmdb.org/t/p/w342/ugX4WZJO3jEvTOerctAWJLinujo.jpg",
+            "fecha": "2012-04-25"
+          },
+          {
+            "tmdb_id": 99861,
+            "titulo": "Vengadores: La era de Ultrón",
+            "anio": "2015",
+            "poster": "https://image.tmdb.org/t/p/w342/71wSx6MQm8EbMNDi3vVaD8nD9SL.jpg",
+            "fecha": "2015-04-22"
+          },
+          {
+            "tmdb_id": 299536,
+            "titulo": "Vengadores: Infinity War",
+            "anio": "2018",
+            "poster": "https://image.tmdb.org/t/p/w342/ksBQ4oHQDdJwND8H90ay8CbMihU.jpg",
+            "fecha": "2018-04-25"
+          },
+          {
+            "tmdb_id": 299534,
+            "titulo": "Vengadores: Endgame",
+            "anio": "2019",
+            "poster": "https://image.tmdb.org/t/p/w342/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+            "fecha": "2019-04-24"
+          },
+          {
+            "tmdb_id": 1003596,
+            "titulo": "Vengadores: Doomsday",
+            "anio": "2026",
+            "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+            "fecha": "2026-12-16"
+          },
+          {
+            "tmdb_id": 1003598,
+            "titulo": "Vengadores: Secret Wars",
+            "anio": "2027",
+            "poster": "https://image.tmdb.org/t/p/w342/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+            "fecha": "2027-12-15"
+          }
+        ]
+      },
+      "similares": [
+        {
+          "tmdb_id": 3632,
+          "titulo": "Flash Gordon",
+          "anio": "1936",
+          "poster": "https://image.tmdb.org/t/p/w342/9MPf3bzsw1EtUjlXUGArFD80Y9q.jpg",
+          "score": 6.39
+        },
+        {
+          "tmdb_id": 3679,
+          "titulo": "Flash Gordon, La Aventura Más Grande",
+          "anio": "1982",
+          "poster": "https://image.tmdb.org/t/p/w342/5mV8lDgG1C92W9Bcp9b7WJ0y5l1.jpg",
+          "score": 6.423
+        },
+        {
+          "tmdb_id": 3687,
+          "titulo": "Flesh Gordon",
+          "anio": "1974",
+          "poster": "https://image.tmdb.org/t/p/w342/fYx7pbnW4NbsRTooHdu73t4JADG.jpg",
+          "score": 4.85
+        },
+        {
+          "tmdb_id": 3688,
+          "titulo": "Flesh Gordon conoce a las animadoras cósmicas",
+          "anio": "1990",
+          "poster": "https://image.tmdb.org/t/p/w342/mHdkAxWjPNjwHwMgNkC68ZBazh1.jpg",
+          "score": 4.4
+        },
+        {
+          "tmdb_id": 2454,
+          "titulo": "Las crónicas de Narnia: El príncipe Caspian",
+          "anio": "2008",
+          "poster": "https://image.tmdb.org/t/p/w342/5DjVX6Nqa6zvvY8AWpBxIuftLhw.jpg",
+          "score": 6.638
+        },
+        {
+          "tmdb_id": 2502,
+          "titulo": "El mito de Bourne",
+          "anio": "2004",
+          "poster": "https://image.tmdb.org/t/p/w342/kTFFwQHdaTUb5MJmB8KBGO7lh7N.jpg",
+          "score": 7.34
+        },
+        {
+          "tmdb_id": 2503,
+          "titulo": "El ultimátum de Bourne",
+          "anio": "2007",
+          "poster": "https://image.tmdb.org/t/p/w342/ifuhCKw2DZ3ROlz7oSFxtJnznR7.jpg",
+          "score": 7.454
+        },
+        {
+          "tmdb_id": 268,
+          "titulo": "Batman",
+          "anio": "1989",
+          "poster": "https://image.tmdb.org/t/p/w342/fpY5cNPIbKYpdBtukCMtBMMt1s3.jpg",
+          "score": 7.237
+        }
+      ]
+    },
+    "ultima_semana": "2026-12-17"
+  },
+  "1170608": {
+    "tmdb": {
+      "tmdb_id": 1170608,
+      "titulo": "Dune: Parte tres",
+      "titulo_original": "Dune: Part Three",
+      "tagline": "La conclusión épica.",
+      "anio": "2026",
+      "estreno": "2026-12-15",
+      "duracion": 150,
+      "generos": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "score": 7.139,
+      "votos": 176,
+      "certificacion": "+13",
+      "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "hero": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "galeria": [
+        "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+        "https://image.tmdb.org/t/p/w780/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
+        "https://image.tmdb.org/t/p/w780/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+        "https://image.tmdb.org/t/p/w780/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
+        "https://image.tmdb.org/t/p/w780/bU206dN0ucfOFRK17OXabkdHKFC.jpg",
+        "https://image.tmdb.org/t/p/w780/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
+      ],
+      "director": "Denis Villeneuve",
+      "guionistas": [
+        "Denis Villeneuve",
+        "Brian K. Vaughan"
+      ],
+      "musica": "Hans Zimmer",
+      "elenco": [
+        {
+          "nombre": "Timothée Chalamet",
+          "personaje": "Paul Atreides",
+          "foto": "https://image.tmdb.org/t/p/w185/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg",
+          "iniciales": "TC"
+        },
+        {
+          "nombre": "Zendaya",
+          "personaje": "Chani",
+          "foto": "https://image.tmdb.org/t/p/w185/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
+          "iniciales": "ZE"
+        },
+        {
+          "nombre": "Jason Momoa",
+          "personaje": "Hayt",
+          "foto": "https://image.tmdb.org/t/p/w185/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg",
+          "iniciales": "JM"
+        },
+        {
+          "nombre": "Florence Pugh",
+          "personaje": "Princess Irulan",
+          "foto": "https://image.tmdb.org/t/p/w185/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
+          "iniciales": "FP"
+        },
+        {
+          "nombre": "Rebecca Ferguson",
+          "personaje": "Lady Jessica",
+          "foto": "https://image.tmdb.org/t/p/w185/lJloTOheuQSirSLXNA3JHsrMNfH.jpg",
+          "iniciales": "RF"
+        },
+        {
+          "nombre": "Isaach de Bankolé",
+          "personaje": "Farok",
+          "foto": "https://image.tmdb.org/t/p/w185/aGjABQBgTA3tduuh54hzWx0aQ44.jpg",
+          "iniciales": "IB"
+        },
+        {
+          "nombre": "Charlotte Rampling",
+          "personaje": "Reverend Mother Mohiam",
+          "foto": "https://image.tmdb.org/t/p/w185/7fhg5FCcl0VfYERP5D0unpybqgx.jpg",
+          "iniciales": "CR"
+        },
+        {
+          "nombre": "Anya Taylor-Joy",
+          "personaje": "Alia Atreides",
+          "foto": "https://image.tmdb.org/t/p/w185/qYNofOjlRke2MlJVihmJmEdQI4v.jpg",
+          "iniciales": "AT"
+        }
+      ],
+      "paises": [
+        "United States",
+        "United Arab Emirates"
+      ],
+      "idiomas": [
+        "English"
+      ],
+      "productoras": [
+        "Legendary Pictures",
+        "Image Nation Studios"
+      ],
+      "temas": [
+        "Based on novel or book",
+        "Religious war",
+        "Sequel",
+        "Space",
+        "Planet",
+        "Desert",
+        "Space opera",
+        "Space adventure"
+      ],
+      "trailer": "https://www.youtube.com/watch?v=qdfXYN5kMBY",
+      "teaser": "https://www.youtube.com/watch?v=Tkb_GGcJ8j8",
+      "imdb_id": "tt31378509",
+      "homepage": "",
+      "coleccion": {
+        "nombre": "Dune - Colección",
+        "partes": [
+          {
+            "tmdb_id": 438631,
+            "titulo": "Dune",
+            "anio": "2021",
+            "poster": "https://image.tmdb.org/t/p/w342/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+            "fecha": "2021-09-15"
+          },
+          {
+            "tmdb_id": 693134,
+            "titulo": "Dune: Parte dos",
+            "anio": "2024",
+            "poster": "https://image.tmdb.org/t/p/w342/v2NN1TMK3ifuiEyawa3ukkcSOUQ.jpg",
+            "fecha": "2024-02-27"
+          },
+          {
+            "tmdb_id": 1170608,
+            "titulo": "Dune: Parte tres",
+            "anio": "2026",
+            "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+            "fecha": "2026-12-15"
+          }
+        ]
+      },
+      "similares": [
+        {
+          "tmdb_id": 3604,
+          "titulo": "Flash Gordon",
+          "anio": "1980",
+          "poster": "https://image.tmdb.org/t/p/w342/uyHg2QH4B34fp941h0pGs4E9kxJ.jpg",
+          "score": 6.289
+        },
+        {
+          "tmdb_id": 3679,
+          "titulo": "Flash Gordon, La Aventura Más Grande",
+          "anio": "1982",
+          "poster": "https://image.tmdb.org/t/p/w342/5mV8lDgG1C92W9Bcp9b7WJ0y5l1.jpg",
+          "score": 6.423
+        },
+        {
+          "tmdb_id": 3684,
+          "titulo": "Baytekin: Fezada Çarpışanlar",
+          "anio": "1967",
+          "poster": "https://image.tmdb.org/t/p/w342/6WO6CvsURugCUgDF5q3FFjbxNEB.jpg",
+          "score": 8.0
+        },
+        {
+          "tmdb_id": 3687,
+          "titulo": "Flesh Gordon",
+          "anio": "1974",
+          "poster": "https://image.tmdb.org/t/p/w342/fYx7pbnW4NbsRTooHdu73t4JADG.jpg",
+          "score": 4.85
+        },
+        {
+          "tmdb_id": 3688,
+          "titulo": "Flesh Gordon conoce a las animadoras cósmicas",
+          "anio": "1990",
+          "poster": "https://image.tmdb.org/t/p/w342/mHdkAxWjPNjwHwMgNkC68ZBazh1.jpg",
+          "score": 4.4
+        },
+        {
+          "tmdb_id": 851479,
+          "titulo": "Я, Побєда і Берлін",
+          "anio": "2024",
+          "poster": "https://image.tmdb.org/t/p/w342/g9q1JQhekzb6zAQ8izvlcDy4Q5t.jpg",
+          "score": 6.741
+        },
+        {
+          "tmdb_id": 2270,
+          "titulo": "Stardust",
+          "anio": "2007",
+          "poster": "https://image.tmdb.org/t/p/w342/73JmdwtJyFQyKem7QHlDzmadNef.jpg",
+          "score": 7.3
+        },
+        {
+          "tmdb_id": 2274,
+          "titulo": "Los seis signos de la luz",
+          "anio": "2007",
+          "poster": "https://image.tmdb.org/t/p/w342/rtxlwILUPl7qt4FmIMGoKKTOVCh.jpg",
+          "score": 5.474
+        }
+      ]
+    },
+    "ultima_semana": "2026-12-17"
   }
 }

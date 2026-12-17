@@ -50,7 +50,8 @@
     "titulo": "A cualquier precio",
     "titulo_original": "By Any Means",
     "tmdb_id": 1380417,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "adolescencia sexo y muerte en campamento miasma": {
     "anio": "2026",
@@ -77,7 +78,8 @@
     "titulo": "Adolescencia, sexo y muerte en campamento Miasma",
     "titulo_original": "Teenage Sex and Death at Camp Miasma",
     "tmdb_id": 1240889,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "amarga navidad": {
     "anio": "2026",
@@ -102,7 +104,8 @@
     "titulo": "Amarga Navidad",
     "titulo_original": "Amarga Navidad",
     "tmdb_id": 1088548,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "amos del universo": {
     "anio": "2026",
@@ -128,7 +131,8 @@
     "titulo": "He-Man y los masters del universo",
     "titulo_original": "Masters of the Universe",
     "tmdb_id": 454639,
-    "trailer": "https://www.youtube.com/watch?v=K2p_Xz8i2Uo"
+    "trailer": "https://www.youtube.com/watch?v=K2p_Xz8i2Uo",
+    "verificado": true
   },
   "aniquilacion": {
     "anio": "2026",
@@ -154,8 +158,37 @@
     "titulo": "Aniquilación",
     "titulo_original": "Onslaught",
     "tmdb_id": 1284046,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
+  "avengers doomsday": {
+    "anio": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "director": "Joe Russo",
+    "duracion": 165,
+    "elenco": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth"
+    ],
+    "generos": [
+      "Ciencia ficción",
+      "Acción",
+      "Aventura"
+    ],
+    "paises": [
+      "United States"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+    "score": 6.825,
+    "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+    "titulo": "Vengadores: Doomsday",
+    "titulo_original": "Avengers: Doomsday",
+    "tmdb_id": 1003596,
+    "trailer": "https://www.youtube.com/watch?v=Za9hdie_SPg",
+    "verificado": true
+  },
+  "avengers doomsday 19 20 avengers doomsday": null,
   "avengers endgame": {
     "anio": "2019",
     "backdrop": "https://image.tmdb.org/t/p/w780/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
@@ -180,7 +213,8 @@
     "titulo": "Vengadores: Endgame",
     "titulo_original": "Avengers: Endgame",
     "tmdb_id": 299534,
-    "trailer": "https://www.youtube.com/watch?v=Ib847Q7C9AU"
+    "trailer": "https://www.youtube.com/watch?v=Ib847Q7C9AU",
+    "verificado": true
   },
   "babystar": {
     "anio": "2026",
@@ -204,7 +238,8 @@
     "titulo": "Babystar",
     "titulo_original": "Babystar",
     "tmdb_id": 1356474,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "backrooms": {
     "anio": "2026",
@@ -231,7 +266,8 @@
     "titulo": "Backrooms",
     "titulo_original": "Backrooms",
     "tmdb_id": 1083381,
-    "trailer": "https://www.youtube.com/watch?v=9EYRSmbsqzY"
+    "trailer": "https://www.youtube.com/watch?v=9EYRSmbsqzY",
+    "verificado": true
   },
   "bajo tus pies": {
     "anio": "2026",
@@ -256,7 +292,8 @@
     "titulo": "Bajo tus pies",
     "titulo_original": "Bajo tus pies",
     "tmdb_id": 1180894,
-    "trailer": "https://www.youtube.com/watch?v=2f2IUUapOzA"
+    "trailer": "https://www.youtube.com/watch?v=2f2IUUapOzA",
+    "verificado": true
   },
   "behemoth una vida en piezas": {
     "anio": "2026",
@@ -281,7 +318,8 @@
     "titulo": "Behemoth!",
     "titulo_original": "Behemoth!",
     "tmdb_id": 1452168,
-    "trailer": "https://www.youtube.com/watch?v=6WsEIbus8AY"
+    "trailer": "https://www.youtube.com/watch?v=6WsEIbus8AY",
+    "verificado": true
   },
   "bichos del mar": {
     "anio": "2026",
@@ -309,7 +347,8 @@
     "titulo": "Bichos del mar",
     "titulo_original": "Bichos del mar",
     "tmdb_id": 1797377,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "bleach thousand year blood war the calamity": {
     "anio": "2026",
@@ -336,27 +375,8 @@
     "titulo": "Bleach: Thousand-Year Blood War - The Calamity",
     "titulo_original": "Bleach: Thousand-Year Blood War - The Calamity",
     "tmdb_id": 1669841,
-    "trailer": ""
-  },
-  "buenas vibraciones": {
-    "anio": "2009",
-    "backdrop": null,
-    "director": "Jérémy Clapin",
-    "duracion": 4,
-    "elenco": [],
-    "generos": [
-      "Animación"
-    ],
-    "paises": [
-      "France"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/nlCESoyGL8NtXNMGCkmSDp7Baly.jpg",
-    "score": 6.0,
-    "sinopsis": "",
-    "titulo": "Good Vibrations",
-    "titulo_original": "Good Vibrations",
-    "tmdb_id": 430357,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "caballo salvaje nueve": {
     "anio": "2026",
@@ -383,7 +403,8 @@
     "titulo": "Wild Horse Nine",
     "titulo_original": "Wild Horse Nine",
     "tmdb_id": 891621,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "carne": {
     "anio": "1991",
@@ -409,7 +430,8 @@
     "titulo": "Carne",
     "titulo_original": "Carne",
     "tmdb_id": 1568,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "cars": {
     "anio": "2006",
@@ -436,7 +458,8 @@
     "titulo": "Cars",
     "titulo_original": "Cars",
     "tmdb_id": 920,
-    "trailer": "https://www.youtube.com/watch?v=8ZMklX5BzTo"
+    "trailer": "https://www.youtube.com/watch?v=8ZMklX5BzTo",
+    "verificado": true
   },
   "clayface": {
     "anio": "2026",
@@ -462,30 +485,8 @@
     "titulo": "Clayface",
     "titulo_original": "Clayface",
     "tmdb_id": 1400940,
-    "trailer": "https://www.youtube.com/watch?v=WGOv9Pzh9cE"
-  },
-  "codigo venganza": {
-    "anio": "2002",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hgbmiB48M4GSDINTyqTvg7KbmMt.jpg",
-    "director": "Eric Weston",
-    "duracion": 88,
-    "elenco": [
-      "Robert Davi",
-      "Costas Mandylor",
-      "Joey DePinto"
-    ],
-    "generos": [
-      "Acción",
-      "Crimen"
-    ],
-    "paises": [],
-    "poster": "https://image.tmdb.org/t/p/w342/qplSfNUwaQJ4RwT2NNjNEFIdhQK.jpg",
-    "score": 3.3,
-    "sinopsis": "Un respetado hombre de negocios se ve atrapado en mitad de una guerra entre dos familias rivales del crimen organizado. Tendrá que elegir entre ser fiel a la tradición familiar o ser fiel a sí mismo.",
-    "titulo": "Código de venganza",
-    "titulo_original": "Hitters",
-    "tmdb_id": 188834,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=WGOv9Pzh9cE",
+    "verificado": true
   },
   "como robar un banco": {
     "anio": "2026",
@@ -511,7 +512,8 @@
     "titulo": "Como robar un banco",
     "titulo_original": "How to Rob a Bank",
     "tmdb_id": 1437511,
-    "trailer": "https://www.youtube.com/watch?v=tKtg0S1rm2M"
+    "trailer": "https://www.youtube.com/watch?v=tKtg0S1rm2M",
+    "verificado": true
   },
   "coyote contra acme": null,
   "digger": {
@@ -537,7 +539,35 @@
     "titulo": "Digger",
     "titulo_original": "Digger",
     "tmdb_id": 1248832,
-    "trailer": "https://www.youtube.com/watch?v=xU2jWSsaWY0"
+    "trailer": "https://www.youtube.com/watch?v=xU2jWSsaWY0",
+    "verificado": true
+  },
+  "duna parte tres": {
+    "anio": "2026",
+    "backdrop": "https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "director": "Denis Villeneuve",
+    "duracion": 150,
+    "elenco": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa"
+    ],
+    "generos": [
+      "Ciencia ficción",
+      "Aventura"
+    ],
+    "paises": [
+      "United States",
+      "United Arab Emirates"
+    ],
+    "poster": "https://image.tmdb.org/t/p/w342/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+    "score": 7.139,
+    "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+    "titulo": "Dune: Parte tres",
+    "titulo_original": "Dune: Part Three",
+    "tmdb_id": 1170608,
+    "trailer": "https://www.youtube.com/watch?v=qdfXYN5kMBY",
+    "verificado": true
   },
   "ebenezer los fantasmas de navidad": {
     "anio": "2026",
@@ -563,36 +593,8 @@
     "titulo": "Scrooge y los fantasmas de la Navidad",
     "titulo_original": "Ebenezer",
     "tmdb_id": 1567605,
-    "trailer": "https://www.youtube.com/watch?v=H8awcDUhl84"
-  },
-  "el afinador": {
-    "anio": "2005",
-    "backdrop": "https://image.tmdb.org/t/p/w780/q5Dw0lwoyyPOFzHGqx28TXsYCNc.jpg",
-    "director": "Timothy Quay",
-    "duracion": 99,
-    "elenco": [
-      "Amira Casar",
-      "Gottfried John",
-      "Assumpta Serna"
-    ],
-    "generos": [
-      "Romance",
-      "Fantasía",
-      "Drama",
-      "Música"
-    ],
-    "paises": [
-      "France",
-      "Germany",
-      "United Kingdom"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/a3vfQ4tsbw6qcw7RJC16RFLwlaX.jpg",
-    "score": 6.303,
-    "sinopsis": "Ambientada en el siglo XVIII, en un mundo imaginario de atmósferas y paisajes crepusculares, transcurre la historia de la cantante de ópera Malvina van Stille, que es asesinada en el escenario por el nefasto Dr. Emmanuel Droz. Su intención es crear una \"ópera diabólica\", haciendo resucitar a Malvina con la ayuda de un afinador de pianos llamado Felisberto, que deberá reajustar unos autómatas de metal que Droz tiene instalados alrededor de los jardines de su Villa.",
-    "titulo": "El afinador de terremotos",
-    "titulo_original": "The Piano Tuner of Earthquakes",
-    "tmdb_id": 44502,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=H8awcDUhl84",
+    "verificado": true
   },
   "el angel guardian": {
     "anio": "2026",
@@ -618,7 +620,8 @@
     "titulo": "El Ángel Guardián",
     "titulo_original": "Ghost Soldier",
     "tmdb_id": 1562642,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "el arbol magico": {
     "anio": "2026",
@@ -645,7 +648,8 @@
     "titulo": "El árbol muy muy lejano",
     "titulo_original": "The Magic Faraway Tree",
     "tmdb_id": 1140521,
-    "trailer": "https://www.youtube.com/watch?v=qsrMA7Eovaw"
+    "trailer": "https://www.youtube.com/watch?v=qsrMA7Eovaw",
+    "verificado": true
   },
   "el corazon de la bestia": {
     "anio": "2011",
@@ -671,29 +675,8 @@
     "titulo": "El corazón de la bestia",
     "titulo_original": "Beastly",
     "tmdb_id": 38117,
-    "trailer": "https://www.youtube.com/watch?v=0WAG4A5Wt5c"
-  },
-  "el despertar del diablo": {
-    "anio": "2011",
-    "backdrop": "https://image.tmdb.org/t/p/w780/hCs6fx1wPsyLJtIZ1toqGiw29bA.jpg",
-    "director": "",
-    "duracion": 85,
-    "elenco": [
-      "Tony Elwood"
-    ],
-    "generos": [
-      "Documental"
-    ],
-    "paises": [
-      "United States"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/6cn59ln0KEG990ofoed1MUgsYGB.jpg",
-    "score": 6.1,
-    "sinopsis": "Visitantes de una cabaña luchan contra espíritus mortales con una sierra eléctrica, una pistola y conjuros egipcios",
-    "titulo": "El despertar del diablo 2",
-    "titulo_original": "Road to Wadesboro",
-    "tmdb_id": 921145,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=0WAG4A5Wt5c",
+    "verificado": true
   },
   "el dia d bajo presion": {
     "anio": "2026",
@@ -720,7 +703,8 @@
     "titulo": "Tiempo de victoria",
     "titulo_original": "Pressure",
     "tmdb_id": 1318413,
-    "trailer": "https://www.youtube.com/watch?v=AlB1rAHviO4"
+    "trailer": "https://www.youtube.com/watch?v=AlB1rAHviO4",
+    "verificado": true
   },
   "el dia de la revelacion": {
     "anio": "2026",
@@ -745,7 +729,8 @@
     "titulo": "El día de la revelación",
     "titulo_original": "Disclosure Day",
     "tmdb_id": 1275779,
-    "trailer": "https://www.youtube.com/watch?v=-XXZgYygh40"
+    "trailer": "https://www.youtube.com/watch?v=-XXZgYygh40",
+    "verificado": true
   },
   "el dia de la revolucion": null,
   "el diablo viste a la moda 2": {
@@ -771,7 +756,8 @@
     "titulo": "El diablo viste de Prada 2",
     "titulo_original": "The Devil Wears Prada 2",
     "tmdb_id": 1314481,
-    "trailer": "https://www.youtube.com/watch?v=IQD3qh7te2o"
+    "trailer": "https://www.youtube.com/watch?v=IQD3qh7te2o",
+    "verificado": true
   },
   "el final de la calle oak": {
     "anio": "2026",
@@ -797,7 +783,8 @@
     "titulo": "El final de Oak Street",
     "titulo_original": "The End of Oak Street",
     "tmdb_id": 1101383,
-    "trailer": "https://www.youtube.com/watch?v=pKtm-_iOivI"
+    "trailer": "https://www.youtube.com/watch?v=pKtm-_iOivI",
+    "verificado": true
   },
   "el gato con sombrero": {
     "anio": "2026",
@@ -824,33 +811,8 @@
     "titulo": "El gato con sombrero",
     "titulo_original": "The Cat in the Hat",
     "tmdb_id": 1117898,
-    "trailer": "https://www.youtube.com/watch?v=bRMu8S6FQ9c"
-  },
-  "el gran falsificador": {
-    "anio": "2014",
-    "backdrop": "https://image.tmdb.org/t/p/w780/brb00GEHqtkDetey1nNSsOEvDq8.jpg",
-    "director": "Philip Martin",
-    "duracion": 92,
-    "elenco": [
-      "John Travolta",
-      "Christopher Plummer",
-      "Tye Sheridan"
-    ],
-    "generos": [
-      "Suspense",
-      "Crimen",
-      "Drama"
-    ],
-    "paises": [
-      "United States of America"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/b6o29UVbV3czrygLygVzcpXaMq.jpg",
-    "score": 5.809,
-    "sinopsis": "Liberado de la prisión para que pueda pasar tiempo con su moribundo hijo (Tye Sheridan, Barro), un experto falsificador de arte (John Travolta) es obligado a participar en un importante atraco a un museo, en este thriller dramático co-protagonizada por Christopher Plummer, Abigail Spencer y Jennifer Ehle.",
-    "titulo": "El falsificador",
-    "titulo_original": "The Forger",
-    "tmdb_id": 255157,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=bRMu8S6FQ9c",
+    "verificado": true
   },
   "el heladero": {
     "anio": "2026",
@@ -879,7 +841,8 @@
     "titulo": "Dulce sabor a Muerte",
     "titulo_original": "Ice Cream Man",
     "tmdb_id": 1477712,
-    "trailer": "https://www.youtube.com/watch?v=zYC5iij2DTg"
+    "trailer": "https://www.youtube.com/watch?v=zYC5iij2DTg",
+    "verificado": true
   },
   "el heroe de berlin": {
     "anio": "2016",
@@ -905,7 +868,8 @@
     "titulo": "El héroe de Berlín",
     "titulo_original": "Race",
     "tmdb_id": 323677,
-    "trailer": "https://www.youtube.com/watch?v=qzDi9GwIr0w"
+    "trailer": "https://www.youtube.com/watch?v=qzDi9GwIr0w",
+    "verificado": true
   },
   "el partido": {
     "anio": "2026",
@@ -929,7 +893,8 @@
     "titulo": "El Partido",
     "titulo_original": "El Partido",
     "tmdb_id": 1666712,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "el poder de la red": {
     "anio": "2026",
@@ -954,7 +919,8 @@
     "titulo": "El Precio de la Red",
     "titulo_original": "The Social Reckoning",
     "tmdb_id": 1281331,
-    "trailer": "https://www.youtube.com/watch?v=cNbAPdz04UE"
+    "trailer": "https://www.youtube.com/watch?v=cNbAPdz04UE",
+    "verificado": true
   },
   "el ultimo gran golpe": {
     "anio": "2026",
@@ -981,32 +947,8 @@
     "titulo": "El último gran golpe",
     "titulo_original": "The Get Out",
     "tmdb_id": 1279493,
-    "trailer": ""
-  },
-  "engendro": {
-    "anio": "1977",
-    "backdrop": "https://image.tmdb.org/t/p/w780/UJZePu7YMnmj4B6d7ilmXMI0c5.jpg",
-    "director": "Donald Cammell",
-    "duracion": 95,
-    "elenco": [
-      "Julie Christie",
-      "Fritz Weaver",
-      "Gerrit Graham"
-    ],
-    "generos": [
-      "Terror",
-      "Ciencia ficción"
-    ],
-    "paises": [
-      "United States of America"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/tmu0cKX4w4X1jTuFGSFWVjyh13X.jpg",
-    "score": 5.9,
-    "sinopsis": "Susan Harris está sola en casa cuando, de repente, la puerta se cierra con llave, las ventanas se cierran de golpe y el teléfono deja de funcionar. Susan ha sido atrapada por un intruso… pero no se trata de un matón ordinario. No, el intruso es un ordenador llamado Proteus, un cerebro artificial que ha aprendido a razonar. Y a aterrorizar.",
-    "titulo": "Engendro mecánico",
-    "titulo_original": "Demon Seed",
-    "tmdb_id": 18775,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "entrega al limite": {
     "anio": "2026",
@@ -1033,7 +975,8 @@
     "titulo": "Entrega al límite",
     "titulo_original": "Runner",
     "tmdb_id": 1377237,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "escondida en mi cabeza": {
     "anio": "2026",
@@ -1058,63 +1001,8 @@
     "titulo": "Escondida en mi cabeza",
     "titulo_original": "Escondida en mi cabeza",
     "tmdb_id": 1760646,
-    "trailer": ""
-  },
-  "escuela de monstruos": {
-    "anio": "2020",
-    "backdrop": "https://image.tmdb.org/t/p/w780/lvNQKZUsw7pg79CROCFlIk8PT67.jpg",
-    "director": "Leopoldo Aguilar",
-    "duracion": 80,
-    "elenco": [
-      "Jamie Bell",
-      "Ruby Rose",
-      "Idzi Dutkiewicz"
-    ],
-    "generos": [
-      "Animación",
-      "Aventura",
-      "Ciencia ficción",
-      "Fantasía",
-      "Terror"
-    ],
-    "paises": [
-      "Mexico",
-      "United Kingdom",
-      "Canada"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/oEGs9e5O42grRG2boT9BhjEAYT0.jpg",
-    "score": 6.0,
-    "sinopsis": "Un inteligente estudiante de secundaria de 15 años es trasladado inesperadamente a un internado donde abre un portal de monstruos de otra dimensión.",
-    "titulo": "Academia Cranston: Escuela de Monstruos",
-    "titulo_original": "Cranston Academy: Monster Zone",
-    "tmdb_id": 627661,
-    "trailer": ""
-  },
-  "estacion zombie": {
-    "anio": "2023",
-    "backdrop": "https://image.tmdb.org/t/p/w780/tqfCPKN92JSXAz5VU33N2yTQef7.jpg",
-    "director": "이수성",
-    "duracion": 81,
-    "elenco": [
-      "지일주",
-      "박지연",
-      "탁트인"
-    ],
-    "generos": [
-      "Terror",
-      "Drama",
-      "Acción"
-    ],
-    "paises": [
-      "South Korea"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/wj2ktqf6hSgZG0MwIrkAarKGRBV.jpg",
-    "score": 5.4,
-    "sinopsis": "Los ciudadanos del lujoso barrio de Gangnam, en Seúl, comienzan a experimentar síntomas inusuales y aterradores, convirtiéndose en criaturas inhumanas, y sólo unos pocos supervivientes tienen la posibilidad de salir con vida.",
-    "titulo": "Gangnam Zombie",
-    "titulo_original": "강남좀비",
-    "tmdb_id": 996525,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "evil dead en llamas": {
     "anio": "2026",
@@ -1139,7 +1027,8 @@
     "titulo": "Posesión infernal: En llamas",
     "titulo_original": "Evil Dead Burn",
     "tmdb_id": 1212763,
-    "trailer": "https://www.youtube.com/watch?v=xs9rmpoEzNs"
+    "trailer": "https://www.youtube.com/watch?v=xs9rmpoEzNs",
+    "verificado": true
   },
   "evil dead en llamas 23 10 minions y monstruos": null,
   "godzilla minus zero": {
@@ -1166,33 +1055,8 @@
     "titulo": "Godzilla Minus Zero",
     "titulo_original": "ゴジラ-0.0",
     "tmdb_id": 1381071,
-    "trailer": ""
-  },
-  "godzilla minus zero minus color": {
-    "anio": "2023",
-    "backdrop": "https://image.tmdb.org/t/p/w780/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
-    "director": "Takashi Yamazaki",
-    "duracion": 125,
-    "elenco": [
-      "Ryunosuke Kamiki",
-      "Minami Hamabe",
-      "山田裕貴"
-    ],
-    "generos": [
-      "Ciencia ficción",
-      "Terror",
-      "Acción"
-    ],
-    "paises": [
-      "Japan"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
-    "score": 7.632,
-    "sinopsis": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
-    "titulo": "Godzilla Minus One",
-    "titulo_original": "ゴジラ-1.0",
-    "tmdb_id": 940721,
-    "trailer": "https://www.youtube.com/watch?v=c1UId9OrvN0"
+    "trailer": "",
+    "verificado": true
   },
   "guardianes del museo 2": {
     "anio": "2026",
@@ -1216,7 +1080,8 @@
     "titulo": "Gatos en el museo 2: Tesoros de Egipto",
     "titulo_original": "Коты Эрмитажа 2. Тайна египетского зала",
     "tmdb_id": 1264821,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "hangar rojo": {
     "anio": "2026",
@@ -1244,7 +1109,8 @@
     "titulo": "Hangar Rojo",
     "titulo_original": "Hangar Rojo",
     "tmdb_id": 1563588,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "hechizo bienvenidos a hexe": {
     "anio": "2026",
@@ -1273,7 +1139,8 @@
     "titulo": "Hechizo: Bienvenidos a Hexe",
     "titulo_original": "Hexed",
     "tmdb_id": 1538497,
-    "trailer": "https://www.youtube.com/watch?v=wkr5TpxKOTw"
+    "trailer": "https://www.youtube.com/watch?v=wkr5TpxKOTw",
+    "verificado": true
   },
   "hechizo de amor la magia continua": {
     "anio": "2026",
@@ -1299,7 +1166,8 @@
     "titulo": "Prácticamente magia 2",
     "titulo_original": "Practical Magic 2",
     "tmdb_id": 1302904,
-    "trailer": "https://www.youtube.com/watch?v=UOmntM7mHI8"
+    "trailer": "https://www.youtube.com/watch?v=UOmntM7mHI8",
+    "verificado": true
   },
   "heidi el rescate del lince": {
     "anio": "2025",
@@ -1329,7 +1197,8 @@
     "titulo": "Heidi. El rescate del lince",
     "titulo_original": "Heidi - Die Legende vom Luchs",
     "tmdb_id": 944931,
-    "trailer": "https://www.youtube.com/watch?v=X3PT_diGpJM"
+    "trailer": "https://www.youtube.com/watch?v=X3PT_diGpJM",
+    "verificado": true
   },
   "hermanados": {
     "anio": "2024",
@@ -1351,7 +1220,8 @@
     "titulo": "Hermanados",
     "titulo_original": "Hermanados",
     "tmdb_id": 1367749,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "hope": {
     "anio": "2026",
@@ -1377,7 +1247,8 @@
     "titulo": "Hope",
     "titulo_original": "호프",
     "tmdb_id": 1058424,
-    "trailer": "https://www.youtube.com/watch?v=l9egJLscA0U"
+    "trailer": "https://www.youtube.com/watch?v=l9egJLscA0U",
+    "verificado": true
   },
   "insaciable": {
     "anio": "2026",
@@ -1403,7 +1274,8 @@
     "titulo": "Insaciable",
     "titulo_original": "Saccharine",
     "tmdb_id": 1363387,
-    "trailer": "https://www.youtube.com/watch?v=WuLd6f3ylAI"
+    "trailer": "https://www.youtube.com/watch?v=WuLd6f3ylAI",
+    "verificado": true
   },
   "jackass la ultima y nos vamos": {
     "anio": "2026",
@@ -1429,31 +1301,8 @@
     "titulo": "Jackass: Lo mejor para el final",
     "titulo_original": "Jackass: Best and Last",
     "tmdb_id": 1612018,
-    "trailer": "https://www.youtube.com/watch?v=1Wd2Awev2jk"
-  },
-  "ju on el grito": {
-    "anio": "2014",
-    "backdrop": "https://image.tmdb.org/t/p/w780/8v7CBqnCIyaQejMV8rh87NjX5sE.jpg",
-    "director": "落合正幸",
-    "duracion": 91,
-    "elenco": [
-      "Nozomi Sasaki",
-      "青柳翔",
-      "トリンドル玲奈"
-    ],
-    "generos": [
-      "Terror"
-    ],
-    "paises": [
-      "Japan"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/wJHee7DW3NACAsBXsEqlTofbb0Q.jpg",
-    "score": 6.0,
-    "sinopsis": "Una maestra de escuela llamada Yui visita la casa de un chico llamado Toshio Saeki, que ha estado ausente del colegio por un largo periodo de tiempo. Cuando llega, revive el terrible drama que se produjo en el hogar de Saeki hace 10 años. Una caja de carton en un armario es la clave para revelar una verdad oculta por mucho tiempo.",
-    "titulo": "Ju-on: Beginning of the End",
-    "titulo_original": "呪怨－終わりの始まり－",
-    "tmdb_id": 259233,
-    "trailer": "https://www.youtube.com/watch?v=Hvw5oOiIpHo"
+    "trailer": "https://www.youtube.com/watch?v=1Wd2Awev2jk",
+    "verificado": true
   },
   "jue 12 30 17 30 20 00 el diablo viste a la moda 2": null,
   "jueves a viernes 21 30 minions y monstruos": null,
@@ -1479,7 +1328,8 @@
     "titulo": "Whalefall",
     "titulo_original": "Whalefall",
     "tmdb_id": 1255833,
-    "trailer": "https://www.youtube.com/watch?v=5webTf9wplE"
+    "trailer": "https://www.youtube.com/watch?v=5webTf9wplE",
+    "verificado": true
   },
   "la caja del demonio": {
     "anio": "2026",
@@ -1505,7 +1355,8 @@
     "titulo": "Lockbox",
     "titulo_original": "Lockbox",
     "tmdb_id": 1500890,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la casa": {
     "anio": "2026",
@@ -1529,7 +1380,8 @@
     "titulo": "La casa",
     "titulo_original": "La casa",
     "tmdb_id": 1568759,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la cena": {
     "anio": "2000",
@@ -1551,7 +1403,8 @@
     "titulo": "La cena",
     "titulo_original": "La cena",
     "tmdb_id": 1314386,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la guerra de los ultimos": {
     "anio": "2026",
@@ -1577,7 +1430,8 @@
     "titulo": "La constelación del perro",
     "titulo_original": "The Dog Stars",
     "tmdb_id": 1384216,
-    "trailer": "https://www.youtube.com/watch?v=a8qEBr7eYmc"
+    "trailer": "https://www.youtube.com/watch?v=a8qEBr7eYmc",
+    "verificado": true
   },
   "la invitacion": {
     "anio": "2026",
@@ -1603,7 +1457,8 @@
     "titulo": "La invitación",
     "titulo_original": "The Invite",
     "tmdb_id": 950028,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la isla olvidada": {
     "anio": "2026",
@@ -1631,7 +1486,8 @@
     "titulo": "La isla olvidada",
     "titulo_original": "Forgotten Island",
     "tmdb_id": 1465063,
-    "trailer": "https://www.youtube.com/watch?v=uW2uWXiBpIs"
+    "trailer": "https://www.youtube.com/watch?v=uW2uWXiBpIs",
+    "verificado": true
   },
   "la muerte de robin hood": {
     "anio": "2026",
@@ -1657,7 +1513,8 @@
     "titulo": "La muerte de Robin Hood",
     "titulo_original": "The Death of Robin Hood",
     "tmdb_id": 1284465,
-    "trailer": "https://www.youtube.com/watch?v=PJqvdmKERw8"
+    "trailer": "https://www.youtube.com/watch?v=PJqvdmKERw8",
+    "verificado": true
   },
   "la navidad de la familia garcia": {
     "anio": "2026",
@@ -1681,7 +1538,8 @@
     "titulo": "La Navidad de la familia García",
     "titulo_original": "La Navidad de la familia García",
     "tmdb_id": 1856547,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la negociacion": {
     "anio": "2018",
@@ -1699,7 +1557,8 @@
     "titulo": "La Negociación",
     "titulo_original": "La Negociación",
     "tmdb_id": 565581,
-    "trailer": "https://www.youtube.com/watch?v=aRqznWxbPSo"
+    "trailer": "https://www.youtube.com/watch?v=aRqznWxbPSo",
+    "verificado": true
   },
   "la noche del demonio estan entre nosotros": {
     "anio": "2026",
@@ -1724,7 +1583,8 @@
     "titulo": "Insidious: Fuera del más allá",
     "titulo_original": "Insidious: Out of the Further",
     "tmdb_id": 1291595,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la nueva focker": {
     "anio": "2026",
@@ -1749,7 +1609,8 @@
     "titulo": "Ahora los suegros son ellos",
     "titulo_original": "Focker In-Law",
     "tmdb_id": 1400336,
-    "trailer": "https://www.youtube.com/watch?v=j0MROuSV-pA"
+    "trailer": "https://www.youtube.com/watch?v=j0MROuSV-pA",
+    "verificado": true
   },
   "la odisea": {
     "anio": "2026",
@@ -1776,33 +1637,8 @@
     "titulo": "La Odisea",
     "titulo_original": "The Odyssey",
     "tmdb_id": 1368337,
-    "trailer": ""
-  },
-  "la psicopata": {
-    "anio": "2008",
-    "backdrop": null,
-    "director": "Luis Mena",
-    "duracion": 127,
-    "elenco": [
-      "Jainer Sandi",
-      "Luis Mena",
-      "Allen Carvajal"
-    ],
-    "generos": [
-      "Drama",
-      "Suspense",
-      "Terror"
-    ],
-    "paises": [
-      "Costa Rica"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/pze9PW75lkLkGrn5NDsp43eq6Rj.jpg",
-    "score": 0.0,
-    "sinopsis": "",
-    "titulo": "El Psicópata - El Triángulo de la Muerte",
-    "titulo_original": "El Psicópata - El Triángulo de la Muerte",
-    "tmdb_id": 1082072,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la ultima entrega": {
     "anio": "1993",
@@ -1826,7 +1662,8 @@
     "titulo": "La Ultima Entrega",
     "titulo_original": "La Ultima Entrega",
     "tmdb_id": 1609583,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "la vida es asi": {
     "anio": "1942",
@@ -1852,7 +1689,8 @@
     "titulo": "La vida es así",
     "titulo_original": "Tortilla Flat",
     "tmdb_id": 79372,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "leviticus ritual de sangre": {
     "anio": "2026",
@@ -1878,7 +1716,8 @@
     "titulo": "Leviticus",
     "titulo_original": "Leviticus",
     "tmdb_id": 1564614,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "los colores del tiempo": {
     "anio": "2025",
@@ -1904,7 +1743,8 @@
     "titulo": "Los colores del tiempo",
     "titulo_original": "La Venue de l'avenir",
     "tmdb_id": 1235304,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "los domingos": {
     "anio": "2025",
@@ -1929,7 +1769,8 @@
     "titulo": "Los domingos",
     "titulo_original": "Los domingos",
     "tmdb_id": 1443576,
-    "trailer": "https://www.youtube.com/watch?v=yyLrtKGQ5KA"
+    "trailer": "https://www.youtube.com/watch?v=yyLrtKGQ5KA",
+    "verificado": true
   },
   "los juegos del hambre amanecer en la cosecha": {
     "anio": "2026",
@@ -1956,7 +1797,8 @@
     "titulo": "Los Juegos del Hambre: Amanecer en la cosecha",
     "titulo_original": "The Hunger Games: Sunrise on the Reaping",
     "tmdb_id": 1300968,
-    "trailer": "https://www.youtube.com/watch?v=71wxo7pAKVE"
+    "trailer": "https://www.youtube.com/watch?v=71wxo7pAKVE",
+    "verificado": true
   },
   "los juegos del hambre en llamas": {
     "anio": "2013",
@@ -1982,7 +1824,8 @@
     "titulo": "Los Juegos del Hambre: En llamas",
     "titulo_original": "The Hunger Games: Catching Fire",
     "tmdb_id": 101299,
-    "trailer": "https://www.youtube.com/watch?v=0KKwAWsh9TQ"
+    "trailer": "https://www.youtube.com/watch?v=0KKwAWsh9TQ",
+    "verificado": true
   },
   "los otros": {
     "anio": "2001",
@@ -2010,7 +1853,8 @@
     "titulo": "Los Otros",
     "titulo_original": "The Others",
     "tmdb_id": 1933,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "madre siniestra": {
     "anio": "2026",
@@ -2035,7 +1879,8 @@
     "titulo": "La otra madre",
     "titulo_original": "Other Mommy",
     "tmdb_id": 1400837,
-    "trailer": "https://www.youtube.com/watch?v=ocV7K_B67lQ"
+    "trailer": "https://www.youtube.com/watch?v=ocV7K_B67lQ",
+    "verificado": true
   },
   "maltratada": {
     "anio": "2026",
@@ -2057,7 +1902,8 @@
     "titulo": "Maltratada",
     "titulo_original": "Maltratada",
     "tmdb_id": 1787995,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "mi vecino totoro": {
     "anio": "1988",
@@ -2083,7 +1929,8 @@
     "titulo": "Mi vecino Totoro",
     "titulo_original": "となりのトトロ",
     "tmdb_id": 8392,
-    "trailer": "https://www.youtube.com/watch?v=BjeBG8Xrci8"
+    "trailer": "https://www.youtube.com/watch?v=BjeBG8Xrci8",
+    "verificado": true
   },
   "michael": {
     "anio": "2026",
@@ -2108,7 +1955,8 @@
     "titulo": "Michael",
     "titulo_original": "Michael",
     "tmdb_id": 936075,
-    "trailer": "https://www.youtube.com/watch?v=o1HQSh6zZ8s"
+    "trailer": "https://www.youtube.com/watch?v=o1HQSh6zZ8s",
+    "verificado": true
   },
   "minions y monstruos": null,
   "minotauro": {
@@ -2139,7 +1987,8 @@
     "titulo": "Minotauro",
     "titulo_original": "Minotaure",
     "tmdb_id": 848700,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "moana": {
     "anio": "2026",
@@ -2166,7 +2015,8 @@
     "titulo": "Vaiana",
     "titulo_original": "Moana",
     "tmdb_id": 1108427,
-    "trailer": "https://www.youtube.com/watch?v=hAGDSmLpjFM"
+    "trailer": "https://www.youtube.com/watch?v=hAGDSmLpjFM",
+    "verificado": true
   },
   "oasis don t look back in anger": {
     "anio": "2026",
@@ -2192,7 +2042,8 @@
     "titulo": "Oasis: Don't Look Back in Anger",
     "titulo_original": "Oasis: Don't Look Back in Anger",
     "tmdb_id": 1447853,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "obsesion": {
     "anio": "2026",
@@ -2218,7 +2069,8 @@
     "titulo": "Obsesión",
     "titulo_original": "Obsession",
     "tmdb_id": 1339713,
-    "trailer": "https://www.youtube.com/watch?v=5MBu6Xhuj38"
+    "trailer": "https://www.youtube.com/watch?v=5MBu6Xhuj38",
+    "verificado": true
   },
   "obsesion 12 14 10 18 30 obsesion": null,
   "one piece doble aventura": {
@@ -2238,7 +2090,8 @@
     "titulo": "One Piece: Doble Aventura",
     "titulo_original": "One Piece: Doble Aventura",
     "tmdb_id": 1858632,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "one piece la pelicula": {
     "anio": "2000",
@@ -2266,7 +2119,8 @@
     "titulo": "One Piece: La película",
     "titulo_original": "ワンピース",
     "tmdb_id": 19576,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "paw patrol la dino pelicula": {
     "anio": "2026",
@@ -2294,7 +2148,8 @@
     "titulo": "La Patrulla Canina: La dino película",
     "titulo_original": "PAW Patrol: The Dino Movie",
     "tmdb_id": 1185806,
-    "trailer": "https://www.youtube.com/watch?v=N-jJORZ3TF4"
+    "trailer": "https://www.youtube.com/watch?v=N-jJORZ3TF4",
+    "verificado": true
   },
   "pepita la pistolera": {
     "anio": "2026",
@@ -2321,7 +2176,8 @@
     "titulo": "Pepita la pistolera",
     "titulo_original": "Pepita la pistolera",
     "tmdb_id": 1634739,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "pinocho sin cuerdas": {
     "anio": "2026",
@@ -2347,40 +2203,8 @@
     "titulo": "Pinocho: Desatado",
     "titulo_original": "Pinocchio: Unstrung",
     "tmdb_id": 1232569,
-    "trailer": "https://www.youtube.com/watch?v=NPLgD0dNQ8c"
-  },
-  "por el bien de adam": {
-    "anio": "2013",
-    "backdrop": "https://image.tmdb.org/t/p/w780/pf4SWYA5LH0Byho5PusLTtfZljq.jpg",
-    "director": "Felix Herngren",
-    "duracion": 114,
-    "elenco": [
-      "Robert Gustafsson",
-      "Iwar Wiklander",
-      "David Wiberg"
-    ],
-    "generos": [
-      "Aventura",
-      "Comedia",
-      "Drama"
-    ],
-    "paises": [
-      "Sweden",
-      "Hungary",
-      "Croatia",
-      "Turkey",
-      "Denmark",
-      "Netherlands",
-      "United States of America",
-      "France"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/qLspQ1VFWeR4tFPnXCZwih2qjBv.jpg",
-    "score": 6.816,
-    "sinopsis": "Allan Karlsson acaba de cumplir 100 años. Durante su larga vida, le han pasado muchas cosas y ha conocido a mucha gente. Puede presumir de haberse encontrado con personas de todo tipo, como, por ejemplo, Franco, Churchill, Stalin o incluso con la mujer de Mao, con la que estableció una comprometedora amistad. Por si eso no fuese suficiente, Allan también participó en la creación de la bomba atómica, ayudando a Oppenheimer a elaborarla, y trabajó como agente de la CIA, aparte de otras muchas actividades peligrosas que hicieron de su vida toda una aventura.",
-    "titulo": "El abuelo que saltó por la ventana y se largó",
-    "titulo_original": "Hundraåringen som klev ut genom fönstret och försvann",
-    "tmdb_id": 145247,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=NPLgD0dNQ8c",
+    "verificado": true
   },
   "puedes verlo todo": {
     "anio": "2026",
@@ -2404,7 +2228,8 @@
     "titulo": "Puedes verlo todo",
     "titulo_original": "You Can See Everything",
     "tmdb_id": 1765072,
-    "trailer": "https://www.youtube.com/watch?v=-B-gh1BlS4w"
+    "trailer": "https://www.youtube.com/watch?v=-B-gh1BlS4w",
+    "verificado": true
   },
   "que dios perdona a todos": null,
   "queres ser mi hijo": {
@@ -2431,7 +2256,8 @@
     "titulo": "¿Querés ser mi hijo?",
     "titulo_original": "¿Querés ser mi hijo?",
     "tmdb_id": 1779106,
-    "trailer": "https://www.youtube.com/watch?v=3CqnPGRLaF0"
+    "trailer": "https://www.youtube.com/watch?v=3CqnPGRLaF0",
+    "verificado": true
   },
   "quiero tu sexo": {
     "anio": "2026",
@@ -2455,7 +2281,8 @@
     "titulo": "Quiero Tu Sexo",
     "titulo_original": "I Want Your Sex",
     "tmdb_id": 1288059,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "ramayana el nacimiento de una leyenda": {
     "anio": "2026",
@@ -2482,7 +2309,8 @@
     "titulo": "Ramayana: El Nacimiento de una Leyenda",
     "titulo_original": "रामायणम्",
     "tmdb_id": 656908,
-    "trailer": "https://www.youtube.com/watch?v=tPf0_b026Ck"
+    "trailer": "https://www.youtube.com/watch?v=tPf0_b026Ck",
+    "verificado": true
   },
   "realmente amor": {
     "anio": "2003",
@@ -2509,7 +2337,8 @@
     "titulo": "Love Actually",
     "titulo_original": "Love Actually",
     "tmdb_id": 508,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "recen por mi la historia de francisco": {
     "anio": "2025",
@@ -2531,7 +2360,8 @@
     "titulo": "Recen por mí: la historia de Francisco",
     "titulo_original": "Recen por mí: la historia de Francisco",
     "tmdb_id": 1510295,
-    "trailer": "https://www.youtube.com/watch?v=vUrr8oRNmP4"
+    "trailer": "https://www.youtube.com/watch?v=vUrr8oRNmP4",
+    "verificado": true
   },
   "relajadas y muy peligrosas": {
     "anio": "2026",
@@ -2555,7 +2385,8 @@
     "titulo": "Relajadas y muy peligrosas",
     "titulo_original": "Spa Weekend",
     "tmdb_id": 1341138,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "resident evil noche cero": {
     "anio": "2026",
@@ -2582,7 +2413,8 @@
     "titulo": "Resident Evil",
     "titulo_original": "Resident Evil",
     "tmdb_id": 1423191,
-    "trailer": "https://www.youtube.com/watch?v=d6oszs7f5aI"
+    "trailer": "https://www.youtube.com/watch?v=d6oszs7f5aI",
+    "verificado": true
   },
   "sacrificio los elegidos": {
     "anio": "2026",
@@ -2611,7 +2443,8 @@
     "titulo": "Sacrificio",
     "titulo_original": "Sacrifice",
     "tmdb_id": 1284186,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "scary movie terrorificamente incorrecta": {
     "anio": "2026",
@@ -2635,7 +2468,8 @@
     "titulo": "Scary Movie",
     "titulo_original": "Scary Movie",
     "tmdb_id": 1273221,
-    "trailer": "https://www.youtube.com/watch?v=kLZ7PGp7ZL0"
+    "trailer": "https://www.youtube.com/watch?v=kLZ7PGp7ZL0",
+    "verificado": true
   },
   "sensatez y sentimiento": {
     "anio": "2026",
@@ -2661,32 +2495,8 @@
     "titulo": "Sentido y sensibilidad",
     "titulo_original": "Sense and Sensibility",
     "tmdb_id": 1503762,
-    "trailer": "https://www.youtube.com/watch?v=GMwdcpKOOyY"
-  },
-  "sensatez y sentimientos": {
-    "anio": "1995",
-    "backdrop": "https://image.tmdb.org/t/p/w780/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
-    "director": "Ang Lee",
-    "duracion": 131,
-    "elenco": [
-      "Emma Thompson",
-      "Kate Winslet",
-      "Alan Rickman"
-    ],
-    "generos": [
-      "Drama",
-      "Romance"
-    ],
-    "paises": [
-      "United States of America"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/eAhOt2FExPlLRtkln6mAZEOFU3T.jpg",
-    "score": 7.416,
-    "sinopsis": "Inglaterra, siglo XIX. Dos hermanas completamente distintas: una, pura razón y sentido común; la otra, pura sensibilidad y pasión, se enfrentan al amor y a las adversidades de la vida. Al morir su padre, deben abandonar su hogar, que pasa a manos de un hermanastro, hijo del primer matrimonio de su padre. Se mudan al campo y, allí, tendrán experiencias amorosas que producirán en ellas un cambio profundo.",
-    "titulo": "Sentido y sensibilidad",
-    "titulo_original": "Sense and Sensibility",
-    "tmdb_id": 4584,
-    "trailer": ""
+    "trailer": "https://www.youtube.com/watch?v=GMwdcpKOOyY",
+    "verificado": true
   },
   "shaun el cordero el monstruo de mossy bottom": {
     "anio": "2026",
@@ -2714,29 +2524,10 @@
     "titulo": "La oveja Shaun: Misión calabaza",
     "titulo_original": "Shaun the Sheep: The Beast of Mossy Bottom",
     "tmdb_id": 1477104,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "sia nostalgia por el presente": null,
-  "solo por una noche": {
-    "anio": "",
-    "backdrop": null,
-    "director": "Leonardo Marín Núñez",
-    "duracion": 22,
-    "elenco": [
-      "Emma Yesica Duvali"
-    ],
-    "generos": [],
-    "paises": [
-      "Mexico"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w342/eYrFjBcRk2zD7Tx6qnduoUhWdCq.jpg",
-    "score": 0.0,
-    "sinopsis": "",
-    "titulo": "Sólo por una noche: Yesica Duvali",
-    "titulo_original": "Sólo por una noche: Yesica Duvali",
-    "tmdb_id": 1273495,
-    "trailer": ""
-  },
   "spider man un nuevo dia": {
     "anio": "2026",
     "backdrop": "https://image.tmdb.org/t/p/w780/vjMvFSmGUxEtqVdaZgvFee9XkZl.jpg",
@@ -2761,7 +2552,8 @@
     "titulo": "Spider-Man: Brand New Day",
     "titulo_original": "Spider-Man: Brand New Day",
     "tmdb_id": 969681,
-    "trailer": "https://www.youtube.com/watch?v=o8EccyRIwQQ"
+    "trailer": "https://www.youtube.com/watch?v=o8EccyRIwQQ",
+    "verificado": true
   },
   "star wars the mandalorian grogu": {
     "anio": "2026",
@@ -2776,7 +2568,8 @@
     "sinopsis": "Continuación de la serie \"The Mandalorian\" en forma de película. El Imperio ha caído y los señores de la guerra imperiales siguen dispersos por toda la galaxia. Mientras la incipiente Nueva República trabaja para proteger todo por lo que luchó la Rebelión, ha reclutado la ayuda del legendario cazarrecompensas mandaloriano Din Djarin y su joven aprendiz Grogu.",
     "titulo": "The Mandalorian and Grogu",
     "titulo_original": "The Mandalorian and Grogu",
-    "tmdb_id": 1228710
+    "tmdb_id": 1228710,
+    "verificado": true
   },
   "street fighter": {
     "anio": "2026",
@@ -2802,7 +2595,8 @@
     "titulo": "Street Fighter",
     "titulo_original": "Street Fighter",
     "tmdb_id": 1153576,
-    "trailer": "https://www.youtube.com/watch?v=-MJAfIMUQ5s"
+    "trailer": "https://www.youtube.com/watch?v=-MJAfIMUQ5s",
+    "verificado": true
   },
   "su propio infierno": {
     "anio": "2026",
@@ -2830,7 +2624,8 @@
     "titulo": "Su propio infierno",
     "titulo_original": "Her Private Hell",
     "tmdb_id": 1469342,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "super mario galaxy": {
     "anio": "2026",
@@ -2859,7 +2654,8 @@
     "titulo": "Super Mario Galaxy la película",
     "titulo_original": "The Super Mario Galaxy Movie",
     "tmdb_id": 1226863,
-    "trailer": "https://www.youtube.com/watch?v=Hz57G2KaAp8"
+    "trailer": "https://www.youtube.com/watch?v=Hz57G2KaAp8",
+    "verificado": true
   },
   "supergirl": {
     "anio": "2026",
@@ -2885,7 +2681,8 @@
     "titulo": "Supergirl",
     "titulo_original": "Supergirl",
     "tmdb_id": 1081003,
-    "trailer": "https://www.youtube.com/watch?v=rjT2Naumaoo"
+    "trailer": "https://www.youtube.com/watch?v=rjT2Naumaoo",
+    "verificado": true
   },
   "tadeo jones y la lampara maravillosa": {
     "anio": "2026",
@@ -2911,7 +2708,8 @@
     "titulo": "Tadeo Jones y La Lámpara Maravillosa",
     "titulo_original": "Tadeo Jones y La Lámpara Maravillosa",
     "tmdb_id": 1187326,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "terminator 2 el juicio final": {
     "anio": "1991",
@@ -2938,7 +2736,8 @@
     "titulo": "Terminator 2: El juicio final",
     "titulo_original": "Terminator 2: Judgment Day",
     "tmdb_id": 280,
-    "trailer": "https://www.youtube.com/watch?v=VQd38bFMoIg"
+    "trailer": "https://www.youtube.com/watch?v=VQd38bFMoIg",
+    "verificado": true
   },
   "terror en el amazonas": {
     "anio": "2026",
@@ -2965,7 +2764,8 @@
     "titulo": "Boiuna: La leyenda del Amazonas",
     "titulo_original": "Beware Boiúna",
     "tmdb_id": 1244523,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "tiempos de ilusion": {
     "anio": "2026",
@@ -2990,7 +2790,8 @@
     "titulo": "Tiempos de ilusión",
     "titulo_original": "Juste une illusion",
     "tmdb_id": 1404684,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "tierra de mi padre": {
     "anio": "2026",
@@ -3019,7 +2820,8 @@
     "titulo": "Ojczyzna",
     "titulo_original": "Ojczyzna",
     "tmdb_id": 1437696,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "toy story 5": {
     "anio": "2026",
@@ -3046,7 +2848,8 @@
     "titulo": "Toy Story 5",
     "titulo_original": "Toy Story 5",
     "tmdb_id": 1084244,
-    "trailer": "https://www.youtube.com/watch?v=9_reo5Jl1OM"
+    "trailer": "https://www.youtube.com/watch?v=9_reo5Jl1OM",
+    "verificado": true
   },
   "tres adioses": {
     "anio": "2025",
@@ -3072,7 +2875,8 @@
     "titulo": "Tres adioses",
     "titulo_original": "Tre ciotole",
     "tmdb_id": 1433339,
-    "trailer": "https://www.youtube.com/watch?v=xOkvUm3dz5s"
+    "trailer": "https://www.youtube.com/watch?v=xOkvUm3dz5s",
+    "verificado": true
   },
   "tu corazon sera destrozado": {
     "anio": "2026",
@@ -3096,7 +2900,8 @@
     "titulo": "Tu corazón se romperá",
     "titulo_original": "Твоё сердце будет разбито",
     "tmdb_id": 1523145,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "una quinta en portugal": null,
   "verity la sombra del engano": null,
@@ -3123,7 +2928,8 @@
     "titulo": "Fall 2: Deadpoint",
     "titulo_original": "Fall 2: Deadpoint",
     "tmdb_id": 1101412,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "wildwood el bosque salvaje": {
     "anio": "2026",
@@ -3149,7 +2955,8 @@
     "titulo": "Wildwood: El Bosque Salvaje",
     "titulo_original": "Wildwood",
     "tmdb_id": 791523,
-    "trailer": "https://www.youtube.com/watch?v=qWX1ba0f-Qg"
+    "trailer": "https://www.youtube.com/watch?v=qWX1ba0f-Qg",
+    "verificado": true
   },
   "yo narciso": {
     "anio": "2026",
@@ -3174,7 +2981,8 @@
     "titulo": "Yo, narciso",
     "titulo_original": "Yo, narciso",
     "tmdb_id": 1698443,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   },
   "yo soy rocky": {
     "anio": "2026",
@@ -3200,7 +3008,8 @@
     "titulo": "Yo soy Rocky",
     "titulo_original": "I Play Rocky",
     "tmdb_id": 1286656,
-    "trailer": "https://www.youtube.com/watch?v=JtkPJREm_9o"
+    "trailer": "https://www.youtube.com/watch?v=JtkPJREm_9o",
+    "verificado": true
   },
   "zona cero": {
     "anio": "2009",
@@ -3222,6 +3031,7 @@
     "titulo": "Zona Cero",
     "titulo_original": "Zona Cero",
     "tmdb_id": 1300109,
-    "trailer": ""
+    "trailer": "",
+    "verificado": true
   }
 }
