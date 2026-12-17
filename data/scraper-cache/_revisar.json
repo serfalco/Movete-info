@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T11:59:53",
+  "generado": "2026-12-17T03:45:24",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-17",
@@ -23,6 +23,13 @@
       "otra_fuente": "21:00 (planilla)"
     },
     {
+      "dia": "2026-12-19",
+      "titulo": "La Noche de las Ferias",
+      "lugar": "Meridiano V",
+      "se_publica": "17:00 (genda)",
+      "otra_fuente": "16:00 (quehay)"
+    },
+    {
       "dia": "2026-12-20",
       "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
       "lugar": "Dynamo Teatro",
@@ -39,27 +46,6 @@
   ],
   "correcciones_de_rubro": [],
   "rubros_dudosos": [
-    {
-      "titulo": "El Sueño de Cacho y otros cuentos - Daniel López",
-      "lugar": "Centro Cultural Islas Malvinas - Museo Y Galería Fotográfica Mugafo",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Bicicleatada nocturna a la isla",
-      "lugar": "Plaza Moreno",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Cata de vermú",
-      "lugar": "Corner El Bar",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
     {
       "titulo": "Peroncho - Humor Político sin anestesia",
       "lugar": "Ateneo Néstor Kirchner",
@@ -82,6 +68,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Jueves gratuito en Casa Curutchet",
+      "lugar": "Casa Curutchet",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "La Deriva, Bienal de Arte",
       "lugar": "Pasaje Dardo Rocha",
       "fuente": "quehay",
@@ -89,29 +82,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "El Museo en tus sentidos",
+      "titulo": "Visita guiada al público general en Museo de La Plata",
       "lugar": "Museo de La Plata",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Zamba + Merienda con Ariela Santucci",
-      "lugar": "Las Musas de la Muzza",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Alumnas de la escuela de flamenco Lorena Barrionuevo",
-      "lugar": "Pasaje Dardo Rocha",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Miércoles Nocturna a Isla Santiago - La Plata Pedalea",
-      "lugar": "Plaza Moreno",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -124,8 +96,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Ladrons en Blondie",
-      "lugar": "Blondie Cultural",
+      "titulo": "Malén & Las Porkerías + La Freiza + Mina en Casa Unclan",
+      "lugar": "Casa Unclan",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -138,6 +110,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Santi Fernández junto a Edgar",
+      "lugar": "Jardín Primitivo",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Despedida de Año en ECENAA",
       "lugar": "ECENAA (Escuela de Canotaje)",
       "fuente": "quehay",
@@ -145,15 +124,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Malén & Las Porkerías + La Freiza + Mina en Casa Unclan",
-      "lugar": "Casa Unclan",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Santi Fernández junto a Edgar",
-      "lugar": "Jardín Primitivo",
+      "titulo": "Ladrons en Blondie",
+      "lugar": "Blondie Cultural",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -166,15 +138,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Karaoke del Show de Lucas - Despedimos el 2026",
-      "lugar": "Los Tres Chiflados Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Seattle Grunge LP - Show Eléctrico",
-      "lugar": "Esquina América",
+      "titulo": "El peso del silencio (proyección especial)",
+      "lugar": "Centro Cultural Leonardo Favio",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -187,8 +152,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "La Plata Reggae Jam - Despedida de Año",
-      "lugar": "Azulunala",
+      "titulo": "Seattle Grunge LP - Show Eléctrico",
+      "lugar": "Esquina América",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Karaoke del Show de Lucas - Despedimos el 2026",
+      "lugar": "Los Tres Chiflados Bar",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -201,6 +173,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "La Plata Reggae Jam - Despedida de Año",
+      "lugar": "Azulunala",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Rolo della Croce & Juani Puente",
       "lugar": "Entre Pueblos City Bell",
       "fuente": "quehay",
@@ -208,8 +187,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Santi Fernández (solista)",
-      "lugar": "Wild Hops City Bell",
+      "titulo": "Oscar Belondi (La Repandilla) en Skal Resto-Bar",
+      "lugar": "Skål Bar",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -222,6 +201,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Última Cena Show del 2026 (Mala Fama, Raúl Ramírez y Hugo Barrera)",
+      "lugar": "Quinta Las Golondrinas",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "No Signal Club",
       "lugar": "Bye Henry Diagonal",
       "fuente": "quehay",
@@ -229,8 +215,22 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Última Cena Show del 2026 (Mala Fama, Raúl Ramírez y Hugo Barrera)",
-      "lugar": "Quinta Las Golondrinas",
+      "titulo": "Santi Fernández (solista)",
+      "lugar": "Wild Hops City Bell",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Papá Noel en el Pesebre del Palacio Municipal",
+      "lugar": "Pesebre del Palacio Municipal",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Metal Fest La Plata: Villanueva, Sepulcro y Asedio",
+      "lugar": "La Macacha Casa Cultural",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -250,15 +250,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Metal Fest La Plata: Villanueva, Sepulcro y Asedio",
-      "lugar": "La Macacha Casa Cultural",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Canciones de Autoras",
-      "lugar": "La Caipo",
+      "titulo": "Green River Band: homenaje a Creedence",
+      "lugar": "Bye Henry Av. 44",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -271,20 +264,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Picado Fino en Casa Cuchá!",
-      "lugar": "Casa Cuchá - Asociación Profesional de Músicos (APM)",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Green River Band: homenaje a Creedence",
-      "lugar": "Bye Henry Av. 44",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Chau 2026 - Show despedida (Los Condes)",
       "lugar": "Parda Cerveza Artesanal",
       "fuente": "quehay",
@@ -292,15 +271,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Oleaje",
-      "lugar": "complejo chacarita",
+      "titulo": "Picado Fino en Casa Cuchá!",
+      "lugar": "Casa Cuchá - Asociación Profesional de Músicos (APM)",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Nélida Corralón",
-      "lugar": "Casa Metro",
+      "titulo": "Canciones de Autoras",
+      "lugar": "La Caipo",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -313,13 +292,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Humorísimas: Despedí el año",
-      "lugar": "Buena Vista",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Los Charros Simplemente en Cortez",
       "lugar": "Cortez Bar",
       "fuente": "quehay",
@@ -327,8 +299,22 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Humorísimas: Despedí el año",
+      "lugar": "Buena Vista",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Tierra Tribal y Calibre en vivo",
       "lugar": "Pura Vida",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Salida de Observación de Aves - COA La Plata",
+      "lugar": "Terraplén Costero de Berisso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -369,6 +355,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Ultimo Vuelo",
+      "lugar": "Aero Club La Plata",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Sunset Fest",
       "lugar": "Estancia La María Inés",
       "fuente": "quehay",
@@ -383,15 +376,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Ultimo Vuelo",
-      "lugar": "Aero Club La Plata",
+      "titulo": "The Stable Sunset Festival: Emi Galvan",
+      "lugar": "The Stable",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "The Stable Sunset Festival: Emi Galvan",
-      "lugar": "The Stable",
+      "titulo": "Ned Ludd y Gypsy Monkeys en Un Buen Bar",
+      "lugar": "Un Buen Bar",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -411,6 +404,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Winona Riders",
+      "lugar": "Ciudad de Gatos",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Piano Bar - Máximo Rozenfeld",
       "lugar": "Casa Pulsar",
       "fuente": "quehay",
@@ -425,20 +425,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Winona Riders",
-      "lugar": "Ciudad de Gatos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Doña Flor y sus ritmicxs - Última fecha del año",
-      "lugar": "En Eso Estamos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Despedida del año: Raúl Ramírez (Granizo Rojo) y El Bloque Norteño",
       "lugar": "Sociedad de Fomento Barrio Lindo",
       "fuente": "quehay",
@@ -446,22 +432,22 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "El último show de Evvil (hasta el año que viene) junto a Macabra (MDQ) y A Ver Qué Pasa",
-      "lugar": "Pura Vida",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Carrera Nocturna 8K por el Terraplén Costero de Berisso",
-      "lugar": "Terraplén Costero de Berisso",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "El Destile 3",
       "lugar": "Licorería Atlántida",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "¡despidamos el AÑO Todos Juntos, Familia Ceye!",
+      "lugar": "Club CEYE (Centro de Estudiantes y Egresados)",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Delfino + Transeúntes en Trance",
+      "lugar": "Puerta B",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -481,15 +467,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "¡despidamos el AÑO Todos Juntos, Familia Ceye!",
-      "lugar": "Club CEYE (Centro de Estudiantes y Egresados)",
+      "titulo": "El último show de Evvil (hasta el año que viene) junto a Macabra (MDQ) y A Ver Qué Pasa",
+      "lugar": "Pura Vida",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Delfino + Transeúntes en Trance",
-      "lugar": "Puerta B",
+      "titulo": "Carrera Nocturna 8K por el Terraplén Costero de Berisso",
+      "lugar": "Terraplén Costero de Berisso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -511,6 +497,13 @@
     {
       "titulo": "Hasta Abajo",
       "lugar": "Club Hípico La Plata",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Agrupación Marilyn y Los Chicos de la Vía en Disco La Plata Retro",
+      "lugar": "Disco Retro La Plata",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -544,6 +537,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "¡Papá Noel llega a Bomberos!",
+      "lugar": "Cuartel Central de Bomberos Voluntarios de Ensenada",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Muestra de Fin de Año - Casa Sonora",
       "lugar": "Centro Cultural Los lobos",
       "fuente": "quehay",
@@ -558,6 +558,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Salí del Garaje 26: Gran Final - Dinosaurios Now",
+      "lugar": "Bar Cultura Raíces del Dawson",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Santi Fernández y la Flamante",
       "lugar": "Plaza Alsina",
       "fuente": "quehay",
@@ -565,8 +572,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Thessiniestros Presenta Hambre",
-      "lugar": "Ciudad de Gatos",
+      "titulo": "Domingo de visitas: Desobediente en Miraflores",
+      "lugar": "Miraflores",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -581,6 +588,13 @@
     {
       "titulo": "Agus Sutil y Rocío de la Tierra - No Pagode",
       "lugar": "Casa 52",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Thessiniestros Presenta Hambre",
+      "lugar": "Ciudad de Gatos",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -656,6 +670,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Navidad by Park",
+      "lugar": "Parque San Martín",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "El Cuartito del Pepa - Despedimos el año",
       "lugar": "Vermú",
       "fuente": "quehay",
@@ -712,29 +733,15 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
+      "lugar": "Garage 46",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Luna llena en el río",
       "lugar": "Isla Paulino",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "PokefanFest La Plata 2027",
-      "lugar": "Club Ateneo Popular - La unión Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "CIRCUS: Øostil + The Element",
-      "lugar": "Chacra El Descanso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
