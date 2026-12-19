@@ -54,7 +54,8 @@
 
   document.querySelectorAll("[data-share-page]").forEach((button) => {
     button.addEventListener("click", () => {
-      const message = `¡Che! Mirá qué hay para hacer esta semana en La Plata 🎭🎬\n${document.title}\n${window.location.href}\n— vía MoVeTe`;
+      const enlace = window.location.origin + window.location.pathname + "?utm_source=whatsapp&utm_medium=compartir";
+      const message = `¡Che! Mirá qué hay para hacer esta semana en La Plata 🎭🎬\n${document.title}\n${enlace}\n— vía MoVeTe`;
       const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
       window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     });
@@ -167,10 +168,24 @@
 
   // Visitas: una por página cargada, y de dónde vino la persona (Google,
   // Instagram, WhatsApp...). No se muestra en el sitio; se lee en D1.
+  // Los enlaces que publica MoVeTe (redes, newsletter, botón de WhatsApp,
+  // cartelera insertable) llevan ?utm_source=...: esa marca manda sobre el
+  // referrer, porque WhatsApp, Instagram y el mail no lo mandan y caían como
+  // "directo". Después se saca de la barra para que, si la persona comparte
+  // la dirección, la visita del amigo no se cuente con la misma marca.
   medir("visita", pagina);
   try {
+    const params = new URLSearchParams(window.location.search);
+    const marca = (params.get("utm_source") || "").toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 40);
     const ref = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, "") : "";
-    if (ref !== window.location.hostname.replace(/^www\./, "")) medir("origen", ref || "directo");
+    const propio = ref === window.location.hostname.replace(/^www\./, "");
+    if (marca && !propio) medir("origen", marca);
+    else if (!propio) medir("origen", ref || "directo");
+    if (marca && window.history.replaceState) {
+      ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((k) => params.delete(k));
+      const q = params.toString();
+      window.history.replaceState(window.history.state, "", pagina + (q ? "?" + q : "") + window.location.hash);
+    }
   } catch (e) {}
 
   document.addEventListener("click", (ev) => {
