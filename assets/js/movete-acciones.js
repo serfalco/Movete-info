@@ -73,7 +73,17 @@
 
   // --- WhatsApp --------------------------------------------------------------
   function whatsapp(texto) { window.open("https://wa.me/?text=" + encodeURIComponent(texto), "_blank", "noopener"); }
-  function textoEvento(e) { return "¿Vamos? 👇\n" + e.titulo + "\n" + cuando(e) + " · " + e.lugar + "\n" + e.link; }
+  // Enlaces de movete.info compartidos por WhatsApp: con marca, para que el
+  // contador propio sepa que la visita llegó por ahí (WhatsApp no manda referrer).
+  function marcado(link) {
+    try {
+      var u = new URL(link, location.href);
+      if (u.hostname.replace(/^www\./, "") !== "movete.info") return link;
+      u.search = "?utm_source=whatsapp&utm_medium=compartir"; u.hash = "";
+      return u.toString();
+    } catch (err) { return link; }
+  }
+  function textoEvento(e) { return "¿Vamos? 👇\n" + e.titulo + "\n" + cuando(e) + " · " + e.lugar + "\n" + marcado(e.link); }
 
   // --- Mi plan ---------------------------------------------------------------
   var boton = document.createElement("button");
@@ -117,7 +127,7 @@
       b.addEventListener("click", function () { alternar(plan[+b.dataset.i]); });
     });
     panel.querySelector('[data-p=wa]').addEventListener("click", function () {
-      whatsapp("Mi plan en La Plata 🎭\n\n" + plan.map(function (e) { return "• " + e.titulo + " — " + cuando(e) + ", " + e.lugar + "\n  " + e.link; }).join("\n") + "\n\nArmado en movete.info");
+      whatsapp("Mi plan en La Plata 🎭\n\n" + plan.map(function (e) { return "• " + e.titulo + " — " + cuando(e) + ", " + e.lugar + "\n  " + marcado(e.link); }).join("\n") + "\n\nArmado en movete.info");
     });
     panel.querySelector('[data-p=cerrar]').addEventListener("click", cerrarPanel);
   }

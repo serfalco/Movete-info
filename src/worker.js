@@ -208,7 +208,7 @@ async function resumen(url, env) {
     porTipo(desde, hoy), porTipo(antes, desde),
     q(`SELECT dia, SUM(n) AS n FROM metricas WHERE tipo = 'visita' AND dia >= ?1 AND dia < ?2 GROUP BY dia ORDER BY dia`, desde, hoy),
     q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'visita' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 10`, desde, hoy),
-    q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'origen' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 8`, desde, hoy),
+    q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'origen' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 15`, desde, hoy),
     q(`SELECT clave, SUM(n) AS n FROM metricas WHERE tipo = 'busqueda' AND dia >= ?1 AND dia < ?2 GROUP BY clave ORDER BY n DESC LIMIT 8`, desde, hoy),
   ]);
   const mapa = (filas) => Object.fromEntries(filas.map((f) => [f.tipo, f.n]));
