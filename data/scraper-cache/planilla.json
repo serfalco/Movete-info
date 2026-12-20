@@ -11,61 +11,11 @@
   },
   {
     "titulo": "300 milímetros",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/300-milimetros",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "300 milímetros",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/300-milimetros",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "300 milímetros",
     "fecha": "2026-12-20 20:00:00",
     "lugar": "Dynamo Teatro",
     "direccion": "Calle 17 1754, esquina 68",
     "categoria": "teatro",
     "url": "https://teatrina.com/obras/300-milimetros",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "La nona",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Teatro de la UNLP",
-    "direccion": "Calle 10 1076, entre 54 y 55",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/la-nona",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "El Gran Showman - Muestra Taller de montaje Espacio PlanVe",
-    "fecha": "2026-12-17 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/el-gran-showman-muestra-taller-de-montaje-espacio-planve",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Canciones de amor y telenovelas",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/canciones-de-amor-y-telenovelas",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -80,42 +30,12 @@
     "imagen": ""
   },
   {
-    "titulo": "Él Mató a un Policía Motorizado en el Hipódromo de La Plata",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "Avenida 44 y 115",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/el-mato-a-un-policia-motorizado-en-el-hipodromo-de-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Guardianes del Bosque Mágico",
-    "fecha": "2026-12-17 20:30:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/guardianes-del-bosque-magico",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "4.ª Muestra de Danzas del Club Deportivo La Plata - Gala de Verano",
     "fecha": "2026-12-22 20:30:00",
     "lugar": "Doble-T",
     "direccion": "Calle 23 565, entre 43 y 44",
     "categoria": "danza",
     "url": "https://teatrina.com/obras/4a-muestra-de-danzas-del-club-deportivo-la-plata-gala-de-verano",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Dum Chica",
-    "fecha": "2026-12-18 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/dum-chica",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -130,16 +50,6 @@
     "imagen": ""
   },
   {
-    "titulo": "Perro Andaluz — música de Serú Girán",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Raíces del Dawson",
-    "direccion": "Nueva York y Marsella",
-    "categoria": "musica",
-    "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
-    "fuente": "planilla",
-    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
-  },
-  {
     "titulo": "Los Hermanos Herrera — Pa las fiestas",
     "fecha": "2026-12-26 21:00:00",
     "lugar": "Raíces del Dawson",
@@ -148,46 +58,6 @@
     "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
     "fuente": "planilla",
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
-  },
-  {
-    "titulo": "Jarana Groove #4: CrewRod, Ekathé y Pikaflores",
-    "fecha": "2026-12-17 19:00:00",
-    "lugar": "Casa Jirón",
-    "direccion": "Calle 59 N° 886",
-    "categoria": "musica",
-    "url": "https://www.quehacemos.com.ar/eventos/jarana-groove-4-ekathe-crewrod-pikaflores-81210",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Fran Cadierno y Matías J. Olmedo — doble presentación de disco",
-    "fecha": "2026-12-17 20:00:00",
-    "lugar": "La Maga Club de Arte",
-    "direccion": "Calle 1 N° 177",
-    "categoria": "musica",
-    "url": "https://comunidadfusa.com/fechas/1030-fran-cadierno-matias-j-olmedo-en-la-maga-club-de-arte",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Enemigos del Sol",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "Teatro René Favaloro",
-    "direccion": "Calle 67 entre 116 y 117",
-    "categoria": "musica",
-    "url": "https://dondetoca.app/enemigos-del-sol/2026-12-18-teatro-rene-favaloro-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Delfino + Transeúntes en Trance",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Puerta B",
-    "direccion": "Montevideo y 18",
-    "categoria": "musica",
-    "url": "https://comunidadfusa.com/fechas/1035-delfino-en-puerta-b",
-    "fuente": "planilla",
-    "imagen": ""
   },
   {
     "titulo": "Caracol a Contramano: 20 años — segunda vuelta",
@@ -206,46 +76,6 @@
     "direccion": "Diagonal 78",
     "categoria": "musica",
     "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Los árboles mueren de pie",
-    "fecha": "2026-12-18 20:00:00",
-    "lugar": "Teatro de Cámara de City Bell",
-    "direccion": "Diagonal 4 Urquiza 347",
-    "categoria": "teatro",
-    "url": "https://www.eventbrite.com.ar/e/los-arboles-mueren-de-pie-tickets-2005434770383",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Bratters",
-    "fecha": "2026-12-18 20:00:00",
-    "lugar": "Blondie Cultural",
-    "direccion": "Calle 11 N° 1073",
-    "categoria": "musica",
-    "url": "https://pogo.ar/evento/vie-18-12-la-plata-2026-12-18/",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Winona Riders",
-    "fecha": "2026-12-19 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 N° 1099",
-    "categoria": "musica",
-    "url": "https://pogo.ar/evento/winona-riders-la-plata-2026-12-19/",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Gateo: Sindicato Argentino de Boleros, Miss Bolivia y Denis y las Perlas",
-    "fecha": "2026-12-19 23:59:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 N° 1099",
-    "categoria": "musica",
-    "url": "https://pogo.ar/evento/gateo-ft-sindicato-arg-de-boleros-miss-bolivia-denis-y-las-perlas-la-plata-2026-12-19/",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -290,26 +120,6 @@
     "imagen": ""
   },
   {
-    "titulo": "Muestra de canto - Alumnos Espacio PlanVe",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/muestra-de-canto-alumnos-espacio-planve",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-17 21:30:00",
-    "lugar": "Tres Empanadas Comedia",
-    "direccion": "Calle 43 N° 1349, esquina 22",
-    "categoria": "stand-up",
-    "url": "https://tresempanadas.com.ar/reservas/2026-12-17-sociedad-platense-de-stand-up/",
-    "fuente": "planilla",
-    "imagen": "https://tresempanadas.com.ar/data/flyers/2026-12-17-sociedad-platense-de-stand-up.jpg"
-  },
-  {
     "titulo": "Edición Especial — Show de Alumnos",
     "fecha": "2026-12-20 21:00:00",
     "lugar": "Tres Empanadas Comedia",
@@ -318,15 +128,5 @@
     "url": "https://tresempanadas.com.ar/reservas/2026-12-20-edicion-especial-show-de-alumnos/",
     "fuente": "planilla",
     "imagen": "https://tresempanadas.com.ar/data/flyers/2026-12-20-edicion-especial-show-de-alumnos.jpg"
-  },
-  {
-    "titulo": "El último show de Evvil — junto a Macabra y A Ver Qué Pasa",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Pura Vida Bar",
-    "direccion": "Diagonal 78 entre 8 y 61",
-    "categoria": "musica",
-    "url": "https://www.casualpass.net/e/el-ultimo-show-de-evvil-hasta-el-ano-que-viene-junto-a-macab",
-    "fuente": "planilla",
-    "imagen": ""
   }
 ]

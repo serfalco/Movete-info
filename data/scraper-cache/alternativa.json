@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "MATCH- TEATRO DEPORTE Y HUMOR",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "SALA 420",
-    "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
-    "categoria": "impro",
-    "url": "https://publico.alternativateatral.com/entradas83453-match-teatro-deporte-y-humor?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/46/000295746.jpg"
-  },
-  {
     "titulo": "Empoederadas",
     "fecha": "2026-12-26 21:30:00",
     "lugar": "ESCENARIO-40",
@@ -20,26 +10,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000316061.jpg"
   },
   {
-    "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-18 21:30:00",
-    "lugar": "TRES EMPANADAS COMEDIA",
-    "direccion": "Calle 43 N°1349, La Plata",
-    "categoria": "stand-up",
-    "url": "https://www.alternativateatral.com.ar/obra85003-sociedad-platense-de-stand-up",
-    "fuente": "alternativa",
-    "imagen": ""
-  },
-  {
-    "titulo": "1999 pequeño testamento apócrifo",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "SALA 420",
-    "direccion": "Calle 42 N° 571 entre 6 y 7, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas89345-1999-pequeno-testamento-apocrifo?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/07/000321107.jpg"
-  },
-  {
     "titulo": "Experiencia Dalia Gutmann",
     "fecha": "2027-05-08 21:00:00",
     "lugar": "TEATRO MUNICIPAL COLISEO PODESTÁ",
@@ -47,17 +17,7 @@
     "categoria": "teatro",
     "url": "https://publico.alternativateatral.com/entradas93707-experiencia-dalia-gutmann?o=6",
     "fuente": "alternativa",
-    "imagen": ""
-  },
-  {
-    "titulo": "Sweet Lovers",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "CENTRO CULTURAL VIEJO ALMACEN EL OBRERO",
-    "direccion": "Av 13 1900 esquina 71, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas97404-sweet-lovers?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/98/000304298.jpg"
+    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/81/000326081.jpg"
   },
   {
     "titulo": "Luces en el espejo",
@@ -90,56 +50,6 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000325533.jpg"
   },
   {
-    "titulo": "Los celos son lógicos",
-    "fecha": "2026-12-18 20:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104441-los-celos-son-logicos?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/45/000324545.jpg"
-  },
-  {
-    "titulo": "Muestras 3",
-    "fecha": "2026-12-18 21:30:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104442-muestras-3?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/35/000325535.jpg"
-  },
-  {
-    "titulo": "Muestras 4",
-    "fecha": "2026-12-19 20:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104443-muestras-4?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/33/000325633.jpg"
-  },
-  {
-    "titulo": "Muestras 5",
-    "fecha": "2026-12-19 21:30:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104444-muestras-5?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/57/000325657.jpg"
-  },
-  {
-    "titulo": "Muestras 7",
-    "fecha": "2026-12-19 18:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas104446-muestras-7?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/56/000325656.jpg"
-  },
-  {
     "titulo": "El guionista no aparece en la foto",
     "fecha": "2026-12-20 20:00:00",
     "lugar": "ESCENARIO-40",
@@ -148,16 +58,6 @@
     "url": "https://publico.alternativateatral.com/entradas104447-el-guionista-no-aparece-en-la-foto?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/02/000325902.jpg"
-  },
-  {
-    "titulo": "Amor: espejo, ilusión y virtualidad onírica",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "TEATRO ABIERTO",
-    "direccion": "38 e/ 20 y 21 n 1263, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas105167-amor-espejo-ilusion-y-virtualidad-onirica?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/35/000325735.jpg"
   },
   {
     "titulo": "Ella salta con la camisa en llamas de estrella en estrella",
@@ -180,18 +80,8 @@
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/09/000325809.jpg"
   },
   {
-    "titulo": "Vení que te cuento - Muestra de alumnos",
-    "fecha": "2026-12-19 18:00:00",
-    "lugar": "TEATRO EL ESCAPE",
-    "direccion": "44 1443 entre 23 y 24, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas105196-veni-que-te-cuento-muestra-de-alumnos?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/18/000325818.jpg"
-  },
-  {
     "titulo": "Taller Coreográfico 2026: Watashi Wakaranai y Contra el olvido del mundo",
-    "fecha": "2026-12-17 20:00:00",
+    "fecha": "2026-12-20 19:00:00",
     "lugar": "CENTRO PROVINCIAL DE LAS ARTES TEATRO ARGENTINO",
     "direccion": "Av. 51 entre 9 y 10, La Plata",
     "categoria": "taller",
