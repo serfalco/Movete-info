@@ -1,22 +1,5 @@
 [
   {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Juan Franzese",
-      "Facundo Manuel",
-      "Tatiana Torre Marelli"
-    ],
-    "sinopsis": "Se viene el fin de siglo XX en Taparió y la espera del nuevo milenio motiva a Grosso y a Cámara a realizar el mejor programa de televisión.",
-    "titulo": "1999 pequeño testamento apócrifo",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Sala 420",
-    "direccion": "Calle 42 N° 571, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/1999-pequeno-testamento-apocrifo/funcion/la-plata/sala-420/19-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261208125312-4264866e.webp"
-  },
-  {
     "precio": 22000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
@@ -54,39 +37,5 @@
     "url": "https://teatrocerca.com.ar/obra/luces-en-el-espejo/funcion/la-plata/escenario-40/25-diciembre-2026",
     "fuente": "teatrocerca",
     "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260831182315-a0708146.webp"
-  },
-  {
-    "precio": 25000,
-    "moneda": "ARS",
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Chany Cejas",
-      "Franco Luna Serafini"
-    ],
-    "sinopsis": "Harta de vivir en la monotonía de Montesolo, Soledad tiene una idea que revolucionará al pueblo y le dará, por fin, la consagración que ella merece. Su padre estaría orgulloso. Lamentablemente la única persona con la que cuenta es Susana.",
-    "titulo": "Otra estúpida razón para no morir (en otoño)",
-    "fecha": "2026-12-21 21:00:00",
-    "lugar": "Teatro Abierto",
-    "direccion": "Calle 38 entre 20 y 21, La Plata",
-    "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/otra-estupida-razon-para-no-morir-en-otono/funcion/la-plata/teatro-abierto/21-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261109024958-f4a6ed55.webp"
-  },
-  {
-    "disponibilidad": "disponible",
-    "elenco": [
-      "Checho Falco",
-      "Julián Dorati"
-    ],
-    "sinopsis": "Sociedad Platense de Stand Up Checho Falco y Julián Dorati se juntan para hacer lo que mejor les sale: encontrarle el lado gracioso a cosas que, en principio, no tenían ninguna gracia.",
-    "titulo": "Sociedad Platense de Stand Up",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "Tres Empanadas Comedia",
-    "direccion": "Calle 43 Nº 1349, La Plata",
-    "categoria": "stand-up",
-    "url": "https://teatrocerca.com.ar/obra/sociedad-platense-de-stand-up/funcion/la-plata/tres-empanadas-comedia-la-plata/18-diciembre-2026",
-    "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/revision/d062f501c420293ea65f232f7078c6c95bbc0342.webp"
   }
 ]

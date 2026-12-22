@@ -1,160 +1,20 @@
 {
-  "generado": "2026-12-20T10:39:56",
+  "generado": "2026-12-22T07:11:34",
   "horarios_en_conflicto": [
-    {
-      "dia": "2026-12-20",
-      "titulo": "300 Milímetros: Una Ciudad Bajo el Agua",
-      "lugar": "Dynamo Teatro",
-      "se_publica": "21:00 (genda)",
-      "otra_fuente": "20:00 (planilla)"
-    },
     {
       "dia": "2026-12-23",
       "titulo": "Pesebre Viviente - Navidad de Todos",
       "lugar": "Plaza Moreno",
-      "se_publica": "18:30 (quehay)",
+      "se_publica": "18:00 (quehay)",
       "otra_fuente": "21:00 (planilla)"
     }
   ],
   "correcciones_de_rubro": [],
   "rubros_dudosos": [
     {
-      "titulo": "Humorísimas: Despedí el año",
-      "lugar": "Centro cultural Buena Vista",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "HUMORISIMAS",
       "lugar": "Centro cultural Buena Vista",
       "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "K-Pop La Plata 5ta Edición: Especial Enhypen - Navidad K-Pop",
-      "lugar": "Club Ateneo Popular - La unión Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Los Cartageneros en Estación de Barbería (Voglio Eventos)",
-      "lugar": "Estación de Barbería",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "¡Papá Noel llega a Bomberos!",
-      "lugar": "Cuartel Central de Bomberos Voluntarios de Ensenada",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Muestra de Fin de Año - Casa Sonora",
-      "lugar": "Centro Cultural Los lobos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "La Plata Vive el Country",
-      "lugar": "Estación Provincial",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Gran Ensayo Tentación 2026 - Especial Navideño",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Canciones de Cisterna - Boleros",
-      "lugar": "Estación Provincial",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Baño Sonoro Solsticio de Verano",
-      "lugar": "Calle 521 Bis & Calle 9",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Domingo de visitas: Desobediente en Miraflores",
-      "lugar": "Miraflores",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Santi Fernández y la Flamante",
-      "lugar": "Plaza Alsina",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Salí del Garaje 26: Gran Final - Dinosaurios Now",
-      "lugar": "Bar Cultura Raíces del Dawson",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Thessiniestros Presenta Hambre",
-      "lugar": "Ciudad de Gatos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Cena show de Lucas Madueño - Cierre de año",
-      "lugar": "Ariel a la Parrilla",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Agus Sutil y Rocío de la Tierra - No Pagode",
-      "lugar": "Casa 52",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Denis y Las Perlas",
-      "lugar": "Estación Provincial",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Sinfonía de Navidad",
-      "lugar": "Basílica del Sagrado Corazón de Jesús",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Cena Show: Hugo Barrera",
-      "lugar": "La Pinta Restobar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Luli Pampín de Animaciones Dai en Berisso",
-      "lugar": "Parque Cívico de Berisso",
-      "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
@@ -166,15 +26,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Show de alumnos - Sing Estudio",
-      "lugar": "Centro Cultural Los lobos",
+      "titulo": "Navidad de los humildes - Cena de Navidad",
+      "lugar": "Plaza Moreno",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Caracol a contramano 20 años \"segunda vuelta\"",
-      "lugar": "Pura Vida",
+      "titulo": "La Forrozeria: Despedimos el año bailando forró al atardecer",
+      "lugar": "Pérgola de la Rotonda Stella Maris",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -187,8 +47,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "El Tío Valen y El Sindicato de la Locura en Pura Vida (abre: Astekas)",
-      "lugar": "Pura Vida",
+      "titulo": "Show de alumnos - Sing Estudio",
+      "lugar": "Centro Cultural Los lobos",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -208,6 +68,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Papá Noel en Aura Eventos",
+      "lugar": "Aura Eventos",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Zafary Navidad",
       "lugar": "Class Eventos",
       "fuente": "quehay",
@@ -215,8 +82,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Manteca - Edición Navidad",
-      "lugar": "Casa Perez, Centenario",
+      "titulo": "Llegada de Papá Noel en 29 y 54",
+      "lugar": "Esquina de 29 y 54",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Navidad en 1880 Shows",
+      "lugar": "1880 Shows",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -229,22 +103,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Navigatos",
-      "lugar": "Ciudad de Gatos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Perry Crismas con Denis y las Perlas",
-      "lugar": "Guajira Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Navidad by Park",
       "lugar": "Parque San Martín",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Manteca - Edición Navidad",
+      "lugar": "Casa Perez, Centenario",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -257,8 +124,36 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Apertura Parador Interferencia - Miraflores",
+      "lugar": "Club Universitario de La Plata - Sede Náutica",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Medusa",
+      "lugar": "Medusa",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Aalikaa + Genesabori",
       "lugar": "Guajira Bar",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Latin Club - Último show del año",
+      "lugar": "Buena Vista",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Martín Catoira en vivo",
+      "lugar": "Entre Pueblos City Bell",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -278,6 +173,20 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Último Ride del año en el Bosque",
+      "lugar": "Paseo del Bosque",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Última jarana del año",
+      "lugar": "Jardín Primitivo",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
       "lugar": "El Expreso",
       "fuente": "quehay",
@@ -292,8 +201,22 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Cata de Fin de Año Lagg",
+      "lugar": "Whisky Club La Plata",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "En Bajada en la Plata",
       "lugar": "Pura Vida",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Cena Show de Año Nuevo: Gastón Obregón",
+      "lugar": "Ostaria Valtellinese",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -315,6 +238,13 @@
     {
       "titulo": "LEO García",
       "lugar": "Desafinado Club",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Ailen Peralta \"Entre Nosotros\" LA PLATA",
+      "lugar": "Parrilla Mi Cuñado",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -357,6 +287,13 @@
     {
       "titulo": "PokefanFest La Plata 2027",
       "lugar": "Club Ateneo Popular - La unión Bar",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""

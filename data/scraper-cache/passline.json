@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Bella en vivo",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Espacio Live La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/bella-en-vivo",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/bella-en-vivo-581040-rec.jpg"
-  },
-  {
     "titulo": "Essencia Brasil en vivo - Homenaje a Djavan",
     "fecha": "2027-02-19 21:00:00",
     "lugar": "Espacio Live La Plata",
@@ -28,25 +18,5 @@
     "url": "https://www.passline.com/eventos/dario-jalfin-el-dr-musica-canciones-por-dentro-charly",
     "fuente": "passline",
     "imagen": "https://www.passline.com/imagenes/eventos/dario-jalfin-el-dr-musica-canciones-por-dentro-charly-588209-rec.jpg"
-  },
-  {
-    "titulo": "Sueño Stereo",
-    "fecha": "2026-12-18 21:00:00",
-    "lugar": "Casa Suiza",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/sueno-stereo-586502",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/sueno-stereo-586502-rec.jpg"
-  },
-  {
-    "titulo": "La Navidad de Baccarat",
-    "fecha": "2026-12-19 21:00:00",
-    "lugar": "Casa Suiza",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://www.passline.com/eventos/la-navidad-de-baccarat",
-    "fuente": "passline",
-    "imagen": "https://www.passline.com/imagenes/eventos/la-navidad-de-baccarat-579773-rec.jpg"
   }
 ]

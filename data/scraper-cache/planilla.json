@@ -10,26 +10,6 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
   },
   {
-    "titulo": "300 milímetros",
-    "fecha": "2026-12-20 20:00:00",
-    "lugar": "Dynamo Teatro",
-    "direccion": "Calle 17 1754, esquina 68",
-    "categoria": "teatro",
-    "url": "https://teatrina.com/obras/300-milimetros",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Thessiniestros presenta Hambre",
-    "fecha": "2026-12-20 20:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 1099, esquina 17",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/thessiniestros-presenta-hambre",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "4.ª Muestra de Danzas del Club Deportivo La Plata - Gala de Verano",
     "fecha": "2026-12-22 20:30:00",
     "lugar": "Doble-T",
@@ -60,32 +40,12 @@
     "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
   },
   {
-    "titulo": "Caracol a Contramano: 20 años — segunda vuelta",
-    "fecha": "2026-12-21 21:00:00",
-    "lugar": "Pura Vida Bar",
-    "direccion": "Diagonal 78",
-    "categoria": "musica",
-    "url": "https://quevibra.com.ar/evento/caracol-a-contramano-20-anos-segunda-vuelta-b424f545-8446-49f7-a328-cd0194ea291e",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "En Bajada",
     "fecha": "2026-12-30 21:00:00",
     "lugar": "Pura Vida Bar",
     "direccion": "Diagonal 78",
     "categoria": "musica",
     "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
-    "titulo": "Sinfonía de Navidad",
-    "fecha": "2026-12-20 21:00:00",
-    "lugar": "Basílica del Sagrado Corazón de Jesús",
-    "direccion": "Diagonal 73 N° 1397",
-    "categoria": "musica",
-    "url": "https://www.eventbrite.com/e/sinfonia-de-navidad-tickets-2005149429922",
     "fuente": "planilla",
     "imagen": ""
   },
@@ -110,23 +70,13 @@
     "imagen": ""
   },
   {
-    "titulo": "Muestra final de canto 2026 El Puente Musical. Taller de Canto",
-    "fecha": "2026-12-20 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
+    "titulo": "Mortal Kumbia: edición mantecolera",
+    "fecha": "2026-12-26 23:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 1099, esquina 17",
     "categoria": "musica",
-    "url": "https://teatrina.com/obras/muestra-final-de-canto-2026-el-puente-musical-taller-de-canto",
+    "url": "https://teatrina.com/obras/mortal-kumbia-edicion-mantecolera",
     "fuente": "planilla",
     "imagen": ""
-  },
-  {
-    "titulo": "Edición Especial — Show de Alumnos",
-    "fecha": "2026-12-20 21:00:00",
-    "lugar": "Tres Empanadas Comedia",
-    "direccion": "Calle 43 N° 1349, esquina 22",
-    "categoria": "stand-up",
-    "url": "https://tresempanadas.com.ar/reservas/2026-12-20-edicion-especial-show-de-alumnos/",
-    "fuente": "planilla",
-    "imagen": "https://tresempanadas.com.ar/data/flyers/2026-12-20-edicion-especial-show-de-alumnos.jpg"
   }
 ]
