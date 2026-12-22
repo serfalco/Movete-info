@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T07:11:34",
+  "generado": "2026-12-22T19:36:52",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -7,10 +7,24 @@
       "lugar": "Plaza Moreno",
       "se_publica": "18:00 (quehay)",
       "otra_fuente": "21:00 (planilla)"
+    },
+    {
+      "dia": "2026-12-26",
+      "titulo": "Se Viene La Maroma - Cierre de año",
+      "lugar": "Pura Vida",
+      "se_publica": "23:55 (genda)",
+      "otra_fuente": "00:00 (quehay)"
     }
   ],
   "correcciones_de_rubro": [],
   "rubros_dudosos": [
+    {
+      "titulo": "Bicicleteada Nocturna",
+      "lugar": "Plaza Moreno",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
     {
       "titulo": "HUMORISIMAS",
       "lugar": "Centro cultural Buena Vista",
@@ -26,13 +40,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Navidad de los humildes - Cena de Navidad",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "La Forrozeria: Despedimos el año bailando forró al atardecer",
       "lugar": "Pérgola de la Rotonda Stella Maris",
       "fuente": "quehay",
@@ -40,7 +47,7 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Nocturna Navideña",
+      "titulo": "Navidad de los humildes - Cena de Navidad",
       "lugar": "Plaza Moreno",
       "fuente": "quehay",
       "rubro": "otros",
@@ -54,8 +61,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Carinhosos: 20 Años de Roda + Onda Sabanera",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Nocturna Navideña",
+      "lugar": "Plaza Moreno",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -138,15 +145,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Aalikaa + Genesabori",
-      "lugar": "Guajira Bar",
+      "titulo": "Latin Club - Último show del año",
+      "lugar": "Buena Vista",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Latin Club - Último show del año",
-      "lugar": "Buena Vista",
+      "titulo": "Aalikaa + Genesabori",
+      "lugar": "Guajira Bar",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -187,6 +194,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Darlo Trolo",
+      "lugar": "Buena Vista",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
       "lugar": "El Expreso",
       "fuente": "quehay",
@@ -194,8 +208,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Darlo Trolo",
-      "lugar": "Buena Vista",
+      "titulo": "Caracol a contramano - 20 años - tercera vuelta",
+      "lugar": "Pura Vida",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -292,15 +306,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""

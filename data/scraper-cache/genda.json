@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Feria de Navidad - Manos Platenses",
-    "fecha": "2026-12-22 11:00:00",
-    "lugar": "Plaza Azcuénaga",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/feria-de-navidad-manos-platenses-en-plaza-azcuenaga-20261220000345",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261220000346.jpg"
-  },
-  {
     "titulo": "Feria para navidad",
     "fecha": "2026-12-22 18:00:00",
     "lugar": "Jardín Primitivo",
@@ -18,6 +8,16 @@
     "url": "https://agendalaplata.ar/evento/feria-para-navidad-en-jardin-primitivo-20261217103012",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261217103013.jpg"
+  },
+  {
+    "titulo": "Coro del Club despide el año",
+    "fecha": "2026-12-22 19:30:00",
+    "lugar": "Estadio UNO Jorge Luis Hirschi - Estudiantes de la Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/coro-del-club-despide-el-ano-en-estadio-uno-jorge-luis-hirschi-estudiantes-de-la-plata-20261222094156",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222094157.jpg"
   },
   {
     "titulo": "Los Noeles de Noel",
@@ -40,6 +40,26 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261218105606.jpg"
   },
   {
+    "titulo": "Bicicleteada Nocturna",
+    "fecha": "2026-12-22 20:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261222100705",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222100706.jpg"
+  },
+  {
+    "titulo": "20 años de Roda - Onda Sabanera",
+    "fecha": "2026-12-22 20:00:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/20-anos-de-roda-onda-sabanera-en-comunidad-ferroviaria-20261222094428",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222094429.jpg"
+  },
+  {
     "titulo": "El tío Valen + El sindicato de la locura + Astekas",
     "fecha": "2026-12-22 20:00:00",
     "lugar": "Pura Vida",
@@ -48,6 +68,16 @@
     "url": "https://agendalaplata.ar/evento/el-tio-valen-el-sindicato-de-la-locura-astekas-en-pura-vida-20261219235807",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261219235808.jpg"
+  },
+  {
+    "titulo": "Jam de pintura",
+    "fecha": "2026-12-22 20:30:00",
+    "lugar": "Las Artes Cervecería Cultural",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/jam-de-pintura-en-las-artes-cerveceria-cultural-20261222101254",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222101255.jpg"
   },
   {
     "titulo": "Feria de Navidad - Manos Platenses",
@@ -70,6 +100,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261221103823.jpg"
   },
   {
+    "titulo": "Poesía - Cuentagotas de amor",
+    "fecha": "2026-12-23 16:30:00",
+    "lugar": "Morso cafecito",
+    "direccion": "",
+    "categoria": "charlas",
+    "url": "https://agendalaplata.ar/evento/poesia-cuentagotas-de-amor-en-morso-cafecito-20261222101927",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222101928.jpg"
+  },
+  {
     "titulo": "Los Noeles de Noel",
     "fecha": "2026-12-23 19:30:00",
     "lugar": "Teatro La Nonna",
@@ -78,6 +118,16 @@
     "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
+  },
+  {
+    "titulo": "The Siniestros",
+    "fecha": "2026-12-23 21:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/the-siniestros-en-pura-vida-20261222180639",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222180640.jpg"
   },
   {
     "titulo": "HUMORISIMAS",
@@ -160,6 +210,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261203100325.jpg"
   },
   {
+    "titulo": "Se Viene La Maroma",
+    "fecha": "2026-12-26 23:55:00",
+    "lugar": "Pura Vida",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/se-viene-la-maroma-en-pura-vida-20261222180802",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222180803.jpg"
+  },
+  {
     "titulo": "Monstruos",
     "fecha": "2026-12-27 20:00:00",
     "lugar": "Escenario 40",
@@ -188,6 +248,16 @@
     "url": "https://agendalaplata.ar/evento/post-brindis-ciudad-de-gatos-20261203094723",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261203094724.jpg"
+  },
+  {
+    "titulo": "Canticuentos",
+    "fecha": "2027-02-27 19:30:00",
+    "lugar": "Teatro Metro",
+    "direccion": "",
+    "categoria": "infantil",
+    "url": "https://agendalaplata.ar/evento/canticuentos-en-teatro-metro-20261222181130",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222181131.jpg"
   },
   {
     "titulo": "No te va a gustar",

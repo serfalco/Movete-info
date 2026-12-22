@@ -55,6 +55,9 @@
 (function () {
   var hoy = new Date().toLocaleDateString("en-CA", {timeZone: "America/Argentina/Buenos_Aires"});
   var visibles = 0;
+  document.querySelectorAll("[data-hasta]").forEach(function (s) {
+    if (s.getAttribute("data-hasta") < hoy) { s.style.display = "none"; }
+  });
   document.querySelectorAll("[data-dia]").forEach(function (s) {
     if (s.getAttribute("data-dia") < hoy) { s.style.display = "none"; } else { visibles++; }
     if (s.getAttribute("data-dia") === hoy) {

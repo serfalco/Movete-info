@@ -91,7 +91,7 @@
              data-dia="2027-02-07" data-precio="" data-franja="tarde"
              data-texto="pokefanfest la plata 2027 club ateneo popular - la union bar otros"
              data-titulo="PokefanFest La Plata 2027" data-inicio="2027-02-07T14:00" data-lugar="Club Ateneo Popular - La unión Bar"
-             data-direccion="Calle 39 entre 115 y 116 N° 215, La Plata, La Plata" data-link="https://movete.info/en-vivo/obra/pokefanfest-la-plata-2027/">
+             data-direccion="Calle 39 entre 115 y 116 N° 215, La Plata" data-link="https://movete.info/en-vivo/obra/pokefanfest-la-plata-2027/">
       
       <div class="event-card-media">
         <img src="https://movete.info/assets/afiches/32be82184a178f59.webp" alt="Afiche de PokefanFest La Plata 2027" loading="lazy" decoding="async"
@@ -105,12 +105,12 @@
       <p class="event-meta">14:00 hs · Club Ateneo Popular - La unión Bar</p>
       <p class="event-ticket"><a class="card-link" href="https://www.quehaylp.com/evento/pokefanfest-la-plata-2027-2027-02-07" target="_blank" rel="noopener">Entradas y más info →</a></p>
       
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+39+entre+115+y+116+N%C2%B0+215%2C+La+Plata%2C+La+Plata" target="_blank" rel="noopener"
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+39+entre+115+y+116+N%C2%B0+215%2C+La+Plata" target="_blank" rel="noopener"
          aria-label="Cómo llegar a Club Ateneo Popular - La unión Bar en Google Maps">
         <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 39 entre 115 y 116 N° 215, La Plata, La Plata</span>
+          <span class="map-address">Calle 39 entre 115 y 116 N° 215, La Plata</span>
         </span>
       </a>
     </article>
@@ -121,6 +121,9 @@
 (function () {
   var hoy = new Date().toLocaleDateString("en-CA", {timeZone: "America/Argentina/Buenos_Aires"});
   var visibles = 0;
+  document.querySelectorAll("[data-hasta]").forEach(function (s) {
+    if (s.getAttribute("data-hasta") < hoy) { s.style.display = "none"; }
+  });
   document.querySelectorAll("[data-dia]").forEach(function (s) {
     if (s.getAttribute("data-dia") < hoy) { s.style.display = "none"; } else { visibles++; }
     if (s.getAttribute("data-dia") === hoy) {
