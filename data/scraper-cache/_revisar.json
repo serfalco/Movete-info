@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T20:37:39",
+  "generado": "2026-12-22T22:49:01",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -16,7 +16,98 @@
       "otra_fuente": "00:00 (quehay)"
     }
   ],
-  "correcciones_de_rubro": [],
+  "correcciones_de_rubro": [
+    {
+      "titulo": "Bicicleteada Nocturna",
+      "lugar": "Plaza Moreno",
+      "antes": "otros",
+      "ahora": "otros"
+    },
+    {
+      "titulo": "HUMORISIMAS",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "otros",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Alika - puro Reggae Music",
+      "lugar": "Guajira Bar",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "HUMORISIMAS",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "otros",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Show de alumnos - Sing Estudio",
+      "lugar": "Centro Cultural Los lobos",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Noche Mágica: Mario Luis en vivo",
+      "lugar": "Paseo de Compras El Rey",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Último Reviente del Año en Copia Club",
+      "lugar": "Copia Club",
+      "antes": "a-plasticas",
+      "ahora": "ferias"
+    },
+    {
+      "titulo": "Roda Hípica: Mais Uma + El Polaco en vivo",
+      "lugar": "Club Hípico La Plata",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
+      "lugar": "Plaza del Carmen",
+      "antes": "charlas",
+      "ahora": "otros"
+    },
+    {
+      "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
+      "lugar": "Playón Municipal de Berisso",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Aalikaa + Genesabori",
+      "lugar": "Guajira Bar",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Latin Club - Último show del año",
+      "lugar": "Buena Vista",
+      "antes": "otros",
+      "ahora": "ferias"
+    },
+    {
+      "titulo": "Martín Catoira en vivo",
+      "lugar": "Entre Pueblos City Bell",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Chau 2026: Daniel Agostini en vivo en La Reina",
+      "lugar": "La Reina",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Bellakeo Fest",
+      "lugar": "67 y 117",
+      "antes": "ferias",
+      "ahora": "ferias"
+    }
+  ],
   "rubros_dudosos": [
     {
       "titulo": "Bicicleteada Nocturna",
@@ -26,92 +117,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "HUMORISIMAS",
-      "lugar": "Centro cultural Buena Vista",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "La Forrozeria: Despedimos el año bailando forró al atardecer",
-      "lugar": "Pérgola de la Rotonda Stella Maris",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Navidad de los humildes - Cena de Navidad",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Show de alumnos - Sing Estudio",
-      "lugar": "Centro Cultural Los lobos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Nocturna Navideña",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Noche Mágica: Mario Luis en vivo",
-      "lugar": "Paseo de Compras El Rey",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Papá Noel en Aura Eventos",
-      "lugar": "Aura Eventos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Zafary Navidad",
-      "lugar": "Class Eventos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Llegada de Papá Noel en 29 y 54",
-      "lugar": "Esquina de 29 y 54",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Navidad en 1880 Shows",
-      "lugar": "1880 Shows",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Gárgolas navideñas",
-      "lugar": "NEON",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Navidad by Park",
-      "lugar": "Parque San Martín",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Manteca - Edición Navidad",
-      "lugar": "Casa Perez, Centenario",
+      "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
+      "lugar": "Plaza del Carmen",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -124,13 +131,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
-      "lugar": "Playón Municipal de Berisso",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Medusa",
       "lugar": "Medusa",
       "fuente": "quehay",
@@ -138,36 +138,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Latin Club - Último show del año",
-      "lugar": "Buena Vista",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Aalikaa + Genesabori",
-      "lugar": "Guajira Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Martín Catoira en vivo",
-      "lugar": "Entre Pueblos City Bell",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "El Cuartito del Pepa - Despedimos el año",
       "lugar": "Vermú",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Bellakeo Fest",
-      "lugar": "67 y 117",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -187,15 +159,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Darlo Trolo",
-      "lugar": "Buena Vista",
+      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
+      "lugar": "El Expreso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
-      "lugar": "El Expreso",
+      "titulo": "Darlo Trolo",
+      "lugar": "Buena Vista",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -217,20 +189,6 @@
     {
       "titulo": "En Bajada en la Plata",
       "lugar": "Pura Vida",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Cena Show de Año Nuevo: Gastón Obregón",
-      "lugar": "Ostaria Valtellinese",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco)",
-      "lugar": "Club Hípico La Plata",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -299,15 +257,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
