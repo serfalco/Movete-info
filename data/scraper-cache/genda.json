@@ -10,16 +10,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261217103013.jpg"
   },
   {
-    "titulo": "Coro del Club despide el año",
-    "fecha": "2026-12-22 19:30:00",
-    "lugar": "Estadio UNO Jorge Luis Hirschi - Estudiantes de la Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/coro-del-club-despide-el-ano-en-estadio-uno-jorge-luis-hirschi-estudiantes-de-la-plata-20261222094156",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222094157.jpg"
-  },
-  {
     "titulo": "Acercate con tu cartita a Papa Noel",
     "fecha": "2026-12-22 19:30:00",
     "lugar": "Municipalidad de La Plata",
@@ -40,14 +30,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
   },
   {
-    "titulo": "20 años de Roda - Onda Sabanera",
-    "fecha": "2026-12-22 20:00:00",
-    "lugar": "Comunidad Ferroviaria",
+    "titulo": "Coro del Club despide el año",
+    "fecha": "2026-12-22 19:30:00",
+    "lugar": "Estadio UNO Jorge Luis Hirschi - Estudiantes de la Plata",
     "direccion": "",
     "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/20-anos-de-roda-onda-sabanera-en-comunidad-ferroviaria-20261222094428",
+    "url": "https://agendalaplata.ar/evento/coro-del-club-despide-el-ano-en-estadio-uno-jorge-luis-hirschi-estudiantes-de-la-plata-20261222094156",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222094429.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261222094157.jpg"
   },
   {
     "titulo": "Bicicleteada Nocturna",
@@ -58,6 +48,16 @@
     "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261222100705",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261222100706.jpg"
+  },
+  {
+    "titulo": "20 años de Roda - Onda Sabanera",
+    "fecha": "2026-12-22 20:00:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/20-anos-de-roda-onda-sabanera-en-comunidad-ferroviaria-20261222094428",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222094429.jpg"
   },
   {
     "titulo": "El tío Valen + El sindicato de la locura + Astekas",
