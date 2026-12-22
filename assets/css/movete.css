@@ -1350,6 +1350,22 @@ nav a:focus-visible,
   max-width: 640px;
   margin: 0 0 6px;
 }
+.antiheroes-lista {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.antiheroes-lista a {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.antiheroes-cuando {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
 
 /* Superficies amarillas (accent2): el texto siempre va oscuro, en claro y en oscuro.
    Se incluyen los .is-active para ganarle a su especificidad [0,3,0]. */
