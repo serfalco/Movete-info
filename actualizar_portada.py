@@ -63,12 +63,19 @@ MAX_VIENE = 6
 MAX_POR_RUBRO = 14
 
 
-INICIO_RE = re.compile(r'data-inicio="\d{4}-\d{2}-\d{2}T(\d{2}:\d{2})')
+INICIO_RE = re.compile(r'data-inicio="(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})')
 
 
-def _hora(card: str) -> str:
+def _inicio(card: str) -> str:
+    """Fecha y hora reales: la 1 AM del viernes, listada el jueves, va última."""
     m = INICIO_RE.search(card)
-    return m.group(1) if m else "99:99"
+    return m.group(1) if m else "9999"
+
+
+def _puntas(lista: list) -> list:
+    """[a, b, c, d, e] -> [a, e, b, d, c]."""
+    n = len(lista)
+    return [lista[i // 2] if i % 2 == 0 else lista[n - 1 - i // 2] for i in range(n)]
 
 
 def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
@@ -84,6 +91,10 @@ def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
     por_dia: dict[str, list] = {}
     for c in candidatas:
         por_dia.setdefault(c[0], []).append(c)
+    # Dentro de cada día, una del principio y una del final por turno: si no, un
+    # día cargado entra solo con las ferias de la tarde y quedan afuera las
+    # fiestas de la trasnoche, que cierran la lista.
+    por_dia = {d: _puntas(lista) for d, lista in por_dia.items()}
     candidatas = [c for fila in zip_longest(*por_dia.values()) for c in fila if c]
     vistos, por_rubro, elegidas = set(), {}, []
     for tiene_img in (True, False):
@@ -100,7 +111,7 @@ def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
     elegidas = elegidas[:MAX_SEMANA]
     # Orden cronologico: fecha y despues hora (data-inicio="AAAA-MM-DDTHH:MM").
     # Sin hora va al final del dia.
-    elegidas.sort(key=lambda x: (x[0], _hora(x[2])))
+    elegidas.sort(key=lambda x: (x[0], _inicio(x[2])))
     out = []
     for iso, cat, card in elegidas:
         card = card.replace('<article class="event-card', f'<article data-fecha="{iso}" class="event-card', 1)
