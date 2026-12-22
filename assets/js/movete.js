@@ -114,7 +114,17 @@
   // Cuenta qué se usa: búsquedas (y las que no encuentran nada), clics a
   // entradas, Mi plan, agendar, WhatsApp, filtros y el mapa. Va al Worker
   // (/api/m), que solo suma contadores por día.
+  // Los equipos propios no se cuentan: abrir una vez /?nocontar=1 en cada
+  // navegador lo deja anotado ahí (/?nocontar=0 lo deshace).
+  let noContar = false;
+  try {
+    const p = new URLSearchParams(window.location.search).get("nocontar");
+    if (p === "1") localStorage.setItem("movete-nocontar", "1");
+    if (p === "0") localStorage.removeItem("movete-nocontar");
+    noContar = localStorage.getItem("movete-nocontar") === "1";
+  } catch (e) {}
   const medir = (t, k) => {
+    if (noContar) return;
     try {
       const datos = JSON.stringify({ t, k: String(k || "").slice(0, 80) });
       if (navigator.sendBeacon) navigator.sendBeacon("/api/m", new Blob([datos], { type: "text/plain" }));
@@ -181,6 +191,10 @@
     const propio = ref === window.location.hostname.replace(/^www\./, "");
     if (marca && !propio) medir("origen", marca);
     else if (!propio) medir("origen", ref || "directo");
+    // A qué página mandan los asistentes de IA (ChatGPT y otros): sirve para
+    // saber qué reforzar.
+    const ia = !propio && (marca || ref).match(/chatgpt|perplexity|gemini|copilot|claude/);
+    if (ia) medir("llegada", ia[0] + " " + pagina.replace(/^\/en-vivo\/(?=.)/, "/"));
     if (marca && window.history.replaceState) {
       ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((k) => params.delete(k));
       const q = params.toString();

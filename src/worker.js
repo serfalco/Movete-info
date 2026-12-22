@@ -148,7 +148,7 @@ async function listarCsv(env) {
 // Sirve para decidir dónde trabajar y para mostrar números a anunciantes.
 const TIPOS_METRICA = new Set([
   "busqueda", "busqueda_vacia", "entradas", "plan", "agendar", "whatsapp",
-  "mapa", "filtro", "visita", "origen", "widget", "sigue", "banner",
+  "mapa", "filtro", "visita", "origen", "llegada", "widget", "sigue", "banner",
 ]);
 // Robots que ejecutan JavaScript (Googlebot, Bing, vistas previas): no cuentan.
 const ES_ROBOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp/i;
@@ -166,6 +166,10 @@ async function medir(request, env) {
   const tipo = limpiar(datos && datos.t, 20);
   if (!TIPOS_METRICA.has(tipo)) return vacio;
   if (ES_ROBOT.test(request.headers.get("user-agent") || "")) return vacio;
+  // Hay robots que se hacen pasar por un Chrome común en el user-agent, pero
+  // sec-ch-ua los delata ("HeadlessChrome"). Uno sumó unas 90 visitas falsas
+  // entre el 19 y el 22/12/2026.
+  if (/headless/i.test(request.headers.get("sec-ch-ua") || "")) return vacio;
   const clave = limpiar(datos.k, 80).toLowerCase();
   const sql = `INSERT INTO metricas (dia, tipo, clave, n) VALUES (?1, ?2, ?3, 1)
                ON CONFLICT (dia, tipo, clave) DO UPDATE SET n = n + 1`;
