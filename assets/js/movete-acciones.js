@@ -41,7 +41,11 @@
   function enPlan(e) { return plan.some(function (p) { return clave(p) === clave(e); }); }
   function cuando(e) {
     var d = new Date(e.inicio + ":00");
-    return d.toLocaleDateString("es-AR", { weekday: "short", day: "numeric", month: "numeric" }) + " " + e.inicio.slice(11) + " h";
+    // De 0 a 6 es la noche del día anterior, igual que en las tarjetas.
+    var trasnoche = d.getHours() < 6;
+    if (trasnoche) d.setDate(d.getDate() - 1);
+    return (trasnoche ? "noche del " : "") + d.toLocaleDateString("es-AR", { weekday: "short", day: "numeric", month: "numeric" }) +
+      (trasnoche ? ", desde las " : " ") + e.inicio.slice(11) + " h";
   }
 
   // --- Agendar ---------------------------------------------------------------

@@ -1926,14 +1926,16 @@
       var findeIni = (wHoy === 6 || wHoy === 0) ? hoyIso : masDias((5 - wHoy + 7) % 7);
       var findeFin = masDias((7 - wHoy) % 7);
       cards = cards.filter(function (c) {
-        if (c.dataset.fecha < hoyIso) { c.remove(); return false; }
+        // Las trasnoches van con el día de esa noche: siguen a la vista hasta
+        // que pasa su fecha real (data-inicio).
+        var ultimo = (c.dataset.inicio || '').slice(0, 10);
+        if (c.dataset.fecha < hoyIso && ultimo < hoyIso) { c.remove(); return false; }
         return true;
       });
       // Orden cronologico: fecha y despues hora. Sin hora, al final del dia.
       var clave = function (c) {
         var ini = c.dataset.inicio || '';
-        var hora = /T\d\d:\d\d/.test(ini) ? ini.slice(ini.indexOf('T') + 1, ini.indexOf('T') + 6) : '99:99';
-        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + hora;
+        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + (/T\d\d:\d\d/.test(ini) ? ini : '9999');
       };
       cards = cards.map(function (c, i) { return { c: c, k: clave(c), i: i }; })
         .sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : a.i - b.i; })
