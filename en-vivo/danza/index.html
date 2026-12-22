@@ -76,7 +76,7 @@
       <h2>Qué hay esta semana en La Plata</h2>
       
 <style>
-  .buscador { display: grid; gap: 10px; margin: 8px 0 22px; padding-bottom: 14px; border-bottom: 1px solid var(--line-strong); }
+  .buscador { scroll-margin-top: 120px; display: grid; gap: 10px; margin: 8px 0 22px; padding-bottom: 14px; border-bottom: 1px solid var(--line-strong); }
   .buscador input[type=search] { width: 100%; font: inherit; font-size: 1rem; padding: 11px 14px;
     border: 1px solid var(--line-strong); border-radius: 12px; background: var(--paper); color: var(--ink); }
   .buscador-fila { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
@@ -84,6 +84,12 @@
     border-radius: 999px; border: 1px solid var(--line-strong); background: transparent; color: var(--ink); cursor: pointer; }
   .buscador-fila button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
   .buscador-cuenta { margin: 0; font-size: .85rem; color: var(--muted); }
+  .buscador-mas { margin: 0 0 28px; }
+  .buscador-mas h2 { font-size: 1.15rem; margin: 18px 0 6px; }
+  .buscador-mas ul { list-style: none; margin: 0; padding: 0; }
+  .buscador-mas li { padding: 10px 0; border-bottom: 1px solid var(--line-strong); line-height: 1.4; }
+  .buscador-mas li a { font-weight: 600; }
+  .buscador-mas small { display: block; color: var(--muted); font-size: .88rem; }
   [data-sin-resultados] button { font: inherit; margin-left: 4px; padding: 4px 12px; border-radius: 999px;
     border: 1px solid var(--line-strong); background: transparent; color: var(--ink); cursor: pointer; }
   .buscador-cuenta button { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; }
@@ -106,6 +112,7 @@
     </div>
     <p class="empty" data-sin-resultados style="display:none">No hay nada con esos filtros.
       <button type="button" data-limpiar>Ver toda la semana</button></p>
+    <div class="buscador-mas" data-buscador-mas aria-live="polite" hidden></div>
             <section class="day-block" data-filter-section>
               <h2>Martes 22 de diciembre</h2>
               <div class="grid cards">
@@ -184,7 +191,67 @@
   var select = barra.querySelector('[data-f="cat"]');
   var cuenta = barra.querySelector(".buscador-cuenta");
   var vacio = raiz.querySelector("[data-sin-resultados]");
+  var mas = raiz.querySelector("[data-buscador-mas]");
   var estado = { q: "", dia: "", franja: "", cat: "", precio: "" };
+
+  // Salas y funciones que no están en esta página (de acá a varios meses):
+  // salen de /widget/eventos.json, que se baja recién con la primera búsqueda.
+  var agenda = null;
+  function pedirAgenda() {
+    if (!agenda) {
+      agenda = fetch("/widget/eventos.json").then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; });
+    }
+    return agenda;
+  }
+  function nodo(tipo, texto) { var e = document.createElement(tipo); if (texto) e.textContent = texto; return e; }
+  function fechaCorta(f) {
+    // Hasta las 6 de la mañana es la noche del día anterior, como en las tarjetas.
+    var d = new Date(f + ":00"), trasnoche = d.getHours() < 6;
+    if (trasnoche) d.setDate(d.getDate() - 1);
+    var dia = d.toLocaleDateString("es-AR", { weekday: "short" }) + " " + d.getDate() + "/" + (d.getMonth() + 1);
+    return trasnoche ? "Noche del " + dia : dia + ", " + f.slice(11) + " hs";
+  }
+  function bloque(titulo, filas) {
+    if (!filas.length) return;
+    var ul = nodo("ul");
+    filas.forEach(function (x) {
+      var li = nodo("li"), a = nodo("a", x.t);
+      a.href = x.u; li.appendChild(a);
+      if (x.d) li.appendChild(nodo("small", x.d));
+      ul.appendChild(li);
+    });
+    mas.appendChild(nodo("h2", titulo)); mas.appendChild(ul);
+  }
+  function buscarMas(n) {
+    if (!mas) return;
+    var q = estado.q.trim();
+    if (q.length < 3 || estado.dia || estado.franja || estado.precio) { mas.hidden = true; return; }
+    pedirAgenda().then(function (datos) {
+      if (!datos || estado.q.trim() !== q) return;
+      var palabras = sinAcentos(q).split(/\s+/).filter(Boolean);
+      var coincide = function (t) { t = sinAcentos(t); return palabras.every(function (p) { return t.indexOf(p) !== -1; }); };
+      var enPagina = {};
+      tarjetas.forEach(function (t) { enPagina[(t.getAttribute("data-link") || "").replace(/^https?:\/\/[^/]+/, "") + t.getAttribute("data-inicio")] = 1; });
+      var ahora = new Date(Date.now() - 6 * 36e5).toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 16).replace(" ", "T");
+      var funciones = datos.eventos.filter(function (e) {
+        return e.f >= ahora && !enPagina[e.u + e.f] && (!estado.cat || e.c === estado.cat) && coincide(e.t + " " + e.s);
+      });
+      var salas = estado.cat ? [] : (datos.directorio || datos.salas || []).filter(function (s) { return coincide(s.nombre); });
+      mas.textContent = "";
+      bloque(funciones.length === 1 ? "Otra fecha en agenda" : "Más fechas en agenda", funciones.slice(0, 12).map(function (e) {
+        return { t: e.t, u: e.u, d: fechaCorta(e.f) + " · " + e.s };
+      }));
+      bloque(salas.length === 1 ? "Sala" : "Salas", salas.slice(0, 6).map(function (s) {
+        return { t: s.nombre, u: "/en-vivo/sala/" + s.slug + "/", d: s.direccion || "" };
+      }));
+      mas.hidden = !mas.firstChild;
+      if (!mas.hidden && !n) {
+        vacio.style.display = "none";
+        cuenta.firstChild.textContent = "Nada en los próximos días, pero encontramos esto · ";
+      }
+    });
+  }
 
   function sinAcentos(t) { return t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
   function iso(d) { return d.toLocaleDateString("en-CA", { timeZone: "America/Argentina/Buenos_Aires" }); }
@@ -219,6 +286,7 @@
     var filtrando = estado.q || estado.dia || estado.franja || estado.cat || estado.precio;
     cuenta.innerHTML = filtrando ? n + (n === 1 ? " evento" : " eventos") + ' · <button type="button" data-limpiar>limpiar filtros</button>' : tarjetas.length + " eventos esta semana";
     vacio.style.display = n ? "none" : "";
+    buscarMas(n);
     barra.querySelectorAll("[data-grupo]").forEach(function (g) {
       g.querySelectorAll("button").forEach(function (b) {
         b.setAttribute("aria-pressed", b.getAttribute("data-v") === estado[g.getAttribute("data-grupo")] ? "true" : "false");
@@ -250,6 +318,12 @@
   });
   raiz.addEventListener("click", function (e) { if (e.target.closest("[data-limpiar]")) limpiar(); });
   aplicar();
+  // Quien llega con una búsqueda hecha (desde la portada o un link) va directo
+  // al buscador con sus resultados, sin pasar por el encabezado.
+  if (estado.q && !location.hash) {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    barra.scrollIntoView({ block: "start" });
+  }
 })();
 </script>
     </section>

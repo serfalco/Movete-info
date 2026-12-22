@@ -545,12 +545,15 @@
 <script>
 (function () {
   var hoy = new Date().toLocaleDateString("en-CA", {timeZone: "America/Argentina/Buenos_Aires"});
+  // Los bloques del día siguen a la vista hasta las 6: a la 1 de la madrugada
+  // las fiestas de esa noche recién empiezan.
+  var noche = new Date(Date.now() - 6 * 36e5).toLocaleDateString("en-CA", {timeZone: "America/Argentina/Buenos_Aires"});
   var visibles = 0;
   document.querySelectorAll("[data-hasta]").forEach(function (s) {
-    if (s.getAttribute("data-hasta") < hoy) { s.style.display = "none"; }
+    if (s.getAttribute("data-hasta") < noche) { s.style.display = "none"; }
   });
   document.querySelectorAll("[data-dia]").forEach(function (s) {
-    if (s.getAttribute("data-dia") < hoy) { s.style.display = "none"; } else { visibles++; }
+    if (s.getAttribute("data-dia") < noche) { s.style.display = "none"; } else { visibles++; }
     if (s.getAttribute("data-dia") === hoy) {
       var h = s.querySelector("h2"); if (h) { h.textContent = "Hoy · " + h.textContent; }
     }

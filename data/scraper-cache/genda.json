@@ -20,16 +20,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261222094157.jpg"
   },
   {
-    "titulo": "Los Noeles de Noel",
-    "fecha": "2026-12-22 19:30:00",
-    "lugar": "Teatro La Nonna",
-    "direccion": "",
-    "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
-  },
-  {
     "titulo": "Acercate con tu cartita a Papa Noel",
     "fecha": "2026-12-22 19:30:00",
     "lugar": "Municipalidad de La Plata",
@@ -40,14 +30,14 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261218105606.jpg"
   },
   {
-    "titulo": "Bicicleteada Nocturna",
-    "fecha": "2026-12-22 20:00:00",
-    "lugar": "Plaza Moreno",
+    "titulo": "Los Noeles de Noel",
+    "fecha": "2026-12-22 19:30:00",
+    "lugar": "Teatro La Nonna",
     "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261222100705",
+    "categoria": "infantil",
+    "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222100706.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
   },
   {
     "titulo": "20 años de Roda - Onda Sabanera",
@@ -58,6 +48,16 @@
     "url": "https://agendalaplata.ar/evento/20-anos-de-roda-onda-sabanera-en-comunidad-ferroviaria-20261222094428",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261222094429.jpg"
+  },
+  {
+    "titulo": "Bicicleteada Nocturna",
+    "fecha": "2026-12-22 20:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261222100705",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222100706.jpg"
   },
   {
     "titulo": "El tío Valen + El sindicato de la locura + Astekas",
