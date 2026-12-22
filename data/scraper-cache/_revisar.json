@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T20:01:47",
+  "generado": "2026-12-22T20:18:15",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -29,13 +29,6 @@
       "titulo": "HUMORISIMAS",
       "lugar": "Centro cultural Buena Vista",
       "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Paseo de Emprendedores en Berisso",
-      "lugar": "Sociedad Italiana",
-      "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
@@ -124,15 +117,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
-      "lugar": "Playón Municipal de Berisso",
+      "titulo": "Apertura Parador Interferencia - Miraflores",
+      "lugar": "Club Universitario de La Plata - Sede Náutica",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Apertura Parador Interferencia - Miraflores",
-      "lugar": "Club Universitario de La Plata - Sede Náutica",
+      "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
+      "lugar": "Playón Municipal de Berisso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
