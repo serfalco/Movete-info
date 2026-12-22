@@ -441,7 +441,7 @@
   <main>
     <section class="home-cover" aria-label="Portada de MoVeTe">
       <div class="home-hero-panel">
-        <p class="eyebrow">La Plata · Edición semanal · <time data-edition-date datetime="2026-12-17" aria-label="Edición del 17 de diciembre de 2026">17.12.2026</time></p>
+        <p class="eyebrow">La Plata · <time data-actualizado datetime="2026-12-22">Actualizado el 22/12</time></p>
         <h1>Qué hacer en La Plata<span class="headline-mark">?</span></h1>
         <p class="home-lead">La cartelera cultural del Gran La Plata, todas las semanas. <span class="home-culture-line">Porque la cultura es encontrarnos.</span></p>
         <form class="home-buscador" role="search" action="/en-vivo/" method="get" data-home-buscador>
@@ -1926,6 +1926,14 @@
       var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
       var hoy = new Date();
       var hoyIso = iso(hoy);
+      // La fecha es la de la última corrida: solo dice "hoy" si fue hoy.
+      var act = document.querySelector('time[data-actualizado]');
+      if (act) {
+        var ayer = iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() - 1));
+        var f = act.getAttribute('datetime');
+        if (f === hoyIso) act.textContent = 'Actualizado hoy';
+        else if (f === ayer) act.textContent = 'Actualizado ayer';
+      }
       var masDias = function (n) { return iso(new Date(hoy.getFullYear(), hoy.getMonth(), hoy.getDate() + n)); };
       var manIso = masDias(1);
       // Finde: el proximo bloque viernes-domingo, o el que esta en curso. La

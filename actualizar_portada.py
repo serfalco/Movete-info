@@ -24,7 +24,7 @@ MESES = (
     "diciembre",
 )
 
-TIME_RE = re.compile(r'<time data-edition-date\b[^>]*>.*?</time>')
+TIME_RE = re.compile(r'<time data-actualizado\b[^>]*>.*?</time>')
 
 
 def jueves_de_edicion(hoy: date) -> date:
@@ -33,17 +33,15 @@ def jueves_de_edicion(hoy: date) -> date:
 
 def actualizar_portada(index_path: Path, hoy: date) -> date:
     jueves = jueves_de_edicion(hoy)
-    etiqueta = jueves.strftime("%d.%m.%Y")
-    aria = f"Edición del {jueves.day} de {MESES[jueves.month - 1]} de {jueves.year}"
-    reemplazo = (
-        f'<time data-edition-date datetime="{jueves.isoformat()}" '
-        f'aria-label="{aria}">{etiqueta}</time>'
-    )
+    # Fecha de esta corrida, no la del jueves de la edición. El "hoy" lo pone
+    # el navegador (index.html) solo si coincide con el día de la visita.
+    reemplazo = (f'<time data-actualizado datetime="{hoy.isoformat()}">'
+                 f'Actualizado el {hoy.day}/{hoy.month}</time>')
 
     contenido = index_path.read_text(encoding="utf-8")
     contenido_nuevo, cantidad = TIME_RE.subn(reemplazo, contenido, count=1)
     if cantidad != 1:
-        raise RuntimeError("No se encontró un único marcador data-edition-date en index.html")
+        raise RuntimeError("No se encontró un único marcador data-actualizado en index.html")
 
     index_path.write_text(contenido_nuevo, encoding="utf-8")
     return jueves
