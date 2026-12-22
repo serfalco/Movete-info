@@ -1484,3 +1484,33 @@ nav a:focus-visible,
 }
 @keyframes mv-banner-sube { from { transform: translateY(100%); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .mv-banner-pie { animation: none; } }
+
+/* /en-vivo/hoy/: un día a la vez y tarjetas compactas en celular. */
+.agenda-siguiente { margin: 22px 0 8px; }
+.agenda-compacta .day-block { scroll-margin-top: 72px; }
+.agenda-compacta .day-block h2:focus { outline: none; }
+@media (max-width: 720px) {
+  .agenda-compacta .grid.cards { gap: 12px; }
+  .agenda-compacta .event-card { position: relative; padding: 12px 14px; }
+  .agenda-compacta .event-card.has-media { min-height: 132px; padding-left: 116px; }
+  .agenda-compacta .event-card .event-card-media,
+  .agenda-compacta .event-card .event-card-media.is-grafica {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 102px;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    aspect-ratio: auto;
+    justify-content: center;
+  }
+  .agenda-compacta .event-card-media.is-grafica .grafica-rubro { display: none; }
+  .agenda-compacta .event-card-topline { margin-bottom: 4px; }
+  .agenda-compacta .event-card h3 { margin: 0 0 4px; font-size: 1.02rem; line-height: 1.2; }
+  .agenda-compacta .event-meta { margin: 0; font-size: .9rem; line-height: 1.35; }
+  .agenda-compacta .event-ticket { margin: 6px 0 0; font-size: .9rem; }
+  .agenda-compacta .event-map-link { margin-top: 8px; padding: 0; border: 0; background: none; box-shadow: none; }
+  .agenda-compacta .event-map-link .map-label { display: none; }
+  .agenda-compacta .event-map-link .map-icon { width: 16px; height: 16px; }
+  .agenda-compacta .ev-acciones { margin-top: 8px; }
+}
