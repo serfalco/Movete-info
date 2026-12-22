@@ -1,45 +1,5 @@
 [
   {
-    "titulo": "Feria para navidad",
-    "fecha": "2026-12-22 18:00:00",
-    "lugar": "Jardín Primitivo",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/feria-para-navidad-en-jardin-primitivo-20261217103012",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261217103013.jpg"
-  },
-  {
-    "titulo": "Acercate con tu cartita a Papa Noel",
-    "fecha": "2026-12-22 19:30:00",
-    "lugar": "Municipalidad de La Plata",
-    "direccion": "",
-    "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/acercate-con-tu-cartita-a-papa-noel-en-municipalidad-de-la-plata-20261218105605",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261218105606.jpg"
-  },
-  {
-    "titulo": "Los Noeles de Noel",
-    "fecha": "2026-12-22 19:30:00",
-    "lugar": "Teatro La Nonna",
-    "direccion": "",
-    "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
-  },
-  {
-    "titulo": "Coro del Club despide el año",
-    "fecha": "2026-12-22 19:30:00",
-    "lugar": "Estadio UNO Jorge Luis Hirschi - Estudiantes de la Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/coro-del-club-despide-el-ano-en-estadio-uno-jorge-luis-hirschi-estudiantes-de-la-plata-20261222094156",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222094157.jpg"
-  },
-  {
     "titulo": "Bicicleteada Nocturna",
     "fecha": "2026-12-22 20:00:00",
     "lugar": "Plaza Moreno",
@@ -120,6 +80,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
   },
   {
+    "titulo": "Mini Recital Maru",
+    "fecha": "2026-12-23 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
+  },
+  {
     "titulo": "The Siniestros",
     "fecha": "2026-12-23 21:00:00",
     "lugar": "Pura Vida",
@@ -138,6 +108,16 @@
     "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
+  },
+  {
+    "titulo": "Perry Crismas",
+    "fecha": "2026-12-24 01:00:00",
+    "lugar": "Guajira Bar",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/perry-crismas-en-guajira-bar-20261222195528",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222195529.jpg"
   },
   {
     "titulo": "Feria de Navidad - Manos Platenses",
@@ -178,6 +158,16 @@
     "url": "https://agendalaplata.ar/evento/esquina-libertad-en-17-y-71-en-centro-cultural-estacion-provincial-20261221114935",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261221114936.jpg"
+  },
+  {
+    "titulo": "EMY covrers",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/emy-covrers-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194106",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222194107.jpg"
   },
   {
     "titulo": "Alika - puro Reggae Music",
@@ -230,6 +220,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261206143605.jpg"
   },
   {
+    "titulo": "Mini Recital Maru",
+    "fecha": "2026-12-30 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
+  },
+  {
     "titulo": "HUMORISIMAS",
     "fecha": "2026-12-30 22:30:00",
     "lugar": "Centro cultural Buena Vista",
@@ -238,6 +238,16 @@
     "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
+  },
+  {
+    "titulo": "Cena de fin de año a la canasta con la familia ferretera",
+    "fecha": "2026-12-31 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/cena-de-fin-de-ano-a-la-canasta-con-la-familia-ferretera-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222193925",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222193926.jpg"
   },
   {
     "titulo": "Post brindis",

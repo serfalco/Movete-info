@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T22:49:01",
+  "generado": "2026-12-22T23:04:11",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -42,12 +42,6 @@
       "ahora": "humor"
     },
     {
-      "titulo": "Show de alumnos - Sing Estudio",
-      "lugar": "Centro Cultural Los lobos",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Noche Mágica: Mario Luis en vivo",
       "lugar": "Paseo de Compras El Rey",
       "antes": "otros",
@@ -56,6 +50,12 @@
     {
       "titulo": "Último Reviente del Año en Copia Club",
       "lugar": "Copia Club",
+      "antes": "a-plasticas",
+      "ahora": "ferias"
+    },
+    {
+      "titulo": "Expo Feria Alas de Sueños - Edición Navidad",
+      "lugar": "Paseo Mitre - My Mark",
       "antes": "a-plasticas",
       "ahora": "ferias"
     },
@@ -78,16 +78,16 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Aalikaa + Genesabori",
-      "lugar": "Guajira Bar",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Latin Club - Último show del año",
       "lugar": "Buena Vista",
       "antes": "otros",
       "ahora": "ferias"
+    },
+    {
+      "titulo": "Aalikaa + Genesabori",
+      "lugar": "Guajira Bar",
+      "antes": "otros",
+      "ahora": "musica"
     },
     {
       "titulo": "Martín Catoira en vivo",
@@ -115,6 +115,13 @@
       "fuente": "genda",
       "rubro": "otros",
       "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Expo Feria Alas de Sueños - Edición Navidad",
+      "lugar": "Paseo Mitre - My Mark",
+      "fuente": "quehay",
+      "rubro": "ferias",
+      "el_titulo_sugiere": "a-plasticas"
     },
     {
       "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
@@ -159,15 +166,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
-      "lugar": "El Expreso",
+      "titulo": "Darlo Trolo",
+      "lugar": "Buena Vista",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Darlo Trolo",
-      "lugar": "Buena Vista",
+      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
+      "lugar": "El Expreso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
