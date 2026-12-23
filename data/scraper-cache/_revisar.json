@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T23:04:11",
+  "generado": "2026-12-23T03:09:50",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -17,12 +17,6 @@
     }
   ],
   "correcciones_de_rubro": [
-    {
-      "titulo": "Bicicleteada Nocturna",
-      "lugar": "Plaza Moreno",
-      "antes": "otros",
-      "ahora": "otros"
-    },
     {
       "titulo": "HUMORISIMAS",
       "lugar": "Centro cultural Buena Vista",
@@ -78,16 +72,16 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Latin Club - Último show del año",
-      "lugar": "Buena Vista",
-      "antes": "otros",
-      "ahora": "ferias"
-    },
-    {
       "titulo": "Aalikaa + Genesabori",
       "lugar": "Guajira Bar",
       "antes": "otros",
       "ahora": "musica"
+    },
+    {
+      "titulo": "Latin Club - Último show del año",
+      "lugar": "Buena Vista",
+      "antes": "otros",
+      "ahora": "ferias"
     },
     {
       "titulo": "Martín Catoira en vivo",
@@ -109,13 +103,6 @@
     }
   ],
   "rubros_dudosos": [
-    {
-      "titulo": "Bicicleteada Nocturna",
-      "lugar": "Plaza Moreno",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
     {
       "titulo": "Expo Feria Alas de Sueños - Edición Navidad",
       "lugar": "Paseo Mitre - My Mark",
@@ -166,15 +153,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Darlo Trolo",
-      "lugar": "Buena Vista",
+      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
+      "lugar": "El Expreso",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
-      "lugar": "El Expreso",
+      "titulo": "Darlo Trolo",
+      "lugar": "Buena Vista",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -264,15 +251,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
