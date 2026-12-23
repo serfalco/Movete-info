@@ -11,6 +11,39 @@
     "imagen": "https://img.quehaylp.com/f/import-9a97ff61cbbace89b410/1080.webp"
   },
   {
+    "sinopsis": "Feria navideña de LUA Tienda & Taller con piezas artesanales hechas en gres: tazas, pocillos, platos, fuentes, floreros y más. Martes 22 y miércoles 23 de 10 a 13:30 y de 17 a 20 hs. 30% off pago en efectivo. Puerta rosa.",
+    "titulo": "Feria Navideña en LUA",
+    "fecha": "2026-12-23 10:00:00",
+    "lugar": "LUA Tienda & Taller",
+    "direccion": "Calle 529 entre 115 y 115 bis, Tolosa, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-navidena-en-lua-2026-12-22",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a5c33e8d08effa19bfae/1080.webp"
+  },
+  {
+    "sinopsis": "Exhibición parte de la primera etapa de la Plataforma Bienal de Arte de La Plata, disponible hasta febrero de 2027 todos los días de 12 a 19 hs.",
+    "titulo": "Plataforma Bienal de Arte de La Plata: LA DERIVA y AROOO",
+    "fecha": "2026-12-23 12:00:00",
+    "lugar": "Pasaje Dardo Rocha",
+    "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/plataforma-bienal-de-arte-de-la-plata-la-deriva-y-arooo-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-1b45645c4bc54e197b5c/1080.webp"
+  },
+  {
+    "sinopsis": "Hot Sale de Feria Las Pepis. Una nueva oportunidad para encontrar propuestas imperdibles y disfrutar de la feria. De 13 a 21 hs.",
+    "titulo": "Feria Las Pepis - Hot Sale",
+    "fecha": "2026-12-23 13:00:00",
+    "lugar": "Buri",
+    "direccion": "Calle 8 esq. 57, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-las-pepis-hot-sale-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7ea6366a965dc144c1a6/1080.webp"
+  },
+  {
     "sinopsis": "Expo Vibra: Palpitando la Navidad. Tarde de emprendimientos, regalos y buena energía en Bye Henry. Convocatoria abierta para emprendedores de todos los rubros (reservas de espacio por mensaje directo a @expovibra).",
     "titulo": "Expo Vibra: Palpitando la Navidad",
     "fecha": "2026-12-23 15:30:00",
@@ -20,6 +53,28 @@
     "url": "https://www.quehaylp.com/evento/expo-vibra-palpitando-la-navidad-2026-12-23",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-76c6bb4f88064c0a0523/1080.webp"
+  },
+  {
+    "sinopsis": "Entrega de la declaración de Personalidad Destacada de la ciudad a la creadora escénica, dramaturga y directora Jazmín García Sathicq en reconocimiento a su trayectoria en el ámbito de las artes escénicas.",
+    "titulo": "Declaración de Personalidad Destacada a Jazmín García Sathicq",
+    "fecha": "2026-12-23 16:00:00",
+    "lugar": "Pasaje Dardo Rocha",
+    "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/declaracion-de-personalidad-destacada-a-jazmin-garcia-sathicq-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-2108a8590d2cb00c848a/1080.webp"
+  },
+  {
+    "sinopsis": "Gran paseo de emprendedores EXPOLUZ con todos los rubros, ofertas navideñas y sorteos.",
+    "titulo": "EXPOLUZ - Gran Paseo de Emprendedores",
+    "fecha": "2026-12-23 16:00:00",
+    "lugar": "Plaza San Martín",
+    "direccion": "Calle 7 y 50, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/expoluz-gran-paseo-de-emprendedores-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-bf208a7d186a74a4804f/1080.webp"
   },
   {
     "sinopsis": "Último reviente del año en Copia Club con los cuatro proyectos: La Tigra, Motora, Acción Colmena e Imprenta Cooperativa. Habrá remates, descuentos, producción gráfica para regalar, mesa de ping pong, mesa de dibujo abierta y barra.",
@@ -55,15 +110,26 @@
     "imagen": "https://img.quehaylp.com/f/import-40a37385a91905b8083c/1080.webp"
   },
   {
-    "sinopsis": "Evento gratuito para todas las edades en Espacio Piamonte: vení a conocer a Papá Noel, dejarle tu cartita y sacarte fotos con tus personajes navideños favoritos. Entrada: un juguete (no excluyente) para donar en estas fiestas.",
-    "titulo": "¡Experiencia de Navidad!",
+    "sinopsis": "Especial Navidad en Feria 71 en Meridiano V, con emprendedores locales, birra artesanal, pizzas y previa navideña en Club de Comedia La Plata. Consultas y reserva de stands por WhatsApp al 2213505007.",
+    "titulo": "Especial Navidad en Feria 71",
     "fecha": "2026-12-23 17:00:00",
-    "lugar": "Espacio Piamonte",
-    "direccion": "San Martín n.384, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/experiencia-de-navidad-2026-12-23",
+    "lugar": "Club de Comedia Resto Bar",
+    "direccion": "Calle 71 entre 17 y 18 #1119, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/especial-navidad-en-feria-71-2026-12-23",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d8f1e15a1955833ede99/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-93ad945b90ad16d3cf78/1080.webp"
+  },
+  {
+    "sinopsis": "Trenzarte participa de la feria en Centro Cultural Lazuli haciendo trenzas.",
+    "titulo": "Trenzarte en Centro Cultural Lazuli",
+    "fecha": "2026-12-23 17:00:00",
+    "lugar": "Lázuli",
+    "direccion": "62 e 4 y 5, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/trenzarte-en-centro-cultural-lazuli-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-f83ac7599eb0710f60d0/1080.webp"
   },
   {
     "sinopsis": "Nueva edición navideña de Expo Feria Alas de Sueños con más de 35 emprendimientos de moda, accesorios, cerámica, gastronomía y propuestas holísticas.",
@@ -77,6 +143,28 @@
     "imagen": "https://img.quehaylp.com/f/import-b6332b437340baa1976e/1080.webp"
   },
   {
+    "sinopsis": "Feria Amiga: emprendedores se unen para el último día de los regalitos. Musicaliza Araujo (Rocola de vinilos).",
+    "titulo": "Feria Amiga",
+    "fecha": "2026-12-23 17:00:00",
+    "lugar": "Tatana",
+    "direccion": "Calle 6 e/ 60 y 61, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-amiga-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7f2495443fc2c90e73aa/1080.webp"
+  },
+  {
+    "sinopsis": "Evento gratuito para todas las edades en Espacio Piamonte: vení a conocer a Papá Noel, dejarle tu cartita y sacarte fotos con tus personajes navideños favoritos. Entrada: un juguete (no excluyente) para donar en estas fiestas.",
+    "titulo": "¡Experiencia de Navidad!",
+    "fecha": "2026-12-23 17:00:00",
+    "lugar": "Espacio Piamonte",
+    "direccion": "San Martín n.384, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/experiencia-de-navidad-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d8f1e15a1955833ede99/1080.webp"
+  },
+  {
     "sinopsis": "Papá Noel visita Aura Eventos para compartir una tarde navideña en familia: los más chiquitos podrán conocerlo, sacarse fotos y entregarle su cartita.",
     "titulo": "Papá Noel en Aura Eventos",
     "fecha": "2026-12-23 18:00:00",
@@ -86,6 +174,38 @@
     "url": "https://www.quehaylp.com/evento/papa-noel-en-aura-eventos-2026-12-23",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-09e9ceb11395ca1aa3e3/1080.webp"
+  },
+  {
+    "sinopsis": "La magia de la Navidad llega a City Bell: vení a conocer a Papá Noel y Mamá Noel, sacate una foto con ellos y disfrutá de una tarde en familia. Evento gratuito para toda la familia.",
+    "titulo": "Papá Noel y Mamá Noel en City Bell",
+    "fecha": "2026-12-23 18:00:00",
+    "lugar": "Calle Cantilo - City Bell",
+    "direccion": "Calle Cantilo, City Bell, La Plata",
+    "categoria": "infantil",
+    "url": "https://www.quehaylp.com/evento/papa-noel-y-mama-noel-en-city-bell-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-739164cfcfcc38c09e6e/1080.webp"
+  },
+  {
+    "titulo": "Feria Anti Navidades",
+    "fecha": "2026-12-23 18:00:00",
+    "lugar": "Vonnegut Libros",
+    "direccion": "Calle 115 Nº 338 e/ 38 y 39, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-anti-navidades-2026-12-22",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-dd9fa2bcae208ac754d8/1080.webp"
+  },
+  {
+    "sinopsis": "Doble propuesta navideña en Ropita Gangsta. Martes 22: Pop Up con Oldies but Goldies, Baldosa Floja, Pesca Vintage y Pilchetto.",
+    "titulo": "Noche de las Vidrieras: Pop Up, Cypher & Pintura en Vivo",
+    "fecha": "2026-12-23 18:00:00",
+    "lugar": "Ropita Gangsta",
+    "direccion": "Calle 61 e/ 7 y 8, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/noche-de-las-vidrieras-pop-up-cypher-pintura-en-vivo-2026-12-22",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-ca35172179e66363ea6a/1080.webp"
   },
   {
     "sinopsis": "Feria de emprendedores navideña con más de 100 stands, spots temáticos y buffet con parrilla.",
@@ -110,6 +230,17 @@
     "imagen": "https://img.quehaylp.com/f/import-feb32133c732506e5abb/1080.webp"
   },
   {
+    "sinopsis": "Noche de las Galerías en Morso Cafecito: DJ en vivo + tragos. Música en vivo, tragos de autor, buena onda y horario extendido hasta las 21:30. Miércoles 23 de diciembre en Av. 51 entre 4 y 5 (N° 474), La Plata. ¡Hay fiesta!",
+    "titulo": "Noche de las Galerías en Morso Cafecito: DJ en vivo + tragos",
+    "fecha": "2026-12-23 19:00:00",
+    "lugar": "Morso Cafecito",
+    "direccion": "Av. 51 N°474 e/ 4 y 5, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/noche-de-las-galerias-morso-cafecito-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/ev-morso-noche-de-las-galerias-2026-12-23/1080.webp"
+  },
+  {
     "precio": 12000,
     "moneda": "ARS",
     "sinopsis": "Especial previa navideña en Bunker Platense. Una noche de copas, buena compañía y degustación libre de vino tinto, rosado, blanco, gin y café.",
@@ -123,26 +254,26 @@
     "imagen": "https://img.quehaylp.com/f/import-cb97cc5d71ea843eac49/1080.webp"
   },
   {
-    "sinopsis": "Noche de las Galerías en Morso Cafecito: DJ en vivo + tragos. Música en vivo, tragos de autor, buena onda y horario extendido hasta las 21:30. Miércoles 23 de diciembre en Av. 51 entre 4 y 5 (N° 474), La Plata. ¡Hay fiesta!",
-    "titulo": "Noche de las Galerías en Morso Cafecito: DJ en vivo + tragos",
+    "sinopsis": "Apertura del Bar de Fábrica de Cerveza Bärfuss. Canillas de birra artesanal directa, mucho fuego, naturaleza y street food en el patio cervecero. Horario: 19:00 a 00:00 hs (sin reserva previa (ingreso libre)).",
+    "titulo": "Bärfuss Bar de Fábrica — Cerveza & Street Food",
     "fecha": "2026-12-23 19:00:00",
-    "lugar": "Morso Cafecito",
-    "direccion": "Av. 51 N°474 e/ 4 y 5, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/noche-de-las-galerias-morso-cafecito-2026-12-23",
+    "lugar": "Cerveza Bärfuss (Bar de Fábrica)",
+    "direccion": "Calle 41 #1940 entre 133 y 134, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/barfuss-bar-de-fabrica-cerveza-street-food-2026-12-22",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/ev-morso-noche-de-las-galerias-2026-12-23/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/barfuss-000922b0fcc1d087/1080.webp"
   },
   {
-    "sinopsis": "Inauguración de la muestra de obras de Laura Lara para cerrar el 2026 en Entre Pueblos City Bell. Duración de la muestra: 2 semanas. Reservas por WhatsApp al 221-576-1288.",
-    "titulo": "Inauguración muestra de Laura Lara",
-    "fecha": "2026-12-23 20:00:00",
-    "lugar": "Entre Pueblos City Bell",
-    "direccion": "Calle 13c #372 e/ 473 y 472, La Plata",
-    "categoria": "a-plasticas",
-    "url": "https://www.quehaylp.com/evento/inauguracion-muestra-de-laura-lara-2026-12-23",
+    "sinopsis": "Obra de teatro infantil navideña \"Los Noeles de Noel\" en Teatro La Nonna. ¡Traé tu cartita! Funciones martes 22 y miércoles 23 de diciembre a las 19:30 hs.",
+    "titulo": "Los Noeles de Noel",
+    "fecha": "2026-12-23 19:30:00",
+    "lugar": "Teatro La Nonna",
+    "direccion": "Calle 47 N° 395 esq. 3, La Plata, La Plata",
+    "categoria": "infantil",
+    "url": "https://www.quehaylp.com/evento/los-noeles-de-noel-2026-12-22",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d1e683133968baf5ff81/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-de1eccbf036bf39e8845/1080.webp"
   },
   {
     "sinopsis": "Previa de Navidad en Roda Hípica con samba en vivo de Mais Uma, show en vivo de El Polaco y DJs en vivo. De 20:00 a 22:00 hs entrada libre y gratuita con una cerveza de cortesía; cena de 21:00 a 00:00 hs.",
@@ -154,6 +285,28 @@
     "url": "https://www.quehaylp.com/evento/roda-hipica-mais-uma-el-polaco-en-vivo-2026-12-23",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-7aee8faf659a829a3141/1080.webp"
+  },
+  {
+    "sinopsis": "Anteúltimo Piano Bar del 2026 en Casa Tomada con @negrojacinto como artista invitadx junto a @pepefilcho, @arielgiordano__, @ticky_mago y @flamenka_. Entrada gratuita.",
+    "titulo": "Piano Bar: Anteúltimo Piano del 2026 con @negrojacinto",
+    "fecha": "2026-12-23 20:00:00",
+    "lugar": "Casa Tomada Wine House",
+    "direccion": "Calle 11 N.º 569 e/ 43 y 44, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/piano-bar-anteultimo-piano-del-2026-con-negrojacinto-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-f97f8a4f1453224e16ed/1080.webp"
+  },
+  {
+    "sinopsis": "Inauguración de la muestra de obras de Laura Lara para cerrar el 2026 en Entre Pueblos City Bell. Duración de la muestra: 2 semanas. Reservas por WhatsApp al 221-576-1288.",
+    "titulo": "Inauguración muestra de Laura Lara",
+    "fecha": "2026-12-23 20:00:00",
+    "lugar": "Entre Pueblos City Bell",
+    "direccion": "Calle 13c #372 e/ 473 y 472, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/inauguracion-muestra-de-laura-lara-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d1e683133968baf5ff81/1080.webp"
   },
   {
     "precio": 11000,
@@ -168,6 +321,17 @@
     "imagen": "https://img.quehaylp.com/f/import-661d4801522f697b7d41/1080.webp"
   },
   {
+    "sinopsis": "Karaoke y minirecital de Emiliano en el Salón Jodorowsky. Sorteos y baile. Promos gastronómicas para grupos.",
+    "titulo": "CANTOBAR - Minirecital Emiliano",
+    "fecha": "2026-12-23 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/cantobar-minirecital-emiliano-2026-12-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-288fb180b61a9ab8fba9/1080.webp"
+  },
+  {
     "sinopsis": "Recital de Thessiniestros en Pura Vida. Entrada gratuita. La banda sorpresa anunciada en la agenda semanal de Pura Vida para el miércoles 23 de diciembre a las 21 h.",
     "titulo": "Thessiniestros en Pura Vida",
     "fecha": "2026-12-23 21:00:00",
@@ -177,17 +341,6 @@
     "url": "https://www.quehaylp.com/evento/banda-sorpresa-en-pura-vida-2026-12-23",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-772b998dd2ebb921a424/1080.webp"
-  },
-  {
-    "sinopsis": "Ciclo de música en vivo con Edward Lopez Dúo (Florencia Lopez y Marcos Edward), interpretando clásicos del jazz y el soul en el comedor de Hazaña Bar de Barrio. Carta completa disponible desde las 19:00 hs.",
-    "titulo": "Jazz en vivo: Edward Lopez Dúo",
-    "fecha": "2026-12-23 21:30:00",
-    "lugar": "Hazaña",
-    "direccion": "Calle 6 entre 62 y 63, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/jazz-en-vivo-edward-lopez-duo-2026-12-23",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-c72f017be7a8dbb7d579/1080.webp"
   },
   {
     "sinopsis": "Noche de funk, soul y R&B con música en vivo junto a Lúmina en Entre Pueblos City Bell. Se abona derecho a espectáculo. Reservas por WhatsApp al 221-576-1288.",
@@ -201,15 +354,15 @@
     "imagen": "https://img.quehaylp.com/f/import-6849aa4ee0bbf3af1395/1080.webp"
   },
   {
-    "sinopsis": "Zafary Navidad al aire libre con DJs Santi Mazza, Juan Rigliano y Alejo Ludueña. Evento exclusivo para mayores de 18 años (sector VIP +21). Venta de tickets presencial en Wallace Berisso (Av.",
-    "titulo": "Zafary Navidad",
-    "fecha": "2026-12-24 00:00:00",
-    "lugar": "Class Eventos",
-    "direccion": "Calle 12 entre 157 y 158, Berisso, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/zafary-navidad-2026-12-24",
+    "sinopsis": "Ciclo de música en vivo con Edward Lopez Dúo (Florencia Lopez y Marcos Edward), interpretando clásicos del jazz y el soul en el comedor de Hazaña Bar de Barrio. Carta completa disponible desde las 19:00 hs.",
+    "titulo": "Jazz en vivo: Edward Lopez Dúo",
+    "fecha": "2026-12-23 21:30:00",
+    "lugar": "Hazaña",
+    "direccion": "Calle 6 entre 62 y 63, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/jazz-en-vivo-edward-lopez-duo-2026-12-23",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-5dfdd9a1c3bed5c5934e/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-c72f017be7a8dbb7d579/1080.webp"
   },
   {
     "sinopsis": "Fiesta Incógnita con Mario Mario (@mario_mario_77) en Pura Vida. Entrada gratis.",
@@ -221,52 +374,6 @@
     "url": "https://www.quehaylp.com/evento/fiesta-incognita-mario-mario-2026-12-23",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-63e10e275acf4dffdde9/1080.webp"
-  },
-  {
-    "precio": 15000,
-    "moneda": "ARS",
-    "titulo": "Perry Crismas con Denis y las Perlas",
-    "fecha": "2026-12-24 01:00:00",
-    "lugar": "Guajira Bar",
-    "direccion": "Calle 49 N° 484, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/perry-crismas-con-denis-y-las-perlas-2026-12-25",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-a025764ac3d673737aa0/1080.webp"
-  },
-  {
-    "precio": 10000,
-    "moneda": "ARS",
-    "titulo": "Nox Summer: edición Navidad",
-    "fecha": "2026-12-24 01:30:00",
-    "lugar": "Asociación Alemana",
-    "direccion": "Predio al Aire Libre, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/nox-summer-edicion-navidad-2026-12-24",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-cdf18012a888025f430b/1080.webp"
-  },
-  {
-    "sinopsis": "Fiesta de Navidad organizada por Fenix Active Night con DJ set de @faustino.tejero. Preventa 1 de entradas anticipadas.",
-    "titulo": "Navidad en Sanma - Fenix Active Night",
-    "fecha": "2026-12-24 02:00:00",
-    "lugar": "Club Atlético y Social San Martín",
-    "direccion": "Club Atlético y Social San Martín, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/navidad-en-sanma-fenix-active-night-2026-12-24",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-096083025cf7243705f7/1080.webp"
-  },
-  {
-    "sinopsis": "Jesica Falaschi b2b Hers y Márquez b2b Manija (techno, house, indie, hardgroove, electro y trance) en Ciudad de Gatos este jueves 24 de diciembre desde las 2 AM.",
-    "titulo": "Jesica Falaschi b2b Hers + Márquez b2b Manija en Ciudad de Gatos",
-    "fecha": "2026-12-24 02:00:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/jesica-falaschi-b2b-hers-marquez-b2b-manija-en-ciudad-de-gatos-2026-12-24",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-7ffe1f3d62de3973530a/1080.webp"
   },
   {
     "sinopsis": "Los vecinos de 29 y 54 reciben a Papá Noel en una tradición que lleva 55 años en La Plata.",
@@ -328,29 +435,6 @@
     "imagen": "https://img.quehaylp.com/f/import-59ce5b99872ac2eccea6/1080.webp"
   },
   {
-    "sinopsis": "Fiesta de Navidad en Taco con DJ Viqui Weis (+26 años). Entradas disponibles pidiéndolas a los organizadores.",
-    "titulo": "Navidad en Taco - DJ Viqui Weis (+26)",
-    "fecha": "2026-12-24 23:59:00",
-    "lugar": "Taco",
-    "direccion": "La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/navidad-en-taco-dj-viqui-weis-26-2026-12-24",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-ae9c85a2ef076e733b7d/1080.webp"
-  },
-  {
-    "precio": 20000,
-    "moneda": "ARS",
-    "titulo": "Navigatos",
-    "fecha": "2026-12-24 23:59:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/navigatos-2026-12-24",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-bf107949dbd1f4863c59/1080.webp"
-  },
-  {
     "precio": 15000,
     "moneda": "ARS",
     "sinopsis": "Esta Navidad se festeja a puro reggaetón old school y fiesta en el Club San Luis. Entradas disponibles en bio de @safaeraoficialokk, mesas VIP al 1171273858.",
@@ -366,15 +450,14 @@
   {
     "precio": 15000,
     "moneda": "ARS",
-    "sinopsis": "NAVIDAD 2026 — FOX × MEDUSA × JAGUAR Esta Navidad nos volvemos a encontrar para celebrar una noche especial en La Plata Rugby Club.",
-    "titulo": "Navidad - The Fox x Medusa x Jaguar",
+    "titulo": "Fiesta de Navidad en Hípico",
     "fecha": "2026-12-24 23:59:00",
-    "lugar": "La Plata Rugby Club",
-    "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/navidad-the-fox-x-medusa-x-jaguar-2026-12-24",
+    "lugar": "Club Hípico La Plata",
+    "direccion": "Av. 52 s/n, Paseo del Bosque, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/fiesta-de-navidad-en-hipico-2026-12-24",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-3d8f633df0f868d1019b/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-a658f496-9833-4b68-91eb-31c7809521bc-d22c7aea/1080.webp"
   },
   {
     "sinopsis": "Terminas de brindar, te comes todo en la mesa dulce y salis para la gárgolas Nochebuena, jueves 24 de diciembre, después del brindis. Horario exacto a confirmar.",
@@ -388,16 +471,51 @@
     "imagen": "https://img.quehaylp.com/f/import-316a3ba017b7fefb058c/1080.webp"
   },
   {
+    "precio": 20000,
+    "moneda": "ARS",
+    "titulo": "Navigatos",
+    "fecha": "2026-12-24 23:59:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/navigatos-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-bf107949dbd1f4863c59/1080.webp"
+  },
+  {
+    "sinopsis": "Fiesta de Navidad en Taco con DJ Viqui Weis (+26 años). Entradas disponibles pidiéndolas a los organizadores.",
+    "titulo": "Navidad en Taco - DJ Viqui Weis (+26)",
+    "fecha": "2026-12-24 23:59:00",
+    "lugar": "Taco",
+    "direccion": "La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/navidad-en-taco-dj-viqui-weis-26-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-ae9c85a2ef076e733b7d/1080.webp"
+  },
+  {
     "precio": 15000,
     "moneda": "ARS",
-    "titulo": "Fiesta de Navidad en Hípico",
+    "sinopsis": "NAVIDAD 2026 — FOX × MEDUSA × JAGUAR Esta Navidad nos volvemos a encontrar para celebrar una noche especial en La Plata Rugby Club.",
+    "titulo": "Navidad - The Fox x Medusa x Jaguar",
     "fecha": "2026-12-24 23:59:00",
-    "lugar": "Club Hípico La Plata",
-    "direccion": "Av. 52 s/n, Paseo del Bosque, La Plata, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/fiesta-de-navidad-en-hipico-2026-12-24",
+    "lugar": "La Plata Rugby Club",
+    "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/navidad-the-fox-x-medusa-x-jaguar-2026-12-24",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-a658f496-9833-4b68-91eb-31c7809521bc-d22c7aea/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-3d8f633df0f868d1019b/1080.webp"
+  },
+  {
+    "sinopsis": "Zafary Navidad al aire libre con DJs Santi Mazza, Juan Rigliano y Alejo Ludueña. Evento exclusivo para mayores de 18 años (sector VIP +21). Venta de tickets presencial en Wallace Berisso (Av.",
+    "titulo": "Zafary Navidad",
+    "fecha": "2026-12-25 00:00:00",
+    "lugar": "Class Eventos",
+    "direccion": "Calle 12 entre 157 y 158, Berisso, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/zafary-navidad-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-5dfdd9a1c3bed5c5934e/1080.webp"
   },
   {
     "sinopsis": "Navidad by Park con DJs en vivo después del brindis. Entrada libre y gratuita.",
@@ -411,17 +529,6 @@
     "imagen": "https://img.quehaylp.com/f/import-95713d483ae83247263f/1080.webp"
   },
   {
-    "sinopsis": "Fiesta de Navidad al aire libre para mayores de 28 años, con dos pistas y food trucks. Pista Electrónica: Fani (@fani.dj), José Bosch (@djjbosch) y Fran Peñaflor (@franpenaflor).",
-    "titulo": "Fiesta de Navidad (+28)",
-    "fecha": "2026-12-25 01:00:00",
-    "lugar": "Ría Eventos",
-    "direccion": "521 y 151, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/fiesta-de-navidad-28-2026-12-25",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-9113683ba0904170424a/1080.webp"
-  },
-  {
     "precio": 50000,
     "moneda": "ARS",
     "sinopsis": "Manteca - Edicion Navidad 🎄 en Casa Perez, Centenario",
@@ -433,6 +540,29 @@
     "url": "https://www.quehaylp.com/evento/manteca-edicion-navidad-2026-12-24",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/ev-e4f19ca54c2469c34a11/1080.webp"
+  },
+  {
+    "sinopsis": "Fiesta de Navidad al aire libre para mayores de 28 años, con dos pistas y food trucks. Pista Electrónica: Fani (@fani.dj), José Bosch (@djjbosch) y Fran Peñaflor (@franpenaflor).",
+    "titulo": "Fiesta de Navidad (+28)",
+    "fecha": "2026-12-25 01:00:00",
+    "lugar": "Ría Eventos",
+    "direccion": "521 y 151, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/fiesta-de-navidad-28-2026-12-25",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-9113683ba0904170424a/1080.webp"
+  },
+  {
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "Perry Crismas con Denis y las Perlas",
+    "fecha": "2026-12-25 01:00:00",
+    "lugar": "Guajira Bar",
+    "direccion": "Calle 49 N° 484, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/perry-crismas-con-denis-y-las-perlas-2026-12-25",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a025764ac3d673737aa0/1080.webp"
   },
   {
     "precio": 30000,
@@ -459,6 +589,40 @@
     "imagen": "https://img.quehaylp.com/f/import-18e57e94e34cbf9c8dfc/1080.webp"
   },
   {
+    "precio": 10000,
+    "moneda": "ARS",
+    "titulo": "Nox Summer: edición Navidad",
+    "fecha": "2026-12-25 01:30:00",
+    "lugar": "Asociación Alemana",
+    "direccion": "Predio al Aire Libre, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/nox-summer-edicion-navidad-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-cdf18012a888025f430b/1080.webp"
+  },
+  {
+    "sinopsis": "Jesica Falaschi b2b Hers y Márquez b2b Manija (techno, house, indie, hardgroove, electro y trance) en Ciudad de Gatos este jueves 24 de diciembre desde las 2 AM.",
+    "titulo": "Jesica Falaschi b2b Hers + Márquez b2b Manija en Ciudad de Gatos",
+    "fecha": "2026-12-25 02:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/jesica-falaschi-b2b-hers-marquez-b2b-manija-en-ciudad-de-gatos-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7ffe1f3d62de3973530a/1080.webp"
+  },
+  {
+    "sinopsis": "Fiesta de Navidad organizada por Fenix Active Night con DJ set de @faustino.tejero. Preventa 1 de entradas anticipadas.",
+    "titulo": "Navidad en Sanma - Fenix Active Night",
+    "fecha": "2026-12-25 02:00:00",
+    "lugar": "Club Atlético y Social San Martín",
+    "direccion": "Club Atlético y Social San Martín, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/navidad-en-sanma-fenix-active-night-2026-12-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-096083025cf7243705f7/1080.webp"
+  },
+  {
     "precio": 7000,
     "moneda": "ARS",
     "titulo": "Fiesta Terror: Navidad en Barrio Hipódromo",
@@ -483,17 +647,6 @@
     "imagen": "https://img.quehaylp.com/f/import-b722844b7cc4e2633bcf/1080.webp"
   },
   {
-    "sinopsis": "Se Viene La Maroma cierra el año en Pura Vida con DJ invitado (cumbia) y posible banda amiga sorpresa. Entrada gratis.",
-    "titulo": "Se Viene La Maroma - Cierre de año",
-    "fecha": "2026-12-26 00:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/se-viene-la-maroma-cierre-de-ano-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-0706d1d802b6ad16c870/1080.webp"
-  },
-  {
     "sinopsis": "Recorrido en bicicleta de 10 km por puntos históricos de Tolosa, con relato de su historia durante el recorrido. Es participativo, recreativo y familiar.",
     "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
     "fecha": "2026-12-26 16:00:00",
@@ -505,15 +658,14 @@
     "imagen": "https://img.quehaylp.com/f/import-9f542216aef2a3b66d7f/1080.webp"
   },
   {
-    "sinopsis": "56° Muestra Colectiva [REVELADOS] de Espacio [ f ] Fotografía, con coordinación docente de Fabián Scarsella y Emanuel Lucero.",
-    "titulo": "56° Muestra Colectiva [REVELADOS] - Espacio [ f ] Fotografía",
+    "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
     "fecha": "2026-12-26 18:00:00",
-    "lugar": "Centro Cultural Islas Malvinas",
-    "direccion": "Calle 19 y 51, La Plata, La Plata",
-    "categoria": "a-plasticas",
-    "url": "https://www.quehaylp.com/evento/56-muestra-colectiva-revelados-espacio-f-fotografia-2026-12-26",
+    "lugar": "Playón Municipal de Berisso",
+    "direccion": "Av. Montevideo y 11, Berisso, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/noches-de-compras-en-berisso-show-en-vivo-de-la-nueva-luna-y-sorteo-na-2026-12-26",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-ecfb7a18bd4de6125875/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-cf7b2a8624acbdc674f2/1080.webp"
   },
   {
     "sinopsis": "Despedida del año del jardín con promos en comida y bebidas, música en vivo, DJ de vinilos (Feli Soul DJ) y cierres de La Última Púa (@laultimapua.75) y Gastón Trombini (@trombinigaston), cantante de Etiqueta Negra.",
@@ -525,6 +677,17 @@
     "url": "https://www.quehaylp.com/evento/fin-de-ano-primitivo-2026-12-26",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-f6388c00ced91bda936b/1080.webp"
+  },
+  {
+    "sinopsis": "La Winchería festeja su primer aniversario con cocina prendida, tragos, música en vivo y DJs. Desde las 18 hs.",
+    "titulo": "Primer Aniversario La Winchería",
+    "fecha": "2026-12-26 18:00:00",
+    "lugar": "La Winchería",
+    "direccion": "Diagonal 79 Nº 1026 (entre 55 y 56), La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/primer-aniversario-la-wincheria-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-709473f63f4ee317cd48/1080.webp"
   },
   {
     "precio": 10000,
@@ -540,25 +703,15 @@
     "imagen": "https://img.quehaylp.com/f/import-ccb123772182d6a144d3/1080.webp"
   },
   {
-    "sinopsis": "La Winchería festeja su primer aniversario con cocina prendida, tragos, música en vivo y DJs. Desde las 18 hs.",
-    "titulo": "Primer Aniversario La Winchería",
+    "sinopsis": "56° Muestra Colectiva [REVELADOS] de Espacio [ f ] Fotografía, con coordinación docente de Fabián Scarsella y Emanuel Lucero.",
+    "titulo": "56° Muestra Colectiva [REVELADOS] - Espacio [ f ] Fotografía",
     "fecha": "2026-12-26 18:00:00",
-    "lugar": "La Winchería",
-    "direccion": "Diagonal 79 Nº 1026 (entre 55 y 56), La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/primer-aniversario-la-wincheria-2026-12-26",
+    "lugar": "Centro Cultural Islas Malvinas",
+    "direccion": "Calle 19 y 51, La Plata, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/56-muestra-colectiva-revelados-espacio-f-fotografia-2026-12-26",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-709473f63f4ee317cd48/1080.webp"
-  },
-  {
-    "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
-    "fecha": "2026-12-26 18:00:00",
-    "lugar": "Playón Municipal de Berisso",
-    "direccion": "Av. Montevideo y 11, Berisso, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/noches-de-compras-en-berisso-show-en-vivo-de-la-nueva-luna-y-sorteo-na-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-cf7b2a8624acbdc674f2/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-ecfb7a18bd4de6125875/1080.webp"
   },
   {
     "sinopsis": "Medusa, tus sábados son en Medusa. Entrada e inscripción por Eventbrite.",
@@ -585,6 +738,28 @@
     "imagen": "https://img.quehaylp.com/f/import-77beda5cdbe91eef35d4/1080.webp"
   },
   {
+    "sinopsis": "La Cantata Verdad y Vida cumple 25 años. Se presenta en la Sala La Ginastera del Teatro Argentino de La Plata. Entrada libre y gratuita.",
+    "titulo": "La Cantata Verdad y Vida - 25 años",
+    "fecha": "2026-12-26 19:30:00",
+    "lugar": "Teatro Argentino de La Plata",
+    "direccion": "Av. 51 N.º 702, entre 9 y 10, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/la-cantata-verdad-y-vida-25-anos-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-aeab820e4df0f28edaa4/1080.webp"
+  },
+  {
+    "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Segunda fecha con SINA. Entrada gratuita.",
+    "titulo": "Ciclo de Música Electrónica: SINA",
+    "fecha": "2026-12-26 20:00:00",
+    "lugar": "Mercado 55",
+    "direccion": "Calle 1 y 55, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-sina-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+  },
+  {
     "sinopsis": "Luis Salinas en concierto con artistas invitados.",
     "titulo": "Luis Salinas en concierto",
     "fecha": "2026-12-26 20:00:00",
@@ -607,15 +782,26 @@
     "imagen": "https://img.quehaylp.com/f/import-23fb43f01b6a8d9833aa/1080.webp"
   },
   {
-    "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Segunda fecha con SINA. Entrada gratuita.",
-    "titulo": "Ciclo de Música Electrónica: SINA",
+    "sinopsis": "Milonga de la Plaza: noche de tango con TDJ invitado KB Aravena. Organizan Fernando Napoliello, Kike Rilo, Martín Pérez León y Facu Curi. Entrada a la gorra.",
+    "titulo": "Milonga de la Plaza",
     "fecha": "2026-12-26 20:00:00",
-    "lugar": "Mercado 55",
-    "direccion": "Calle 1 y 55, La Plata, La Plata",
+    "lugar": "Centro Cultural Islas Malvinas",
+    "direccion": "Calle 19 y 51, La Plata, La Plata",
     "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-sina-2026-12-26",
+    "url": "https://www.quehaylp.com/evento/milonga-de-la-plaza-2026-12-26",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-6363d675347888c09657/1080.webp"
+  },
+  {
+    "sinopsis": "Latin Club presenta su último show del año en Buena Vista La Plata. Anticipadas con descuento. Reservas por WhatsApp al 221 545-0060 o 221 525-4670.",
+    "titulo": "Latin Club - Último show del año",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Buena Vista",
+    "direccion": "Av. 51 entre 18 y 19 N° 1177, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/latin-club-ultimo-show-del-ano-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-41fbb4b47016f22aea75/1080.webp"
   },
   {
     "titulo": "Chau 2026: Stand Up by Neko + Milo Portillo",
@@ -626,6 +812,17 @@
     "url": "https://www.quehaylp.com/evento/chau-2026-stand-up-by-neko-milo-portillo-2026-12-26",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-40a4c0e826d85023fc33/1080.webp"
+  },
+  {
+    "sinopsis": "🎶 ¡Se viene una noche a pura música y fiesta en Raíces del Dawson! 🎶 Este sábado 26 de diciembre, desde las 21 hs, recibimos a Los Hermanos Herrera para disfrutar de una noche imperdible. 💃 Música en vivo, buena onda y todo el ritmo de Pa’…",
+    "titulo": "Los Hermanos Herrera en Raíces del Dawson",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Bar Cultura Raíces del Dawson",
+    "direccion": "Calle Nueva York (Calle 2) Nº 4658, Berisso, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/los-hermanos-herrera-en-raices-del-dawson-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-63901b9f1f8682b9a2fc/1080.webp"
   },
   {
     "sinopsis": "Show de @aalikaa y @genesaborioficial en Guajira.",
@@ -650,17 +847,6 @@
     "imagen": "https://img.quehaylp.com/f/import-5c9b8cc69b0885ce5211/1080.webp"
   },
   {
-    "sinopsis": "Latin Club presenta su último show del año en Buena Vista La Plata. Anticipadas con descuento. Reservas por WhatsApp al 221 545-0060 o 221 525-4670.",
-    "titulo": "Latin Club - Último show del año",
-    "fecha": "2026-12-26 21:00:00",
-    "lugar": "Buena Vista",
-    "direccion": "Av. 51 entre 18 y 19 N° 1177, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/latin-club-ultimo-show-del-ano-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-41fbb4b47016f22aea75/1080.webp"
-  },
-  {
     "sinopsis": "26/12 sábado EMY Covers en @laferrecult 21 hs.",
     "titulo": "EMY covrers",
     "fecha": "2026-12-26 21:00:00",
@@ -672,17 +858,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261222194107.jpg"
   },
   {
-    "sinopsis": "🎶 ¡Se viene una noche a pura música y fiesta en Raíces del Dawson! 🎶 Este sábado 26 de diciembre, desde las 21 hs, recibimos a Los Hermanos Herrera para disfrutar de una noche imperdible. 💃 Música en vivo, buena onda y todo el ritmo de Pa’…",
-    "titulo": "Los Hermanos Herrera en Raíces del Dawson",
-    "fecha": "2026-12-26 21:00:00",
-    "lugar": "Bar Cultura Raíces del Dawson",
-    "direccion": "Calle Nueva York (Calle 2) Nº 4658, Berisso, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/los-hermanos-herrera-en-raices-del-dawson-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-63901b9f1f8682b9a2fc/1080.webp"
-  },
-  {
     "sinopsis": "Martín Catoira se presenta en vivo en Entre Pueblos City Bell. Se abona derecho a espectáculo. Reservas vía WhatsApp al 221-576-1288.",
     "titulo": "Martín Catoira en vivo",
     "fecha": "2026-12-26 21:30:00",
@@ -692,6 +867,18 @@
     "url": "https://www.quehaylp.com/evento/martin-catoira-en-vivo-2026-12-26",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-f60360f8df195d74c04d/1080.webp"
+  },
+  {
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "Bsides Beatles Experience en La Ferretería",
+    "fecha": "2026-12-26 21:30:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/bsides-beatles-experience-en-la-ferreteria-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-4824d1ea01d7c20da70c/1080.webp"
   },
   {
     "precio": 18000,
@@ -707,18 +894,6 @@
     "imagen": "https://img.quehaylp.com/f/import-916a3daf14ea22a6c882/1080.webp"
   },
   {
-    "precio": 15000,
-    "moneda": "ARS",
-    "titulo": "Bsides Beatles Experience en La Ferretería",
-    "fecha": "2026-12-26 21:30:00",
-    "lugar": "Teatro Bar Cultural La Ferretería",
-    "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/bsides-beatles-experience-en-la-ferreteria-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-4824d1ea01d7c20da70c/1080.webp"
-  },
-  {
     "sinopsis": "Show en vivo de Rodri Rock en Nash, La Plata.",
     "titulo": "Rodri Rock en Nash",
     "fecha": "2026-12-26 22:00:00",
@@ -730,17 +905,6 @@
     "imagen": "https://img.quehaylp.com/f/import-b521f6c77f5a49f4ff23/1080.webp"
   },
   {
-    "sinopsis": "El Cuartito del Pepa despide el año en Vermú Ensenada con una noche para bailar. Entrada totalmente gratuita.",
-    "titulo": "El Cuartito del Pepa - Despedimos el año",
-    "fecha": "2026-12-26 23:00:00",
-    "lugar": "Vermú",
-    "direccion": "Calle La Merced N° 134, Paseo Gastronómico, Ensenada, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/el-cuartito-del-pepa-despedimos-el-ano-2026-12-26",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-5ede753ad17d871f86db/1080.webp"
-  },
-  {
     "sinopsis": "Mortalkumbia.ar ATENCIÓN 🚨: MORTAL KUMBIA EDICIÓN MANTECOLERA - VICKY TU MUJER | DJ BRIVN | DJ CHANGA | MAURIT 🚨 26/12 | EN CIUDAD DE GATOS | BUSCABAS UN LUGAR DONDE DIVERTIRTE EN LA SEMANA RARA ENTRE FIESTAS?",
     "titulo": "Mortal Kumbia",
     "fecha": "2026-12-26 23:00:00",
@@ -750,6 +914,17 @@
     "url": "https://www.quehaylp.com/evento/mortal-kumbia-2026-12-26-2",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-f38e4a39a74042b2429a/1080.webp"
+  },
+  {
+    "sinopsis": "El Cuartito del Pepa despide el año en Vermú Ensenada con una noche para bailar. Entrada totalmente gratuita.",
+    "titulo": "El Cuartito del Pepa - Despedimos el año",
+    "fecha": "2026-12-26 23:00:00",
+    "lugar": "Vermú",
+    "direccion": "Calle La Merced N° 134, Paseo Gastronómico, Ensenada, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/el-cuartito-del-pepa-despedimos-el-ano-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-5ede753ad17d871f86db/1080.webp"
   },
   {
     "precio": 25000,
@@ -786,6 +961,17 @@
     "imagen": "https://img.quehaylp.com/f/import-75d531b4ffbf30b69ded/1080.webp"
   },
   {
+    "sinopsis": "Se Viene La Maroma cierra el año en Pura Vida con DJ invitado (cumbia) y posible banda amiga sorpresa. Entrada gratis.",
+    "titulo": "Se Viene La Maroma - Cierre de año",
+    "fecha": "2026-12-27 00:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/se-viene-la-maroma-cierre-de-ano-2026-12-26",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-0706d1d802b6ad16c870/1080.webp"
+  },
+  {
     "sinopsis": "Fiesta Kinky Nasty en Guajira (trasnoche del sábado 26/12).",
     "titulo": "Kinky Nasty",
     "fecha": "2026-12-27 00:00:00",
@@ -808,6 +994,17 @@
     "imagen": "https://img.quehaylp.com/f/import-f58b73a1106660a00fc3/1080.webp"
   },
   {
+    "sinopsis": "Última edición del año de Folklore a la Carta en La Pulpe, con almuerzo y música en vivo de Benja Labriola y Ale Marchesotti. Reservas por WhatsApp al 1166832645.",
+    "titulo": "Folklore a la Carta: Benja Labriola y Ale Marchesotti",
+    "fecha": "2026-12-27 12:00:00",
+    "lugar": "La Pulpe",
+    "direccion": "Calles 161 y 78, Los Hornos, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/folklore-a-la-carta-benja-labriola-y-ale-marchesotti-2026-12-27",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7fc78bb6c1a7e6918ddc/1080.webp"
+  },
+  {
     "sinopsis": "Cierre de año a pura tierra y vuelos en el Bosque de La Plata. De 13:00 a 20:00 hs, con Best Trick al primero de 18:00 a 19:00 hs. Todos los riders invitados; traer algo para compartir la tarde.",
     "titulo": "Último Ride del año en el Bosque",
     "fecha": "2026-12-27 13:00:00",
@@ -817,6 +1014,17 @@
     "url": "https://www.quehaylp.com/evento/ultimo-ride-del-ano-en-el-bosque-2026-12-27",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-6a21e97410ef878860d5/1080.webp"
+  },
+  {
+    "sinopsis": "Despedida de año de Juntada Cumbiera con zapada en vivo, artista invitado y DJ Thai & Sunex. Entrada libre y gratuita. Prohibido el ingreso con comida y bebida.",
+    "titulo": "Juntada Cumbiera",
+    "fecha": "2026-12-27 15:00:00",
+    "lugar": "Galpón de las Artes",
+    "direccion": "Calle 71 e/ 13 y 14, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/juntada-cumbiera-2026-12-27",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-cea05abfe04edd716ef4/1080.webp"
   },
   {
     "sinopsis": "Jornada navideña familiar en la plaza del barrio con juegos, torneo de penales, inflables, golosinas y merienda, banco de dibujos, maquillaje artístico, cortes de pelo infantiles, sorteos, sorpresas y la visita de Papá Noel.",
@@ -981,6 +1189,17 @@
     "imagen": "https://img.quehaylp.com/f/import-78f4da7b60b09f71a862/1080.webp"
   },
   {
+    "sinopsis": "La Roda Hípica se vive en Hípico Music Bar para despedir el año a puro ritmo de samba. En vivo: Orquesta Kaluqueña, Roda Hípica, Mais Uma y DJs en vivo toda la noche.",
+    "titulo": "Roda Hípica: Orquesta Kaluqueña en vivo",
+    "fecha": "2026-12-30 20:00:00",
+    "lugar": "Club Hípico La Plata",
+    "direccion": "Av. 52 s/n, Paseo del Bosque, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/roda-hipica-orquesta-kaluquena-en-vivo-2026-12-30",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c208e6ae195b024c16e2/1080.webp"
+  },
+  {
     "precio": 10000,
     "moneda": "ARS",
     "sinopsis": "Show en Pura Vida Bar. Entradas por Alpogo.",
@@ -1005,6 +1224,17 @@
     "imagen": "https://img.quehaylp.com/f/import-c674fa8609451196f9b9/1080.webp"
   },
   {
+    "sinopsis": "¡¡HOLA !!! ¡ Te proponemos estar juntos para recibir el 2026 ! ¡Están todos invitados ! Quienes no tengan con quien pasarla o no sepan dónde ponerse o simplemente que quieran empezar el año con nosotros. ¡VENITE CON TU FAMILIA , TUS AMIGOS!",
+    "titulo": "Cena de fin de año a la canasta con la familia ferretera",
+    "fecha": "2026-12-31 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería",
+    "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/cena-de-fin-de-ano-a-la-canasta-con-la-familia-ferretera-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222193926.jpg"
+  },
+  {
     "precio": 25000,
     "moneda": "ARS",
     "titulo": "New Year's Party",
@@ -1017,17 +1247,17 @@
     "imagen": "https://img.quehaylp.com/f/import-716519b32a51c15b3636/1080.webp"
   },
   {
-    "precio": 18000,
+    "precio": 15000,
     "moneda": "ARS",
-    "sinopsis": "Fiesta de Año Nuevo de Picheo 808 en el Club San Luis de La Plata para recibir el nuevo año con música y show en vivo.",
-    "titulo": "Picheo 808 - Año Nuevo en La Plata",
+    "sinopsis": "Celebración de Año Nuevo para recibir el 2027 en Hípico Music Bar. Apertura trasnoche post-brindis (02:30 hs), dress code blanco, DJs en vivo y pista al aire libre en el Bosque. Entradas anticipadas a la venta por PassLP.",
+    "titulo": "Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco)",
     "fecha": "2026-12-31 23:59:00",
-    "lugar": "Club San Luis",
-    "direccion": "Av. 520, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/picheo-808-ano-nuevo-en-la-plata-2026-12-31",
+    "lugar": "Club Hípico La Plata",
+    "direccion": "Av. 52 s/n, Paseo del Bosque, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/ano-nuevo-2027-en-hipico-music-bar-2026-12-31",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-932215bf-3148-47db-b5a3-66a154bd3d33-68c9ef6a/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-3fa22cd2-e80a-414d-babe-7dc35eb999c8-dcc49362/1080.webp"
   },
   {
     "precio": 120000,
@@ -1056,17 +1286,17 @@
     "imagen": "https://img.quehaylp.com/f/ev-1c11eae6fcd1ea4ba8e2/1080.webp"
   },
   {
-    "precio": 15000,
+    "precio": 18000,
     "moneda": "ARS",
-    "sinopsis": "Celebración de Año Nuevo para recibir el 2027 en Hípico Music Bar. Apertura trasnoche post-brindis (02:30 hs), dress code blanco, DJs en vivo y pista al aire libre en el Bosque. Entradas anticipadas a la venta por PassLP.",
-    "titulo": "Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco)",
+    "sinopsis": "Fiesta de Año Nuevo de Picheo 808 en el Club San Luis de La Plata para recibir el nuevo año con música y show en vivo.",
+    "titulo": "Picheo 808 - Año Nuevo en La Plata",
     "fecha": "2026-12-31 23:59:00",
-    "lugar": "Club Hípico La Plata",
-    "direccion": "Av. 52 s/n, Paseo del Bosque, La Plata, La Plata",
-    "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/ano-nuevo-2027-en-hipico-music-bar-2026-12-31",
+    "lugar": "Club San Luis",
+    "direccion": "Av. 520, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/picheo-808-ano-nuevo-en-la-plata-2026-12-31",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-3fa22cd2-e80a-414d-babe-7dc35eb999c8-dcc49362/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-932215bf-3148-47db-b5a3-66a154bd3d33-68c9ef6a/1080.webp"
   },
   {
     "precio": 15000,
@@ -1125,6 +1355,18 @@
     "imagen": "https://img.quehaylp.com/f/import-cdffdabbd8e2c91e98f7/1080.webp"
   },
   {
+    "precio": 90000,
+    "moneda": "ARS",
+    "titulo": "Ensamble Roda de Samba | Taller de Verano",
+    "fecha": "2027-01-06 16:00:00",
+    "lugar": "ESPACIO SUDAKA",
+    "direccion": "Av. 7 entre 68 y 69, La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/ensamble-roda-de-samba-taller-de-verano-2027-01-06",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-4aa0b49bd0f359b81317/1080.webp"
+  },
+  {
     "titulo": "BEAT: Percusión Latina | Taller de Verano",
     "fecha": "2027-01-07 18:00:00",
     "lugar": "ESPACIO SUDAKA",
@@ -1181,17 +1423,6 @@
     "imagen": "https://img.quehaylp.com/f/import-a3b4571623f466266d45/1080.webp"
   },
   {
-    "sinopsis": "Nueva edición del tradicional festival japonés Bon Odori en La Plata, para compartir la cultura japonesa a través de sus danzas, música, gastronomía y costumbres. Desde las 17:00 h.",
-    "titulo": "Bon Odori La Plata",
-    "fecha": "2027-01-09 17:00:00",
-    "lugar": "Colonia Urquiza (Calle 186 y 482)",
-    "direccion": "Calle 186 y 482, Colonia Urquiza, La Plata, La Plata",
-    "categoria": "danza",
-    "url": "https://www.quehaylp.com/evento/bon-odori-la-plata-2027-01-09",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-04e66aafd7dd09868e77/1080.webp"
-  },
-  {
     "sinopsis": "Especial JinTae Day - Noche de Kpop para celebrar a Jin y V (BTS). Habrá bloques, buffet, show fandancer y stores con productos kpopers. Preventas disponibles (incluyen consumición + regalito del JinTae Day).",
     "titulo": "Especial JinTae Day - Noche de Kpop",
     "fecha": "2027-01-09 19:00:00",
@@ -1238,17 +1469,6 @@
     "imagen": "https://img.quehaylp.com/f/import-71b9ae9b08299b4609b6/1080.webp"
   },
   {
-    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
-    "titulo": "Javier Malosetti Trío",
-    "fecha": "2027-01-15 20:00:00",
-    "lugar": "Desafinado Club",
-    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
-    "categoria": "impro",
-    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
-  },
-  {
     "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Quinta fecha con BONGIO. Entrada gratuita.",
     "titulo": "Ciclo de Música Electrónica: BONGIO",
     "fecha": "2027-01-15 20:00:00",
@@ -1258,6 +1478,17 @@
     "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-bongio-2027-01-15",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+  },
+  {
+    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
+    "titulo": "Javier Malosetti Trío",
+    "fecha": "2027-01-15 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "impro",
+    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
   },
   {
     "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
@@ -1435,17 +1666,6 @@
     "imagen": "https://img.quehaylp.com/f/import-38f3e41c82ba56d4ddcf/1080.webp"
   },
   {
-    "sinopsis": "UNA BUENA MUJER El universo de Chéjov llega al teatro platense Con dramaturgia y dirección de Sebastián Ojea y la actuación de Vanesa Ruggieri, el unipersonal propone una mirada contemporánea sobre el amor, la dependencia emocional y las…",
-    "titulo": "Una Buena Mujer",
-    "fecha": "2027-03-06 21:00:00",
-    "lugar": "Escenario 40",
-    "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata",
-    "categoria": "teatro",
-    "url": "https://www.quehaylp.com/evento/una-buena-mujer-2027-03-06",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-421202c6756672f6fae1/1080.webp"
-  },
-  {
     "sinopsis": "Entradas oficiales por Livepass para GUASONES en el Hipódromo de La Plata.",
     "titulo": "Guasones en el Hipódromo de La Plata",
     "fecha": "2027-03-06 21:00:00",
@@ -1455,6 +1675,17 @@
     "url": "https://www.quehaylp.com/evento/guasones-en-el-hipodromo-de-la-plata-2027-03-06",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-74d6bbc13aeed1d66fc4/1080.webp"
+  },
+  {
+    "sinopsis": "UNA BUENA MUJER El universo de Chéjov llega al teatro platense Con dramaturgia y dirección de Sebastián Ojea y la actuación de Vanesa Ruggieri, el unipersonal propone una mirada contemporánea sobre el amor, la dependencia emocional y las…",
+    "titulo": "Una Buena Mujer",
+    "fecha": "2027-03-06 21:00:00",
+    "lugar": "Escenario 40",
+    "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/una-buena-mujer-2027-03-06",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-421202c6756672f6fae1/1080.webp"
   },
   {
     "precio": 35000,

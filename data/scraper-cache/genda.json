@@ -1,45 +1,5 @@
 [
   {
-    "titulo": "Bicicleteada Nocturna",
-    "fecha": "2026-12-22 20:00:00",
-    "lugar": "Plaza Moreno",
-    "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261222100705",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222100706.jpg"
-  },
-  {
-    "titulo": "20 años de Roda - Onda Sabanera",
-    "fecha": "2026-12-22 20:00:00",
-    "lugar": "Comunidad Ferroviaria",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/20-anos-de-roda-onda-sabanera-en-comunidad-ferroviaria-20261222094428",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222094429.jpg"
-  },
-  {
-    "titulo": "El tío Valen + El sindicato de la locura + Astekas",
-    "fecha": "2026-12-22 20:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/el-tio-valen-el-sindicato-de-la-locura-astekas-en-pura-vida-20261219235807",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261219235808.jpg"
-  },
-  {
-    "titulo": "Jam de pintura",
-    "fecha": "2026-12-22 20:30:00",
-    "lugar": "Las Artes Cervecería Cultural",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/jam-de-pintura-en-las-artes-cerveceria-cultural-20261222101254",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222101255.jpg"
-  },
-  {
     "titulo": "Feria de Navidad - Manos Platenses",
     "fecha": "2026-12-23 11:00:00",
     "lugar": "Plaza Azcuénaga",
@@ -70,6 +30,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261222101928.jpg"
   },
   {
+    "titulo": "Música y vermu",
+    "fecha": "2026-12-23 19:00:00",
+    "lugar": "Morso cafecito",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/musica-y-vermu-en-morso-cafecito-20261223003045",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261223003046.jpg"
+  },
+  {
     "titulo": "Los Noeles de Noel",
     "fecha": "2026-12-23 19:30:00",
     "lugar": "Teatro La Nonna",
@@ -80,16 +50,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
   },
   {
-    "titulo": "Mini Recital Maru",
-    "fecha": "2026-12-23 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
-  },
-  {
     "titulo": "The Siniestros",
     "fecha": "2026-12-23 21:00:00",
     "lugar": "Pura Vida",
@@ -98,6 +58,16 @@
     "url": "https://agendalaplata.ar/evento/the-siniestros-en-pura-vida-20261222180639",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261222180640.jpg"
+  },
+  {
+    "titulo": "Mini Recital Maru",
+    "fecha": "2026-12-23 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
   },
   {
     "titulo": "HUMORISIMAS",
@@ -160,16 +130,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261221114936.jpg"
   },
   {
-    "titulo": "EMY covrers",
-    "fecha": "2026-12-26 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/emy-covrers-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194106",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222194107.jpg"
-  },
-  {
     "titulo": "Alika - puro Reggae Music",
     "fecha": "2026-12-26 21:00:00",
     "lugar": "Guajira Bar",
@@ -178,6 +138,16 @@
     "url": "https://agendalaplata.ar/evento/alika-puro-reggae-music-guajira-bar-20261126181704",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261126181705.jpg"
+  },
+  {
+    "titulo": "EMY covrers",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/emy-covrers-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194106",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222194107.jpg"
   },
   {
     "titulo": "Empoederadas",

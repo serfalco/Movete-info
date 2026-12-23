@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T03:09:50",
+  "generado": "2026-12-23T10:30:47",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -7,13 +7,6 @@
       "lugar": "Plaza Moreno",
       "se_publica": "18:00 (quehay)",
       "otra_fuente": "21:00 (planilla)"
-    },
-    {
-      "dia": "2026-12-26",
-      "titulo": "Se Viene La Maroma - Cierre de año",
-      "lugar": "Pura Vida",
-      "se_publica": "23:55 (genda)",
-      "otra_fuente": "00:00 (quehay)"
     }
   ],
   "correcciones_de_rubro": [
@@ -72,16 +65,16 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Aalikaa + Genesabori",
-      "lugar": "Guajira Bar",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Latin Club - Último show del año",
       "lugar": "Buena Vista",
       "antes": "otros",
       "ahora": "ferias"
+    },
+    {
+      "titulo": "Aalikaa + Genesabori",
+      "lugar": "Guajira Bar",
+      "antes": "otros",
+      "ahora": "musica"
     },
     {
       "titulo": "Martín Catoira en vivo",
@@ -109,6 +102,13 @@
       "fuente": "quehay",
       "rubro": "ferias",
       "el_titulo_sugiere": "a-plasticas"
+    },
+    {
+      "titulo": "Piano Bar: Anteúltimo Piano del 2026 con @negrojacinto",
+      "lugar": "Casa Tomada Wine House",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
     },
     {
       "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
