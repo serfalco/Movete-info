@@ -210,11 +210,18 @@
       medir(acc === "wa" ? "whatsapp" : acc, pagina);
     } else if (el.matches("[data-share]")) {
       medir("whatsapp", pagina);
+    } else if (el.matches("[data-favoritos]")) {
+      medir("favoritos", pagina);
     } else if (el.closest(".event-ticket") || el.matches("a.button[target=_blank]:not([data-share])")) {
       if (!/wa\.me/.test(el.getAttribute("href") || "")) medir("entradas", pagina);
     } else if (el.closest("[data-grupo], .mapa-chip") && el.dataset.v !== "") {
       medir("filtro", (el.closest("[data-grupo]") ? el.closest("[data-grupo]").dataset.grupo + ":" : "") + (el.dataset.v || el.textContent.trim()));
     }
+  }, true);
+
+  // Alguien dejó su mail en la invitación al newsletter (no se guarda cuál).
+  document.addEventListener("submit", (ev) => {
+    if (ev.target.closest(".nl-linea")) medir("newsletter", pagina);
   }, true);
 
   // Búsquedas: se cuenta el término cuando la persona deja de escribir, y
