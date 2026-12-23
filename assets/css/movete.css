@@ -533,6 +533,18 @@ p {
   padding-top: 18px;
 }
 
+/* Invitación al newsletter: letra chica, sin cartel. El campo queda en 16px:
+   con menos, el iPhone agranda la página al tocarlo. */
+.nl-linea { margin: 28px 0 0; max-width: 34rem; font-size: .88rem; line-height: 1.45; color: var(--muted); }
+.nl-linea label { display: block; color: var(--ink); }
+.nl-linea .nl-campo { display: flex; align-items: baseline; gap: 14px; max-width: 21rem; margin: 2px 0 6px; }
+.nl-linea input[type="email"] { flex: 1 1 auto; min-width: 0; padding: 8px 0; border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; background: none; color: var(--ink); font: inherit; font-size: 16px; }
+.nl-linea input[type="email"]:focus { outline: 0; border-bottom: 2px solid var(--accent); }
+.nl-linea button { padding: 10px 0; border: 0; background: none; color: var(--accent-text); font: inherit; font-weight: 700; cursor: pointer; }
+.nl-linea p { margin: 0; font-size: .8rem; }
+.nl-linea a { color: inherit; text-decoration: underline; }
+.nl-nota { margin: 10px 0 0; font-size: .88rem; color: var(--muted); }
+
 .home-page .site-notice {
   margin-top: 24px;
 }
