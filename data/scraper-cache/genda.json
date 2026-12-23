@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Feria de Navidad - Manos Platenses",
-    "fecha": "2026-12-23 11:00:00",
-    "lugar": "Plaza Azcuénaga",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/feria-de-navidad-manos-platenses-en-plaza-azcuenaga-20261220000345",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261220000346.jpg"
-  },
-  {
     "titulo": "Feria Chin chin",
     "fecha": "2026-12-23 15:00:00",
     "lugar": "Cösmiko",
@@ -48,6 +38,16 @@
     "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
+  },
+  {
+    "titulo": "Bicicleteada nocturna",
+    "fecha": "2026-12-23 20:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261223111703",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261223111704.jpg"
   },
   {
     "titulo": "The Siniestros",
@@ -198,16 +198,6 @@
     "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
-  },
-  {
-    "titulo": "HUMORISIMAS",
-    "fecha": "2026-12-30 22:30:00",
-    "lugar": "Centro cultural Buena Vista",
-    "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
   },
   {
     "titulo": "Cena de fin de año a la canasta con la familia ferretera",

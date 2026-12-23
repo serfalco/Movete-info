@@ -22,12 +22,6 @@
   <meta name="theme-color" content="#ece3c6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a1611" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="/assets/css/movete.css">
-  <style>
-    .nl-form { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; }
-    .nl-form input[type="email"] { flex: 1 1 200px; min-width: 0; font: inherit; font-size: 1rem; padding: 11px 14px; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--paper); color: var(--ink); }
-    .nl-form button { cursor: pointer; }
-    .nl-nota { margin: 10px 0 0; font-size: .88rem; color: var(--muted); }
-  </style>
 </head>
 <body id="top">
   <header class="site-header">
@@ -49,24 +43,20 @@
 
     <section class="section">
       <h2>Próximas fechas</h2>
-      <p class="empty">Por ahora no hay funciones anunciadas en La Plata. La última fue el sábado 14 de noviembre de 2026 en <a href="/en-vivo/sala/teatro-argentino-de-la-plata/">Teatro Argentino de La Plata</a>.</p><h2 style="margin-top:28px">Parecido, en las próximas semanas</h2><ul class="obra-parecidos" style="line-height:1.7"><li><a href="/en-vivo/obra/noche-de-show-futttura-tributo-a-tini-fitness-dance-gl/">Noche de Show FUTTTURA - Tributo a Tini (Fitness Dance GL)</a> · dom 27/12 · Club Banco Provincia de City Bell</li></ul><h2 style="margin-top:28px">Más para hacer en La Plata</h2><ul class="obra-mas" style="line-height:1.8"><li><a href="/en-vivo/danza/">Más danza en La Plata →</a></li><li><a href="/en-vivo/verano/">Qué hacer en el verano en La Plata →</a></li><li><a href="/en-vivo/fiestas/">Navidad y Año Nuevo en La Plata →</a></li><li><a href="/en-vivo/carnaval/">Carnaval en La Plata →</a></li><li><a href="/en-vivo/hoy/">Qué hacer hoy en La Plata →</a></li><li><a href="/en-vivo/fin-de-semana/">Qué hacer este fin de semana →</a></li><li><a href="/en-vivo/gratis/">Gratis y a la gorra en La Plata →</a></li><li><a href="/en-vivo/sala/">Salas y espacios culturales de La Plata →</a></li><li><a href="/">Agenda cultural de La Plata →</a></li></ul>
+      <p class="empty">Por ahora no hay funciones anunciadas en La Plata. La última fue el sábado 14 de noviembre de 2026 en <a href="/en-vivo/sala/teatro-argentino-de-la-plata/">Teatro Argentino de La Plata</a>.</p><h2 style="margin-top:28px">Parecido, en las próximas semanas</h2><ul class="obra-parecidos" style="line-height:1.7"><li><a href="/en-vivo/obra/noche-de-show-futttura-tributo-a-tini-fitness-dance-gl/">Noche de Show FUTTTURA - Tributo a Tini (Fitness Dance GL)</a> · dom 27/12 · Club Banco Provincia de City Bell</li><li><a href="/en-vivo/obra/bon-odori-la-plata/">Bon Odori La Plata</a> · sáb 9/1 · Colonia Urquiza (Calle 186 y 482)</li></ul><h2 style="margin-top:28px">Más para hacer en La Plata</h2><ul class="obra-mas" style="line-height:1.8"><li><a href="/en-vivo/danza/">Más danza en La Plata →</a></li><li><a href="/en-vivo/verano/">Qué hacer en el verano en La Plata →</a></li><li><a href="/en-vivo/fiestas/">Navidad y Año Nuevo en La Plata →</a></li><li><a href="/en-vivo/carnaval/">Carnaval en La Plata →</a></li><li><a href="/en-vivo/hoy/">Qué hacer hoy en La Plata →</a></li><li><a href="/en-vivo/fin-de-semana/">Qué hacer este fin de semana →</a></li><li><a href="/en-vivo/gratis/">Gratis y a la gorra en La Plata →</a></li><li><a href="/en-vivo/sala/">Salas y espacios culturales de La Plata →</a></li><li><a href="/">Agenda cultural de La Plata →</a></li></ul>
     </section>
 
-    <section class="section">
-      <article class="card">
-        <p class="tag">No te lo pierdas</p>
-        <h2>¿Qué hay esta semana en La Plata?</h2>
-        <p>Dejanos tu mail y todos los jueves te llega la cartelera: teatro, música, stand up y cine. Sin spam.</p>
-        <form class="nl-form" action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
-          <label for="nl-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Tu mail</label>
+    <aside class="nl-linea" aria-label="Newsletter">
+      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
+        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
+        <span class="nl-campo">
           <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
-          <input type="hidden" name="embed" value="1">
-          <button class="button small" type="submit">Avisame</button>
-        </form>
-        <p class="nl-nota">Te llega un mail para confirmar. Un envío por semana.</p>
-      </article>
-    </section>
-
+          <button type="submit">Sumarme</button>
+        </span>
+        <input type="hidden" name="embed" value="1">
+      </form>
+      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
+    </aside>
     <p class="site-notice">La info puede cambiar. Confirmá horarios y disponibilidad con la sala o la ticketera.</p>
     <p style="margin-top:24px"><a href="/en-vivo/">← Volver a la cartelera de En Vivo</a></p>
   </main>

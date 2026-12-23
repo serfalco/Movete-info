@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-23T10:30:47",
+  "generado": "2026-12-23T18:06:56",
   "horarios_en_conflicto": [
     {
       "dia": "2026-12-23",
@@ -11,6 +11,12 @@
   ],
   "correcciones_de_rubro": [
     {
+      "titulo": "Bicicleteada nocturna",
+      "lugar": "Plaza Moreno",
+      "antes": "otros",
+      "ahora": "otros"
+    },
+    {
       "titulo": "HUMORISIMAS",
       "lugar": "Centro cultural Buena Vista",
       "antes": "otros",
@@ -20,18 +26,6 @@
       "titulo": "Alika - puro Reggae Music",
       "lugar": "Guajira Bar",
       "antes": "ferias",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "HUMORISIMAS",
-      "lugar": "Centro cultural Buena Vista",
-      "antes": "otros",
-      "ahora": "humor"
-    },
-    {
-      "titulo": "Noche Mágica: Mario Luis en vivo",
-      "lugar": "Paseo de Compras El Rey",
-      "antes": "otros",
       "ahora": "musica"
     },
     {
@@ -96,6 +90,13 @@
     }
   ],
   "rubros_dudosos": [
+    {
+      "titulo": "Bicicleteada nocturna",
+      "lugar": "Plaza Moreno",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
     {
       "titulo": "Expo Feria Alas de Sueños - Edición Navidad",
       "lugar": "Paseo Mitre - My Mark",
@@ -188,6 +189,27 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Cena de Fin de Año con show de Jorge Manarino",
+      "lugar": "Parrilla Don Clemente",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "INTRA - Fin de Año",
+      "lugar": "Ciudad de Gatos",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Juebless Fin de Año",
+      "lugar": "Casaca",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Especial JinTae Day - Noche de Kpop",
       "lugar": "Cervecería Amberes Bier Huis",
       "fuente": "quehay",
@@ -251,15 +273,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
