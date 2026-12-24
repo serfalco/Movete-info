@@ -1,85 +1,5 @@
 [
   {
-    "titulo": "Feria Chin chin",
-    "fecha": "2026-12-23 15:00:00",
-    "lugar": "Cösmiko",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/feria-chin-chin-en-cosmiko-20261221103822",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261221103823.jpg"
-  },
-  {
-    "titulo": "Poesía - Cuentagotas de amor",
-    "fecha": "2026-12-23 16:30:00",
-    "lugar": "Morso cafecito",
-    "direccion": "",
-    "categoria": "charlas",
-    "url": "https://agendalaplata.ar/evento/poesia-cuentagotas-de-amor-en-morso-cafecito-20261222101927",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222101928.jpg"
-  },
-  {
-    "titulo": "Música y vermu",
-    "fecha": "2026-12-23 19:00:00",
-    "lugar": "Morso cafecito",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/musica-y-vermu-en-morso-cafecito-20261223003045",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261223003046.jpg"
-  },
-  {
-    "titulo": "Los Noeles de Noel",
-    "fecha": "2026-12-23 19:30:00",
-    "lugar": "Teatro La Nonna",
-    "direccion": "",
-    "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/los-noeles-de-noel-en-teatro-la-nonna-20261221121655",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261221121656.jpg"
-  },
-  {
-    "titulo": "Bicicleteada nocturna",
-    "fecha": "2026-12-23 20:00:00",
-    "lugar": "Plaza Moreno",
-    "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/bicicleteada-nocturna-en-plaza-moreno-20261223111703",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261223111704.jpg"
-  },
-  {
-    "titulo": "The Siniestros",
-    "fecha": "2026-12-23 21:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/the-siniestros-en-pura-vida-20261222180639",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222180640.jpg"
-  },
-  {
-    "titulo": "Mini Recital Maru",
-    "fecha": "2026-12-23 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
-  },
-  {
-    "titulo": "HUMORISIMAS",
-    "fecha": "2026-12-23 22:30:00",
-    "lugar": "Centro cultural Buena Vista",
-    "direccion": "",
-    "categoria": "otros",
-    "url": "https://agendalaplata.ar/evento/humorisimas-centro-cultural-buena-vista-20261201163730",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261201163731.jpg"
-  },
-  {
     "titulo": "Perry Crismas",
     "fecha": "2026-12-24 01:00:00",
     "lugar": "Guajira Bar",
@@ -218,25 +138,5 @@
     "url": "https://agendalaplata.ar/evento/post-brindis-ciudad-de-gatos-20261203094723",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261203094724.jpg"
-  },
-  {
-    "titulo": "Canticuentos",
-    "fecha": "2027-02-27 19:30:00",
-    "lugar": "Teatro Metro",
-    "direccion": "",
-    "categoria": "infantil",
-    "url": "https://agendalaplata.ar/evento/canticuentos-en-teatro-metro-20261222181130",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222181131.jpg"
-  },
-  {
-    "titulo": "No te va a gustar",
-    "fecha": "2027-03-13 21:00:00",
-    "lugar": "Hipódromo de La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/no-te-va-a-gustar-hipodromo-de-la-plata-20261128154856",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261128154857.jpg"
   }
 ]
