@@ -17,6 +17,14 @@
 - [Cine](https://movete.info/cine/): cartelera de cine de La Plata con horarios por sala, cineclubes y funciones especiales.
 - [Mapa cultural](https://movete.info/mapa/): qué hay cerca, en La Plata y alrededores.
 
+## Cine
+- [Películas en cartel](https://movete.info/cine/pelis/): ficha de cada película con salas y horarios en La Plata.
+- [Cinema City](https://movete.info/cine/sala/cinema-city/)
+- [Cinema Ocho](https://movete.info/cine/sala/cinema-ocho/)
+- [Cinema Paradiso](https://movete.info/cine/sala/cinema-paradiso/)
+- [Cinema Rocha](https://movete.info/cine/sala/cinema-rocha/)
+- [Cinema San Martin](https://movete.info/cine/sala/cinema-san-martin/)
+
 ## Por tipo de evento
 - [Teatro](https://movete.info/en-vivo/teatro/)
 - [Música](https://movete.info/en-vivo/musica/)
@@ -34,3 +42,8 @@
 
 ## Archivo
 - [Ediciones anteriores](https://movete.info/en-vivo/archivo/)
+
+## Cómo usar estos datos
+- Cada show tiene su página en https://movete.info/en-vivo/obra/ con día, hora, sala, dirección y, cuando se conocen, precio y entradas.
+- Los horarios son de La Plata, Argentina (UTC-3). La agenda se actualiza varias veces por semana; antes de ir conviene confirmar con la sala.
+- Fuente para citar: MoVeTe, https://movete.info/
