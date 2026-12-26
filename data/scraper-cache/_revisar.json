@@ -1,7 +1,13 @@
 {
-  "generado": "2026-12-24T03:40:46",
+  "generado": "2026-12-26T12:23:04",
   "horarios_en_conflicto": [],
   "correcciones_de_rubro": [
+    {
+      "titulo": "Bicicleteada Histórica y Solidaria por Tolosa",
+      "lugar": "La Plata",
+      "antes": "otros",
+      "ahora": "otros"
+    },
     {
       "titulo": "Alika - puro Reggae Music",
       "lugar": "Guajira Bar",
@@ -53,11 +59,32 @@
   ],
   "rubros_dudosos": [
     {
-      "titulo": "37° Muestra Anual de Fotoperiodismo Argentino",
-      "lugar": "Centro Cultural Islas Malvinas",
-      "fuente": "quehay",
+      "titulo": "Bicicleteada Histórica y Solidaria por Tolosa",
+      "lugar": "La Plata",
+      "fuente": "genda",
       "rubro": "otros",
       "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "La Plata Pedalea",
+      "lugar": "Plaza Moreno",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Casona del Casco Santa Rosa - Última visita guiada del año",
+      "lugar": "Pereyra Iraola - Parque de la Ancianidad - Casco Santa Rosa",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "La Plata baila tango - Festival y campeonato",
+      "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+      "fuente": "genda",
+      "rubro": "danza",
+      "el_titulo_sugiere": "musica"
     },
     {
       "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
@@ -67,8 +94,22 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Vibra: Sunset Patio & Noche Bar",
+      "lugar": "La Caleta Espacio Gastronómico & Cervecero",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Apertura Parador Interferencia - Miraflores",
       "lugar": "Club Universitario de La Plata - Sede Náutica",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Despedida de año en la casa club: Bandas en vivo",
+      "lugar": "Casa Club Vándalos MC La Plata",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -88,8 +129,22 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "La Dillinger - Cierre de año",
+      "lugar": "Blondie Cultural",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Último Ride del año en el Bosque",
       "lugar": "Paseo del Bosque",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Birrita filosófica en el río",
+      "lugar": "Serendipia Isla Santiago",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -165,13 +220,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "INTRA - Fin de Año",
-      "lugar": "Ciudad de Gatos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Juebless Fin de Año",
       "lugar": "Casaca",
       "fuente": "quehay",
@@ -179,8 +227,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "RODA Hípica presenta a Hernán y La Champions Liga",
-      "lugar": "Club Hípico La Plata",
+      "titulo": "INTRA - Fin de Año",
+      "lugar": "Ciudad de Gatos",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -195,6 +243,13 @@
     {
       "titulo": "LEO García",
       "lugar": "Desafinado Club",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Iniciación del VERANO",
+      "lugar": "Antártica",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -249,6 +304,27 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
+      "lugar": "Espacio Live",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Kat Riggins & her Blues Revival, en Espacio Live",
+      "lugar": "Espacio Live",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Santa SE COPA",
+      "lugar": "Santa Bárbara Hockey Club",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
       "lugar": "Isla Paulino",
       "fuente": "quehay",
@@ -266,6 +342,13 @@
       "titulo": "CIRCUS: Øostil + The Element",
       "lugar": "Chacra El Descanso",
       "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Quema de Momos 2027 (entrada libre)",
+      "lugar": "La Plata",
+      "fuente": "planilla",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     }

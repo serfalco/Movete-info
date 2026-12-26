@@ -1,33 +1,33 @@
 [
   {
-    "titulo": "Perry Crismas",
-    "fecha": "2026-12-24 01:00:00",
-    "lugar": "Guajira Bar",
+    "titulo": "Bicicleteada Histórica y Solidaria por Tolosa",
+    "fecha": "2026-12-26 16:00:00",
+    "lugar": "La Plata",
     "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/perry-crismas-en-guajira-bar-20261222195528",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/bicicleteada-historica-y-solidaria-por-tolosa-en-plaza-el-carmen-20261226114049",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222195529.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261226114050.jpg"
   },
   {
-    "titulo": "Feria de Navidad - Manos Platenses",
-    "fecha": "2026-12-24 11:00:00",
-    "lugar": "Plaza Azcuénaga",
+    "titulo": "Feria - Club de la comedia",
+    "fecha": "2026-12-26 17:00:00",
+    "lugar": "Meridiano V",
     "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/feria-de-navidad-manos-platenses-en-plaza-azcuenaga-20261220000345",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/feria-club-de-la-comedia-en-meridiano-v-20261226095043",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261220000346.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261226095044.jpg"
   },
   {
-    "titulo": "¿Querés pasar un 24 diferente?",
-    "fecha": "2026-12-24 23:55:00",
-    "lugar": "Lázuli",
+    "titulo": "El barrio está de festejo",
+    "fecha": "2026-12-26 19:00:00",
+    "lugar": "La Plata",
     "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/queres-pasar-un-24-diferente-en-lazuli-20261217102551",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261217102552.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
   },
   {
     "titulo": "Luces en el espejo - Última función",
@@ -38,6 +38,26 @@
     "url": "https://agendalaplata.ar/evento/luces-en-el-espejo-ultima-funcion-escenario-40-20261206143353",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261206143354.jpg"
+  },
+  {
+    "titulo": "Luis Salinas",
+    "fecha": "2026-12-26 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/luis-salinas-en-desafinado-club-20261226095244",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226095245.jpg"
+  },
+  {
+    "titulo": "Ulises Manggini + Días de odio",
+    "fecha": "2026-12-26 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/ulises-manggini-dias-de-odio-en-blondie-cultural-20261225155451",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261225155452.jpg"
   },
   {
     "titulo": "Esquina Libertad",
@@ -90,6 +110,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261203100325.jpg"
   },
   {
+    "titulo": "Dilinger + Medusa Gate + Tripulantes del Fournier",
+    "fecha": "2026-12-26 23:55:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/dilinger-medusa-gate-tripulantes-del-fournier-en-blondie-cultural-20261225154731",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261225154732.jpg"
+  },
+  {
     "titulo": "Se Viene La Maroma",
     "fecha": "2026-12-26 23:55:00",
     "lugar": "Pura Vida",
@@ -100,6 +130,66 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261222180803.jpg"
   },
   {
+    "titulo": "La Plata Pedalea",
+    "fecha": "2026-12-27 10:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/la-plata-pedalea-en-plaza-moreno-20261225153358",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261225153359.jpg"
+  },
+  {
+    "titulo": "Casona del Casco Santa Rosa - Última visita guiada del año",
+    "fecha": "2026-12-27 14:00:00",
+    "lugar": "Pereyra Iraola - Parque de la Ancianidad - Casco Santa Rosa",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/casona-del-casco-santa-rosa-ultima-visita-guiada-del-ano-en-pereyra-iraola-parque-de-la-ancianidad-casco-santa-rosa-20261224131104",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261224131105.jpg"
+  },
+  {
+    "titulo": "Feria - Club de la comedia",
+    "fecha": "2026-12-27 17:00:00",
+    "lugar": "Meridiano V",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/feria-club-de-la-comedia-en-meridiano-v-20261226095043",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226095044.jpg"
+  },
+  {
+    "titulo": "Ciclo de Organo en La Catedral - Concierto Navideño",
+    "fecha": "2026-12-27 18:00:00",
+    "lugar": "Catedral de La Plata - Museo Eclesiástico Catedral",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/ciclo-de-organo-en-la-catedral-concierto-navideno-en-catedral-de-la-plata-museo-eclesiastico-catedral-20261224130624",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261224130625.jpg"
+  },
+  {
+    "titulo": "El barrio está de festejo",
+    "fecha": "2026-12-27 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
+  },
+  {
+    "titulo": "Monoantueno y los habitantes + Capitán Sudamérica + Daro Valz",
+    "fecha": "2026-12-27 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/monoantueno-y-los-habitantes-capitan-sudamerica-daro-valz-en-blondie-cultural-20261225154405",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261225154406.jpg"
+  },
+  {
     "titulo": "Monstruos",
     "fecha": "2026-12-27 20:00:00",
     "lugar": "Escenario 40",
@@ -108,6 +198,46 @@
     "url": "https://agendalaplata.ar/evento/monstruos-escenario-40-20261206143604",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261206143605.jpg"
+  },
+  {
+    "titulo": "El barrio está de festejo",
+    "fecha": "2026-12-28 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
+  },
+  {
+    "titulo": "El barrio está de festejo",
+    "fecha": "2026-12-29 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
+  },
+  {
+    "titulo": "El barrio está de festejo",
+    "fecha": "2026-12-30 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
+  },
+  {
+    "titulo": "Hiela Sangre",
+    "fecha": "2026-12-30 20:00:00",
+    "lugar": "Teatro René Favaloro",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/hiela-sangre-en-teatro-rene-favaloro-20261225153544",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261225153545.jpg"
   },
   {
     "titulo": "Mini Recital Maru",
@@ -138,5 +268,75 @@
     "url": "https://agendalaplata.ar/evento/post-brindis-ciudad-de-gatos-20261203094723",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261203094724.jpg"
+  },
+  {
+    "titulo": "Piazzolla electrónico",
+    "fecha": "2027-02-20 20:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/piazzolla-electronico-en-ciudad-de-gatos-20261224110606",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261224110607.jpg"
+  },
+  {
+    "titulo": "Canticuentos",
+    "fecha": "2027-02-27 19:30:00",
+    "lugar": "Teatro Metro",
+    "direccion": "",
+    "categoria": "infantil",
+    "url": "https://agendalaplata.ar/evento/canticuentos-en-teatro-metro-20261222181130",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261222181131.jpg"
+  },
+  {
+    "titulo": "Fiesta 3 ciudades",
+    "fecha": "2027-02-27 21:00:00",
+    "lugar": "Espacio Medusa",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/fiesta-3-ciudades-en-espacio-medusa-20261224131419",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261224131420.jpg"
+  },
+  {
+    "titulo": "Guasones - Presentación oficial de Exilio",
+    "fecha": "2027-03-06 21:00:00",
+    "lugar": "Hipódromo de La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/guasones-presentacion-oficial-de-exilio-en-hipodromo-de-la-plata-20261224130857",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261224130858.jpg"
+  },
+  {
+    "titulo": "No te va a gustar",
+    "fecha": "2027-03-13 21:00:00",
+    "lugar": "Hipódromo de La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/no-te-va-a-gustar-hipodromo-de-la-plata-20261128154856",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261128154857.jpg"
+  },
+  {
+    "titulo": "La Plata baila tango - Festival y campeonato",
+    "fecha": "2027-03-24 16:00:00",
+    "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://agendalaplata.ar/evento/la-plata-baila-tango-festival-y-campeonato-casa-del-tango-y-biblioteca-popular-carlos-gardel-20260707193209",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20260707193210.jpg"
+  },
+  {
+    "titulo": "La Plata baila tango - Festival y campeonato",
+    "fecha": "2027-03-25 16:00:00",
+    "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://agendalaplata.ar/evento/la-plata-baila-tango-festival-y-campeonato-casa-del-tango-y-biblioteca-popular-carlos-gardel-20260707193209",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20260707193210.jpg"
   }
 ]

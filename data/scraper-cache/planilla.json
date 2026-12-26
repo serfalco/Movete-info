@@ -40,16 +40,6 @@
     "imagen": ""
   },
   {
-    "titulo": "Navigatos",
-    "fecha": "2026-12-24 23:59:00",
-    "lugar": "Ciudad de Gatos",
-    "direccion": "Calle 71 N° 1099",
-    "categoria": "musica",
-    "url": "https://pogo.ar/evento/navigatos-la-plata-2026-12-24/",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "Mortal Kumbia: edición mantecolera",
     "fecha": "2026-12-26 23:00:00",
     "lugar": "Ciudad de Gatos",
@@ -76,6 +66,16 @@
     "direccion": "",
     "categoria": "musica",
     "url": "https://dondetoca.app/azotador/2027-01-09-club-villa-espana-berisso",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Quema de Momos 2027 (entrada libre)",
+    "fecha": "2027-01-01 00:01:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://buenosaires.tur.ar/even/tourist-events/search/?page=1&q=Cultural#:~:text=Quema%20de%20Momos%202027",
     "fuente": "planilla",
     "imagen": ""
   }
