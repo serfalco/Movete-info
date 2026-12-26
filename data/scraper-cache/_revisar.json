@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-26T12:23:04",
+  "generado": "2026-12-26T13:06:17",
   "horarios_en_conflicto": [],
   "correcciones_de_rubro": [
     {
@@ -9,9 +9,27 @@
       "ahora": "otros"
     },
     {
+      "titulo": "Daniel Agostini",
+      "lugar": "La Plata",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Latin Club - Último show del año",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "ferias",
+      "ahora": "ferias"
+    },
+    {
       "titulo": "Alika - puro Reggae Music",
       "lugar": "Guajira Bar",
       "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Martín Catoira en vivo",
+      "lugar": "Entre Pueblos",
+      "antes": "otros",
       "ahora": "musica"
     },
     {
@@ -27,20 +45,8 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Latin Club - Último show del año",
-      "lugar": "Buena Vista",
-      "antes": "otros",
-      "ahora": "ferias"
-    },
-    {
       "titulo": "Aalikaa + Genesabori",
       "lugar": "Guajira Bar",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Martín Catoira en vivo",
-      "lugar": "Entre Pueblos City Bell",
       "antes": "otros",
       "ahora": "musica"
     },
@@ -103,13 +109,6 @@
     {
       "titulo": "Apertura Parador Interferencia - Miraflores",
       "lugar": "Club Universitario de La Plata - Sede Náutica",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Despedida de año en la casa club: Bandas en vivo",
-      "lugar": "Casa Club Vándalos MC La Plata",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
