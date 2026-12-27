@@ -136,6 +136,25 @@
 
   if (pagina.startsWith("/mapa")) medir("mapa", "vista");
 
+  // Receso de Tres Empanadas: hasta la vuelta, los avisos propios dicen
+  // "Volvemos el 8/1". Desde ese día (hora argentina) muestran solos el texto
+  // de siempre. Los recesos de la cartelera se cargan aparte, en
+  // CIERRES_TRES_EMPANADAS (generar_edicion.py de movete-espectaculos).
+  const VUELTA_TE = { desde: "2027-01-08T00:00:00-03:00", texto: "Volvemos el\u00a08/1" };
+  const enReceso = Date.now() < Date.parse(VUELTA_TE.desde);
+  if (enReceso) {
+    document.querySelectorAll(".sponsor-card p:not(.ad-label)").forEach((p) => {
+      if (/todos los jueves y viernes\.$/.test(p.textContent.trim())) p.textContent = p.textContent.trim() + " " + VUELTA_TE.texto + ".";
+    });
+    const portada = document.querySelector(".home-sponsor-soft");
+    if (portada) {
+      const rotulo = portada.querySelector(".ad-label");
+      const titulo = portada.querySelector("h2");
+      if (rotulo) rotulo.textContent = rotulo.textContent.replace("Esta semana en ", "");
+      if (titulo) titulo.textContent += ". " + VUELTA_TE.texto;
+    }
+  }
+
   // Banner de pie solo en celular: publicidad propia de Tres Empanadas.
   // Se cierra con la X y no vuelve a aparecer en esa visita (sessionStorage).
   (() => {
@@ -152,7 +171,7 @@
       '<a class="mv-banner-pie__link" href="' + destino + '" target="_blank" rel="noopener">' +
       '<img src="/assets/images/tres-empanadas-comedia.png" alt="Tres Empanadas Comedia" width="40" height="40">' +
       '<span class="mv-banner-pie__txt"><strong>Vení a reír</strong>' +
-      '<span>Jueves y viernes con el stand up de la ciudad</span></span>' +
+      '<span>' + (enReceso ? VUELTA_TE.texto + ": stand up jueves y viernes" : "Jueves y viernes con el stand up de la ciudad") + '</span></span>' +
       '<span class="mv-banner-pie__cta">Más info</span></a>' +
       '<button type="button" class="mv-banner-pie__x" aria-label="Cerrar publicidad">&times;</button>' +
       '<span class="mv-banner-pie__ad">Publicidad</span>';
