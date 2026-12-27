@@ -20,12 +20,32 @@
     "imagen": ""
   },
   {
+    "titulo": "Los Hermanos Herrera — Pa las fiestas",
+    "fecha": "2026-12-26 21:00:00",
+    "lugar": "Raíces del Dawson",
+    "direccion": "Nueva York y Marsella",
+    "categoria": "musica",
+    "url": "https://elmundodeberisso.com.ar/2026/12/04/variada-propuesta-musical-en-raices-del-dawson/",
+    "fuente": "planilla",
+    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/12/raices.webp"
+  },
+  {
     "titulo": "En Bajada",
     "fecha": "2026-12-30 21:00:00",
     "lugar": "Pura Vida Bar",
     "direccion": "Diagonal 78",
     "categoria": "musica",
     "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Mortal Kumbia: edición mantecolera",
+    "fecha": "2026-12-26 23:00:00",
+    "lugar": "Ciudad de Gatos",
+    "direccion": "Calle 71 1099, esquina 17",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/mortal-kumbia-edicion-mantecolera",
     "fuente": "planilla",
     "imagen": ""
   },

@@ -1,7 +1,20 @@
 {
-  "generado": "2026-12-27T00:23:23",
+  "generado": "2026-12-26T21:39:12",
   "horarios_en_conflicto": [],
-  "correcciones_de_rubro": [],
+  "correcciones_de_rubro": [
+    {
+      "titulo": "Chau 2026: Daniel Agostini en vivo en La Reina",
+      "lugar": "La Reina",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Bellakeo Fest",
+      "lugar": "67 y 117",
+      "antes": "ferias",
+      "ahora": "ferias"
+    }
+  ],
   "rubros_dudosos": [
     {
       "titulo": "La Plata Pedalea",
@@ -23,6 +36,20 @@
       "fuente": "genda",
       "rubro": "danza",
       "el_titulo_sugiere": "musica"
+    },
+    {
+      "titulo": "El Cuartito del Pepa - Despedimos el año",
+      "lugar": "Vermú",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "La Dillinger - Cierre de año",
+      "lugar": "Blondie Cultural",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
     },
     {
       "titulo": "Último Ride del año en el Bosque",
@@ -53,6 +80,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Última jarana del año",
+      "lugar": "Jardín Primitivo",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "La Jam de Blues La Plata - Última Jam del 2026",
       "lugar": "Tom Craft Beer",
       "fuente": "quehay",
@@ -60,8 +94,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Última jarana del año",
-      "lugar": "Jardín Primitivo",
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 11 y 32)",
+      "lugar": "Calle 11 y 32",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -81,6 +115,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)",
+      "lugar": "Calle 31 y 40",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Caracol a contramano - 20 años - tercera vuelta",
       "lugar": "Pura Vida",
       "fuente": "quehay",
@@ -95,8 +136,22 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Los Auténticos Inoxidables en Muñe del Tanque",
+      "lugar": "Muñe del Tanque",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "En Bajada en la Plata",
       "lugar": "Pura Vida",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)",
+      "lugar": "Calle 13 y 72",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -130,6 +185,27 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Apertura Costanera Salsera y Bachatera",
+      "lugar": "Costanera de Punta Lara",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Salsa desde cero - Fuego Latino",
+      "lugar": "Club Fuerte Barragán",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Bachata desde cero - Fuego Latino",
+      "lugar": "Club Fuerte Barragán",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Especial JinTae Day - Noche de Kpop",
       "lugar": "Cervecería Amberes Bier Huis",
       "fuente": "quehay",
@@ -137,15 +213,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Iniciación del VERANO",
-      "lugar": "Antártica",
+      "titulo": "LEO García",
+      "lugar": "Desafinado Club",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "LEO García",
-      "lugar": "Desafinado Club",
+      "titulo": "Iniciación del VERANO",
+      "lugar": "Antártica",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -174,6 +250,13 @@
     {
       "titulo": "Júpiter en casa (Dúo Set)",
       "lugar": "Marimacha",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "EL ENCUENTRO VOL 3",
+      "lugar": "Club estrella del sur",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -221,15 +304,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
