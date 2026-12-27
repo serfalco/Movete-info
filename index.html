@@ -354,13 +354,12 @@
     }
 
     .mv-block{margin:34px 0}
-    .mv-chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;scrollbar-width:none}
-    .mv-chips::-webkit-scrollbar{display:none}
+    .mv-chips{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 14px}
     .mv-chip{flex:0 0 auto;font:700 .8rem var(--font-action,inherit);padding:9px 15px;border-radius:999px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
     .mv-chip.is-on{background:var(--ink);color:var(--paper)}
     /* Filtros combinables: una fila para cuándo y otra para qué. */
     .mv-filtros{display:grid;gap:2px}
-    .mv-fila{display:flex;align-items:center;gap:10px;min-width:0}
+    .mv-fila{display:flex;align-items:baseline;gap:10px;min-width:0}
     .mv-fila .mv-chips{flex:1 1 auto;min-width:0;padding:4px 0 8px}
     .mv-fila-nombre{flex:0 0 4.4rem;font:900 .72rem var(--font-action,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text);padding-bottom:4px}
     .mv-chip[data-rubro]:not([data-rubro="todas"]).is-on{background:var(--cat,var(--ink));border-color:var(--cat,var(--ink));color:#fff}
@@ -381,7 +380,15 @@
     .mv-seleccion strong{font-family:var(--font-action);font-weight:900}
     .mv-limpiar{font:800 .85rem var(--font-action,inherit);background:none;border:0;padding:4px 0;color:var(--accent-text);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
     .mv-chips .mv-chip:focus-visible,.mv-limpiar:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
-    @media (max-width:640px){.mv-fila{gap:8px}.mv-fila-nombre{flex-basis:3.9rem;font-size:.64rem}}
+    /* En celular el cuadro crece a lo alto: título arriba y filtros en varios renglones, sin cortarse. */
+    @media (max-width:640px){
+      .mv-filtros{gap:10px}
+      .mv-fila{display:block}
+      .mv-fila-nombre{display:block;padding:0 0 2px}
+      .mv-fila .mv-chips{padding:4px 0}
+      .home-buscador{flex-direction:column}
+      .home-buscador .home-buscador-boton{padding:12px 20px}
+    }
     .mv-more{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
     .mv-about{font-size:.95rem;max-width:720px;color:color-mix(in srgb,var(--ink) 80%,transparent)}
     .mv-empty{padding:18px 0}
