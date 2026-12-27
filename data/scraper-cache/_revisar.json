@@ -1,76 +1,8 @@
 {
-  "generado": "2026-12-26T21:40:29",
+  "generado": "2026-12-27T07:34:56",
   "horarios_en_conflicto": [],
-  "correcciones_de_rubro": [
-    {
-      "titulo": "Bicicleteada Histórica y Solidaria por Tolosa",
-      "lugar": "La Plata",
-      "antes": "otros",
-      "ahora": "otros"
-    },
-    {
-      "titulo": "Daniel Agostini",
-      "lugar": "La Plata",
-      "antes": "musica",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Latin Club - Último show del año",
-      "lugar": "Centro cultural Buena Vista",
-      "antes": "ferias",
-      "ahora": "ferias"
-    },
-    {
-      "titulo": "Alika - puro Reggae Music",
-      "lugar": "Guajira Bar",
-      "antes": "ferias",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Martín Catoira en vivo",
-      "lugar": "Entre Pueblos",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
-      "lugar": "Plaza del Carmen",
-      "antes": "charlas",
-      "ahora": "otros"
-    },
-    {
-      "titulo": "Noches de Compras en Berisso: Show en vivo de La Nueva Luna y Sorteo Navideño",
-      "lugar": "Playón Municipal de Berisso",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Aalikaa + Genesabori",
-      "lugar": "Guajira Bar",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Chau 2026: Daniel Agostini en vivo en La Reina",
-      "lugar": "La Reina",
-      "antes": "ferias",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Bellakeo Fest",
-      "lugar": "67 y 117",
-      "antes": "ferias",
-      "ahora": "ferias"
-    }
-  ],
+  "correcciones_de_rubro": [],
   "rubros_dudosos": [
-    {
-      "titulo": "Bicicleteada Histórica y Solidaria por Tolosa",
-      "lugar": "La Plata",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
     {
       "titulo": "La Plata Pedalea",
       "lugar": "Plaza Moreno",
@@ -91,48 +23,6 @@
       "fuente": "genda",
       "rubro": "danza",
       "el_titulo_sugiere": "musica"
-    },
-    {
-      "titulo": "Bicicleteada histórica y solidaria por Tolosa 2026",
-      "lugar": "Plaza del Carmen",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Vibra: Sunset Patio & Noche Bar",
-      "lugar": "La Caleta Espacio Gastronómico & Cervecero",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Apertura Parador Interferencia - Miraflores",
-      "lugar": "Club Universitario de La Plata - Sede Náutica",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Medusa",
-      "lugar": "Medusa",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "El Cuartito del Pepa - Despedimos el año",
-      "lugar": "Vermú",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "La Dillinger - Cierre de año",
-      "lugar": "Blondie Cultural",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
     },
     {
       "titulo": "Último Ride del año en el Bosque",
@@ -163,13 +53,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Última jarana del año",
-      "lugar": "Jardín Primitivo",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "La Jam de Blues La Plata - Última Jam del 2026",
       "lugar": "Tom Craft Beer",
       "fuente": "quehay",
@@ -177,8 +60,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 11 y 32)",
-      "lugar": "Calle 11 y 32",
+      "titulo": "Última jarana del año",
+      "lugar": "Jardín Primitivo",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -186,6 +69,13 @@
     {
       "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
       "lugar": "El Expreso",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 11 y 32)",
+      "lugar": "Calle 11 y 32",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -254,15 +144,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Juebless Fin de Año",
-      "lugar": "Casaca",
+      "titulo": "INTRA - Fin de Año",
+      "lugar": "Ciudad de Gatos",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "INTRA - Fin de Año",
-      "lugar": "Ciudad de Gatos",
+      "titulo": "Juebless Fin de Año",
+      "lugar": "Casaca",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -296,15 +186,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "LEO García",
-      "lugar": "Desafinado Club",
+      "titulo": "Iniciación del VERANO",
+      "lugar": "Antártica",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Iniciación del VERANO",
-      "lugar": "Antártica",
+      "titulo": "LEO García",
+      "lugar": "Desafinado Club",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -387,15 +277,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
+      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
-      "lugar": "Isla Paulino",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -414,5 +304,6 @@
       "rubro": "otros",
       "el_titulo_sugiere": ""
     }
-  ]
+  ],
+  "ferias_descartadas": []
 }
