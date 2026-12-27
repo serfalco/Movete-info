@@ -16,6 +16,11 @@ on:
   # atraso y causaron corridas repetidas (rojo, posts duplicados).
   workflow_dispatch:
 
+# Los runners están en UTC: sin esto, una corrida después de las 21 hs toma
+# "hoy" como mañana y saca de la agenda los shows de esa misma noche.
+env:
+  TZ: America/Argentina/Buenos_Aires
+
 permissions:
   contents: write
 
