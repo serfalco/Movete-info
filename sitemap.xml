@@ -8,7 +8,7 @@
   <url><loc>https://movete.info/en-vivo/archivo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/carnaval/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/charlas/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/city-bell/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/city-bell/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/danza/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/ferias/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/fiestas/</loc><lastmod>2026-12-26</lastmod></url>
@@ -28,7 +28,7 @@
   <url><loc>https://movete.info/cine/2026-12-03/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-10/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-17/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://movete.info/cine/2026-12-24/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://movete.info/cine/2026-12-24/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-11-26/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-03/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-10/</loc><lastmod>2026-12-10</lastmod></url>
@@ -76,11 +76,11 @@
   <url><loc>https://movete.info/en-vivo/sala/corner-el-bar/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/crisoles/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/cuarto-propio-libros/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/sala/desafinado-club/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/sala/desafinado-club/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/dynamo-teatro/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/el-teatro-bar/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/el-tiatrito-espacio-cultural/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/sala/entre-pueblos/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/sala/entre-pueblos/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/escenario-40/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/espacio-44/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/espacio-cultural-la-hormiguera/</loc><lastmod>2026-12-23</lastmod></url>
@@ -118,8 +118,8 @@
   <url><loc>https://movete.info/en-vivo/sala/pena-de-las-bellas-artes/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/plaza-moreno/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/puerta-b/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/sala/pura-vida/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/sala/raices-del-dawson/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/sala/pura-vida/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/sala/raices-del-dawson/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/ravello-jardin/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/rayuela-libros/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/refugio-62/</loc><lastmod>2026-12-23</lastmod></url>
@@ -131,7 +131,7 @@
   <url><loc>https://movete.info/en-vivo/sala/teatro-abierto/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/teatro-argentino-de-la-plata/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/teatro-armando-discepolo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/sala/teatro-bar-cultural-la-ferreteria/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/sala/teatro-bar-cultural-la-ferreteria/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/teatro-coliseo-podesta/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/teatro-de-camara-de-city-bell/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/teatro-el-altillo-del-sur/</loc><lastmod>2026-12-23</lastmod></url>
@@ -259,7 +259,6 @@
   <url><loc>https://movete.info/en-vivo/obra/bestia-bebe/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/bicicleatada-nocturna-a-la-isla/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/bicicleteada-historica-y-solidaria-por-tolosa/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/bicicleteada-historica-y-solidaria-por-tolosa-2026/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/bicicleteada-nocturna/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/bicicletero-indie-club-vol-4/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/bien-brusco-batallas-de-impro/</loc><lastmod>2026-12-23</lastmod></url>
@@ -511,6 +510,7 @@
   <url><loc>https://movete.info/en-vivo/obra/despedida-de-ano-en-la-casa-club-bandas-en-vivo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/despedida-de-ano-padelera/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/despedida-de-casa-otilia/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/obra/despedida-de-fin-de-ano-sunset-cicloturismo-la-plata/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/despedida-de-para-nadie-cinema-paradiso-marcos-fava-en-vivo/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/despedida-del-ano/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/despidamos-el-ano-todos-juntos-familia-ceye/</loc><lastmod>2026-12-24</lastmod></url>
@@ -719,7 +719,6 @@
   <url><loc>https://movete.info/en-vivo/obra/federico-pesci-empescinados/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/femme-jazz-nights/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/feria-71/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/feria-71-ultimas-2-fechas-del-2026/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/feria-almafuerte-emprende-despedida-de-ano/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/feria-americana/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/feria-amiga/</loc><lastmod>2026-12-24</lastmod></url>
@@ -944,7 +943,7 @@
   <url><loc>https://movete.info/en-vivo/obra/jarana-groove-4-crewrod-ekathe-y-pikaflores/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/javi-caminos-marino-coliqueo-en-concierto/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/javico-circo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/javier-malosetti-trio/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/obra/javier-malosetti-trio/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/javiera-mena-en-data-musica/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/jazz-en-la-bici/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/jazz-en-vivo-edward-lopez-duo/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1161,7 +1160,6 @@
   <url><loc>https://movete.info/en-vivo/obra/lucas-cordeiro-brasil-festival-timbre-stage-dive/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/lucas-dorado-el-sueno/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/luces-en-el-espejo/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/luces-en-el-espejo-ultima-funcion/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/lucho-ssj/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/luciana-jury-visita-la-plata-ritual-cultural-y-disidente/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/luis-salinas-en-concierto/</loc><lastmod>2026-12-26</lastmod></url>
@@ -1174,7 +1172,6 @@
   <url><loc>https://movete.info/en-vivo/obra/lunes-corales/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/luz-gaggi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/macabra-d-arko-e-ilico/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/macabra-d-arko-e-ilico-en-salas-el-circulo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/majo-fernandez-molina/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/maki-feria/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/malen-las-porkerias-la-freiza-mina-en-casa-unclan/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1523,7 +1520,6 @@
   <url><loc>https://movete.info/en-vivo/obra/roda-hipica-orquesta-kaluquena-en-vivo/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/roda-hipica-presenta-a-hernan-y-la-champions-liga/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/rodri-rock/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/obra/rodri-rock-en-nash/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/rodrigo-tapari-en-skal-resto-bar-despedida-de-ano/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/roja/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/rolo-della-croce-juani-puente/</loc><lastmod>2026-12-24</lastmod></url>
@@ -1555,6 +1551,7 @@
   <url><loc>https://movete.info/en-vivo/obra/santuario-nuestra-senora-de-schoenstatt/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/se-murio-el-gordito/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/se-viene-la-maroma/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/obra/se-viene-la-maroma-cierre-de-ano/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/se-viene-un-b2b-de-despachos-cerveceros-1-2-galon-visita-refugio-62/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/seattle-grunge-lp-show-electrico/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/sebastian-otero-en-la-fonda-de-pachin/</loc><lastmod>2026-12-23</lastmod></url>

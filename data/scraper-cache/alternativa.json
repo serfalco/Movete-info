@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "Empoederadas",
-    "fecha": "2026-12-26 21:30:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas84037-empoederadas?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/61/000316061.jpg"
-  },
-  {
     "titulo": "Experiencia Dalia Gutmann",
     "fecha": "2027-05-08 21:00:00",
     "lugar": "TEATRO MUNICIPAL COLISEO PODESTÁ",
@@ -18,16 +8,6 @@
     "url": "https://publico.alternativateatral.com/entradas93707-experiencia-dalia-gutmann?o=6",
     "fuente": "alternativa",
     "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/81/000326081.jpg"
-  },
-  {
-    "titulo": "Luces en el espejo",
-    "fecha": "2026-12-26 19:00:00",
-    "lugar": "ESCENARIO-40",
-    "direccion": "Calle 40 #1180, La Plata",
-    "categoria": "teatro",
-    "url": "https://publico.alternativateatral.com/entradas97467-luces-en-el-espejo?o=6",
-    "fuente": "alternativa",
-    "imagen": "https://img.alternativateatral.com/scripts/es/fotos/obras/resumen/58/000325658.jpg"
   },
   {
     "titulo": "Tiempo de lección",
