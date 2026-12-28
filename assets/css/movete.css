@@ -1526,3 +1526,9 @@ nav a:focus-visible,
   .agenda-compacta .event-map-link .map-icon { width: 16px; height: 16px; }
   .agenda-compacta .ev-acciones { margin-top: 8px; }
 }
+
+/* Ferias, fiestas y otras actividades: plegadas al final de cada día. */
+.dia-aparte { margin-top: 14px; }
+.dia-aparte > summary { width: fit-content; padding: 8px 0; color: var(--muted); font-size: .9rem; cursor: pointer; }
+.dia-aparte > summary:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+.dia-aparte > .grid { margin-top: 10px; }

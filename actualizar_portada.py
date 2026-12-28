@@ -56,9 +56,16 @@ DAY_RE = re.compile(r'<section class="day-block"[^>]*>\s*<h2>[^<]*?(\d{1,2}) de 
 CARD_RE = re.compile(r'<article class="event-card[^"]*" data-category="([^"]+)"[^>]*>.*?</article>', re.S)
 FUTURE_RE = re.compile(r'<article class="event-card future"[^>]*>.*?</article>', re.S)
 TITLE_RE = re.compile(r'<h3><a [^>]*>([^<]+)</a>')
-MAX_SEMANA = 48
+MAX_SEMANA = 60
 MAX_VIENE = 6
 MAX_POR_RUBRO = 14
+# Lo esencial de MoVeTe (Tres, 27/12/2026; la literatura entra). El resto (ferias, fiestas, talleres,
+# muestras, otros) viaja oculto en la grilla: aparece al buscarlo o al
+# pedirlo con "Ferias y otros", pero no ocupa la portada.
+ESCENA = {"teatro", "musica", "stand-up", "humor", "impro", "danza", "infantil",
+          "charlas"}
+MAX_ESCENA = 36
+MAX_MUSICA = 24
 
 
 INICIO_RE = re.compile(r'data-inicio="(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})')
@@ -102,13 +109,16 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     por_dia = {d: _puntas(lista) for d, lista in por_dia.items()}
     candidatas = [c for fila in zip_longest(*por_dia.values()) for c in fila if c]
     vistos, por_rubro, elegidas = set(), {}, []
-    for tiene_img in (True, False):
+    # Primero lo esencial, con o sin afiche; lo demás llena los lugares que quedan.
+    for escena, tiene_img in ((True, True), (True, False), (False, True), (False, False)):
         for iso, cat, card in candidatas:
-            if ('event-card-media' in card) != tiene_img:
+            if (cat in ESCENA) != escena or ('event-card-media' in card) != tiene_img:
                 continue
+            if escena and len(elegidas) >= MAX_ESCENA:
+                break
             t = TITLE_RE.search(card)
             clave = (t.group(1) if t else card).strip().lower()
-            if clave in vistos or por_rubro.get(cat, 0) >= MAX_POR_RUBRO or cat == 'cine':
+            if clave in vistos or por_rubro.get(cat, 0) >= (MAX_MUSICA if cat == 'musica' else MAX_POR_RUBRO) or cat == 'cine':
                 continue
             vistos.add(clave)
             por_rubro[cat] = por_rubro.get(cat, 0) + 1
@@ -119,7 +129,7 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     elegidas.sort(key=lambda x: (x[0], _inicio(x[2])))
     out = []
     for iso, cat, card in elegidas:
-        card = card.replace('<article class="event-card', f'<article data-fecha="{iso}" class="event-card', 1)
+        card = card.replace('<article class="event-card', f'<article data-fecha="{iso}"{"" if cat in ESCENA else " hidden"} class="event-card', 1)
         card = re.sub(r'\s*<p class="event-ticket">.*?</p>', '', card, flags=re.S)
         out.append((iso, card))
     return out
