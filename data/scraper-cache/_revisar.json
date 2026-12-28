@@ -1,18 +1,86 @@
 {
-  "generado": "2026-12-27T07:34:56",
-  "horarios_en_conflicto": [],
-  "correcciones_de_rubro": [],
-  "rubros_dudosos": [
+  "generado": "2026-12-27T21:49:09",
+  "horarios_en_conflicto": [
     {
-      "titulo": "La Plata Pedalea",
-      "lugar": "Plaza Moreno",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
+      "dia": "2027-02-20",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "se_publica": "21:00 (genda)",
+      "otra_fuente": "17:00 (quehay)"
+    }
+  ],
+  "correcciones_de_rubro": [
+    {
+      "titulo": "Caracol a contramano - 20 años - tercera vuelta",
+      "lugar": "Pura Vida",
+      "antes": "musica",
+      "ahora": "musica"
     },
     {
-      "titulo": "Casona del Casco Santa Rosa - Última visita guiada del año",
-      "lugar": "Pereyra Iraola - Parque de la Ancianidad - Casco Santa Rosa",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)",
+      "lugar": "Calle 31 y 40",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Los Auténticos Inoxidables en Muñe del Tanque",
+      "lugar": "Muñe del Tanque",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "En Bajada en la Plata",
+      "lugar": "Pura Vida",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)",
+      "lugar": "Calle 13 y 72",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Roda Hípica: Hernán y La Champions Liga + Mais Uma Samba",
+      "lugar": "Club Hípico La Plata",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "LEO García",
+      "lugar": "Desafinado Club",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
+      "lugar": "Garage 46",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Júpiter en casa (Dúo Set)",
+      "lugar": "Marimacha",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Sebastián Otero en La Fonda de Pachín",
+      "lugar": "La Fonda de Pachín",
+      "antes": "otros",
+      "ahora": "musica"
+    }
+  ],
+  "rubros_dudosos": [
+    {
+      "titulo": "Recorrida Masónica Nocturna",
+      "lugar": "Plaza Moreno",
       "fuente": "genda",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -25,106 +93,8 @@
       "el_titulo_sugiere": "musica"
     },
     {
-      "titulo": "Último Ride del año en el Bosque",
-      "lugar": "Paseo del Bosque",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Despedida de Fin de Año Sunset - Cicloturismo La Plata",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Birrita filosófica en el río",
-      "lugar": "Serendipia Isla Santiago",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Lúmina - Funk, Soul & R&B",
-      "lugar": "Estación Provincial",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "La Jam de Blues La Plata - Última Jam del 2026",
-      "lugar": "Tom Craft Beer",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Última jarana del año",
-      "lugar": "Jardín Primitivo",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Jorge Vázquez – Cena show (nueva fecha 27/12)",
-      "lugar": "El Expreso",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 11 y 32)",
-      "lugar": "Calle 11 y 32",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Darlo Trolo",
-      "lugar": "Buena Vista",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)",
-      "lugar": "Calle 31 y 40",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Caracol a contramano - 20 años - tercera vuelta",
-      "lugar": "Pura Vida",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Cata de Fin de Año Lagg",
       "lugar": "Whisky Club La Plata",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Los Auténticos Inoxidables en Muñe del Tanque",
-      "lugar": "Muñe del Tanque",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "En Bajada en la Plata",
-      "lugar": "Pura Vida",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)",
-      "lugar": "Calle 13 y 72",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -144,15 +114,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "INTRA - Fin de Año",
-      "lugar": "Ciudad de Gatos",
+      "titulo": "Juebless Fin de Año",
+      "lugar": "Casaca",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Juebless Fin de Año",
-      "lugar": "Casaca",
+      "titulo": "INTRA - Fin de Año",
+      "lugar": "Ciudad de Gatos",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -193,36 +163,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "LEO García",
-      "lugar": "Desafinado Club",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Ailen Peralta \"Entre Nosotros\" LA PLATA",
       "lugar": "Parrilla Mi Cuñado",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Mr. Collins - Tributo a Phil Collins + Genesis",
-      "lugar": "Centro Cultural Los lobos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
-      "lugar": "Garage 46",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Júpiter en casa (Dúo Set)",
-      "lugar": "Marimacha",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -242,13 +184,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Sebastián Otero en La Fonda de Pachín",
-      "lugar": "La Fonda de Pachín",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "PokefanFest La Plata 2027",
       "lugar": "Club Ateneo Popular - La unión Bar",
       "fuente": "quehay",
@@ -257,13 +192,6 @@
     },
     {
       "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
-      "lugar": "Espacio Live",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Kat Riggins & her Blues Revival, en Espacio Live",
       "lugar": "Espacio Live",
       "fuente": "quehay",
       "rubro": "otros",
@@ -279,13 +207,6 @@
     {
       "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
       "lugar": "Isla Paulino",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""

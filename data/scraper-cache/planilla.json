@@ -58,5 +58,45 @@
     "url": "https://buenosaires.tur.ar/even/tourist-events/search/?page=1&q=Cultural#:~:text=Quema%20de%20Momos%202027",
     "fuente": "planilla",
     "imagen": ""
+  },
+  {
+    "titulo": "Hernán y la Champions Liga (+21)",
+    "fecha": "2027-01-05 20:00:00",
+    "lugar": "Hípico Music Bar",
+    "direccion": "Av. 52 entre 118 y 119",
+    "categoria": "musica",
+    "url": "https://www.passline.com/eventos/roda-hipica-presenta-hernan-y-la-champions-liga",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Año Nuevo Chino 2027 (entrada libre)",
+    "fecha": "2027-02-13 21:00:00",
+    "lugar": "Paseo del Bosque",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://dangdai.com.ar/2026/12/22/la-plata-ya-prepara-el-ano-nuevo-chino/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Año Nuevo Chino 2027 (entrada libre)",
+    "fecha": "2027-02-14 21:00:00",
+    "lugar": "Paseo del Bosque",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://dangdai.com.ar/2026/12/22/la-plata-ya-prepara-el-ano-nuevo-chino/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Kat Riggins & her Blues Revival",
+    "fecha": "2027-02-14 21:00:00",
+    "lugar": "Espacio Live La Plata",
+    "direccion": "Calle 56 N° 685 entre 8 y 9",
+    "categoria": "musica",
+    "url": "https://www.passline.com/eventos/kat-riggins-her-blues-revival-en-espacio-live",
+    "fuente": "planilla",
+    "imagen": ""
   }
 ]

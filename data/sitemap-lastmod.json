@@ -1,7 +1,7 @@
 {
 "/": {
 "fecha": "2026-12-27",
-"huella": "4b5312ed251241b3"
+"huella": "a4437564f9b45f36"
 },
 "/cine/": {
 "fecha": "2026-12-26",
@@ -53,7 +53,7 @@
 },
 "/en-vivo/": {
 "fecha": "2026-12-27",
-"huella": "c499f62d2590aa3d"
+"huella": "ba9e7281aebb60c9"
 },
 "/en-vivo/2026-11-26/": {
 "fecha": "2026-12-27",
@@ -77,51 +77,39 @@
 },
 "/en-vivo/a-plasticas/": {
 "fecha": "2026-12-27",
-"huella": "9efde86a465b02e1"
+"huella": "e8a7293249a22fd0"
 },
 "/en-vivo/archivo/": {
 "fecha": "2026-12-27",
-"huella": "e3cc26b37d169091"
+"huella": "a57f35be9bb6ad6d"
 },
 "/en-vivo/carnaval/": {
-"fecha": "2026-12-23",
-"huella": "3c9a1af58ee6f344"
-},
-"/en-vivo/charlas/": {
 "fecha": "2026-12-27",
-"huella": "a71659c55dba9e69"
+"huella": "449c7b7593d51149"
 },
 "/en-vivo/city-bell/": {
 "fecha": "2026-12-27",
-"huella": "12bfebe2755600a6"
-},
-"/en-vivo/danza/": {
-"fecha": "2026-12-27",
-"huella": "17fed0c75755748a"
+"huella": "a301951058ce8526"
 },
 "/en-vivo/ferias/": {
 "fecha": "2026-12-27",
-"huella": "793430fb1d028e46"
+"huella": "b0142ebcfb7066be"
 },
 "/en-vivo/fiestas/": {
 "fecha": "2026-12-27",
-"huella": "859ba219bfbabd41"
+"huella": "90d52b9b592dbade"
 },
 "/en-vivo/fin-de-semana/": {
 "fecha": "2026-12-27",
-"huella": "61216ca384de8833"
+"huella": "9c04248ed3799460"
 },
 "/en-vivo/gratis/": {
 "fecha": "2026-12-27",
-"huella": "067ae0760a1deecf"
+"huella": "9094d0e1fcdd708a"
 },
 "/en-vivo/hoy/": {
 "fecha": "2026-12-27",
-"huella": "1f3195db465ab5b5"
-},
-"/en-vivo/infantil/": {
-"fecha": "2026-12-27",
-"huella": "b06dc3ea673d744d"
+"huella": "9309b8624d6762be"
 },
 "/en-vivo/lo-que-se-viene/": {
 "fecha": "2026-12-26",
@@ -129,7 +117,7 @@
 },
 "/en-vivo/musica/": {
 "fecha": "2026-12-27",
-"huella": "97ceb2429e4e2684"
+"huella": "4190b7c71fbec0b5"
 },
 "/en-vivo/obra/1-aniversario-de-bullhouse-jogo-bonito-dj-manu-rios/": {
 "fecha": "2026-12-24",
@@ -275,6 +263,10 @@
 "fecha": "2026-12-24",
 "huella": "9359949370f47dde"
 },
+"/en-vivo/obra/acrobacia-en-pareja/": {
+"fecha": "2026-12-27",
+"huella": "561a2d966017da09"
+},
 "/en-vivo/obra/actuen/": {
 "fecha": "2026-12-23",
 "huella": "24d9b55c7f731fee"
@@ -287,13 +279,17 @@
 "fecha": "2026-12-23",
 "huella": "be6ca517d4b5f7de"
 },
+"/en-vivo/obra/afrocubano-al-aire-libre/": {
+"fecha": "2026-12-27",
+"huella": "1c3e74536973e5d4"
+},
 "/en-vivo/obra/after-chabon/": {
 "fecha": "2026-12-23",
 "huella": "2310f86a4de53b51"
 },
 "/en-vivo/obra/after-festival/": {
 "fecha": "2026-12-27",
-"huella": "e8378f9e18b57091"
+"huella": "751243891646663b"
 },
 "/en-vivo/obra/agas-y-la-comitiva-chicobruja/": {
 "fecha": "2026-12-23",
@@ -328,8 +324,8 @@
 "huella": "d5807288b0a77cd3"
 },
 "/en-vivo/obra/ailen-peralta-entre-nosotros-la-plata/": {
-"fecha": "2026-12-26",
-"huella": "39a1b81ae5146fb4"
+"fecha": "2026-12-27",
+"huella": "51de54e4ae5a4303"
 },
 "/en-vivo/obra/aladdin-muestra-taller-de-montaje-espacio-planve/": {
 "fecha": "2026-12-23",
@@ -425,27 +421,31 @@
 },
 "/en-vivo/obra/ano-nuevo-2027-en-hipico-music-bar-dress-code-blanco/": {
 "fecha": "2026-12-27",
-"huella": "2379d585bd8708c1"
+"huella": "6f69b1b93cbf04ea"
 },
 "/en-vivo/obra/ano-nuevo-by-b1900-en-grand-hall/": {
 "fecha": "2026-12-27",
-"huella": "13b85b26f26a7ac6"
+"huella": "7fce988198751e87"
+},
+"/en-vivo/obra/ano-nuevo-chino-2027-entrada-libre/": {
+"fecha": "2026-12-27",
+"huella": "66d625bda7ea3ea3"
 },
 "/en-vivo/obra/ano-nuevo-chino-en-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "715ace6f444aa95a"
+"huella": "7d2066d6aef0d41e"
 },
 "/en-vivo/obra/ano-nuevo-en-somnus/": {
 "fecha": "2026-12-27",
-"huella": "d7d98bda44022177"
+"huella": "a619e766f3836830"
 },
 "/en-vivo/obra/ano-nuevo-jaguar-hood-x-medusa-x-the-fox/": {
 "fecha": "2026-12-27",
-"huella": "b28d6808f3a88fb9"
+"huella": "0ef3ad44305a6004"
 },
 "/en-vivo/obra/ano-nuevo-remix-club-rmx/": {
 "fecha": "2026-12-27",
-"huella": "9247c2c3939934aa"
+"huella": "1beaa98afaefb6cf"
 },
 "/en-vivo/obra/antonio-birabent/": {
 "fecha": "2026-12-23",
@@ -513,7 +513,7 @@
 },
 "/en-vivo/obra/azotador/": {
 "fecha": "2026-12-27",
-"huella": "f7f51766419bcf34"
+"huella": "6c2a6ef964ba2f75"
 },
 "/en-vivo/obra/babasonicos/": {
 "fecha": "2026-12-23",
@@ -572,8 +572,8 @@
 "huella": "2b7c68a08a4a380e"
 },
 "/en-vivo/obra/beat-percusion-latina-taller-de-verano/": {
-"fecha": "2026-12-24",
-"huella": "350100a7db99c048"
+"fecha": "2026-12-27",
+"huella": "6d5713907adb658e"
 },
 "/en-vivo/obra/beatles-in-blue-beatles-swing/": {
 "fecha": "2026-12-23",
@@ -633,7 +633,7 @@
 },
 "/en-vivo/obra/birrita-filosofica-en-el-rio/": {
 "fecha": "2026-12-27",
-"huella": "1cbbf1883e3c6799"
+"huella": "da1310dd0ec2ce6d"
 },
 "/en-vivo/obra/bla-bla-cia-presenta-modelo-vivo-muerto/": {
 "fecha": "2026-12-23",
@@ -649,7 +649,11 @@
 },
 "/en-vivo/obra/bon-odori-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "f7aaf00fe0e4d1f4"
+"huella": "a81c2e3bfc66ac21"
+},
+"/en-vivo/obra/bon-odori/": {
+"fecha": "2026-12-27",
+"huella": "265174cdf25a070a"
 },
 "/en-vivo/obra/bontarios/": {
 "fecha": "2026-12-23",
@@ -709,7 +713,7 @@
 },
 "/en-vivo/obra/cafe-con-desconocidos-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "1d8d603f198c7594"
+"huella": "a1138654044e8800"
 },
 "/en-vivo/obra/cafe-cultura-tute-y-carlos-barragan/": {
 "fecha": "2026-12-23",
@@ -769,7 +773,7 @@
 },
 "/en-vivo/obra/caminantes-de-finisterre/": {
 "fecha": "2026-12-27",
-"huella": "f9ff32893e52a556"
+"huella": "1eda72f2ff080e4a"
 },
 "/en-vivo/obra/camionero/": {
 "fecha": "2026-12-23",
@@ -833,7 +837,7 @@
 },
 "/en-vivo/obra/canticuentos/": {
 "fecha": "2026-12-27",
-"huella": "7e9024fd92dd6ce3"
+"huella": "2962aa01c9dc2103"
 },
 "/en-vivo/obra/canto-lirico-concierto-final-de-ciclo/": {
 "fecha": "2026-12-23",
@@ -857,7 +861,7 @@
 },
 "/en-vivo/obra/caracol-a-contramano-20-anos-tercera-vuelta/": {
 "fecha": "2026-12-27",
-"huella": "4d8fc5a1efb78a74"
+"huella": "b3e03b0dfdb1443b"
 },
 "/en-vivo/obra/caracol-a-contramano-20-anos/": {
 "fecha": "2026-12-23",
@@ -917,11 +921,11 @@
 },
 "/en-vivo/obra/casona-del-casco-santa-rosa-ultima-visita-guiada-del-ano/": {
 "fecha": "2026-12-27",
-"huella": "a9c835cff008ab56"
+"huella": "cd670419c79cacda"
 },
 "/en-vivo/obra/cata-de-fin-de-ano-lagg/": {
 "fecha": "2026-12-27",
-"huella": "45f8e415d799aa29"
+"huella": "e72f2278f3a9ee7f"
 },
 "/en-vivo/obra/cata-de-gin/": {
 "fecha": "2026-12-23",
@@ -957,7 +961,7 @@
 },
 "/en-vivo/obra/cena-de-fin-de-ano-a-la-canasta-con-la-familia-ferretera/": {
 "fecha": "2026-12-27",
-"huella": "c0ce4a00b5b4c561"
+"huella": "3018d642bb747724"
 },
 "/en-vivo/obra/cena-de-fin-de-ano-con-dj-pupa/": {
 "fecha": "2026-12-24",
@@ -977,7 +981,7 @@
 },
 "/en-vivo/obra/cena-show-de-ano-nuevo-gaston-obregon/": {
 "fecha": "2026-12-27",
-"huella": "9b0c3f6dc6cbeda5"
+"huella": "88b93d29b28ff2a5"
 },
 "/en-vivo/obra/cena-show-de-lucas-madueno-cierre-de-ano/": {
 "fecha": "2026-12-24",
@@ -1081,15 +1085,15 @@
 },
 "/en-vivo/obra/ciclo-de-musica-electronica-belmont/": {
 "fecha": "2026-12-27",
-"huella": "3bed2ec7098199f4"
+"huella": "35b28efdc0c6a16a"
 },
 "/en-vivo/obra/ciclo-de-musica-electronica-bongio/": {
 "fecha": "2026-12-27",
-"huella": "c33d01bcbe0b1712"
+"huella": "5fdf5f9ce7f8e5ff"
 },
 "/en-vivo/obra/ciclo-de-musica-electronica-emi-ramirez/": {
 "fecha": "2026-12-27",
-"huella": "941c9ec6ff93592f"
+"huella": "f062f3cf9e491153"
 },
 "/en-vivo/obra/ciclo-de-musica-electronica-frncsc/": {
 "fecha": "2026-12-24",
@@ -1113,7 +1117,7 @@
 },
 "/en-vivo/obra/ciclo-de-organo-en-la-catedral-concierto-navideno/": {
 "fecha": "2026-12-27",
-"huella": "a26df5159ec43227"
+"huella": "15f6a1551a4d1404"
 },
 "/en-vivo/obra/ciclo-piano-bar-mery-granados/": {
 "fecha": "2026-12-23",
@@ -1141,7 +1145,7 @@
 },
 "/en-vivo/obra/cineclub-de-verano-taller-de-analisis-y-dialogo-con-el-cine/": {
 "fecha": "2026-12-27",
-"huella": "9d7ccb1ef4814492"
+"huella": "d00250ee8995c270"
 },
 "/en-vivo/obra/circulo-circasiano-y-baile-folk-frances-taller-con-isabelle-bazin/": {
 "fecha": "2026-12-23",
@@ -1153,7 +1157,7 @@
 },
 "/en-vivo/obra/circus-ano-nuevo-2027-magdalena-en-chacra-el-descanso/": {
 "fecha": "2026-12-27",
-"huella": "3e2702da552e0ce9"
+"huella": "3fe67fbd805e8c28"
 },
 "/en-vivo/obra/circus-navidad-kamilo-sanclemente-en-grand-hall/": {
 "fecha": "2026-12-24",
@@ -1169,11 +1173,15 @@
 },
 "/en-vivo/obra/claptone-new-year-s-eve-2027/": {
 "fecha": "2026-12-27",
-"huella": "e8cb415fe330ab05"
+"huella": "c6798f7ff33b0e94"
 },
 "/en-vivo/obra/clara-cava-en-tatana/": {
 "fecha": "2026-12-24",
 "huella": "0df4deb0c1a7897c"
+},
+"/en-vivo/obra/clase-de-danza-afrocubana-en-la-timba/": {
+"fecha": "2026-12-27",
+"huella": "46bd6bc235a27714"
 },
 "/en-vivo/obra/clase-magistral-de-tango-conexion-y-musicalidad/": {
 "fecha": "2026-12-24",
@@ -1349,7 +1357,7 @@
 },
 "/en-vivo/obra/cortamos-la-calle-despedida-de-ano-con-bandas-en-vivo/": {
 "fecha": "2026-12-27",
-"huella": "a0a0d50497497492"
+"huella": "bb8f2d62ff4c6919"
 },
 "/en-vivo/obra/cortando-basura-exposicion-de-posters/": {
 "fecha": "2026-12-23",
@@ -1453,7 +1461,7 @@
 },
 "/en-vivo/obra/cumplimos-un-ano-fiesta-re-apertura-en-parador-sudestada/": {
 "fecha": "2026-12-27",
-"huella": "8246bd3e7046653f"
+"huella": "dd80a5a7161d49b1"
 },
 "/en-vivo/obra/dadou-peligra-dub-y-dj-diego-carrera-en-tulus-cultural/": {
 "fecha": "2026-12-24",
@@ -1505,7 +1513,7 @@
 },
 "/en-vivo/obra/dario-jalfin-el-dr-musica-canciones-por-dentro-charly/": {
 "fecha": "2026-12-27",
-"huella": "ceeb8aacdcc78aa2"
+"huella": "763075a14ffb6dc8"
 },
 "/en-vivo/obra/dario-orsi-hasta-las-manos/": {
 "fecha": "2026-12-23",
@@ -1513,7 +1521,7 @@
 },
 "/en-vivo/obra/darlo-trolo/": {
 "fecha": "2026-12-27",
-"huella": "dcb898b0507c0999"
+"huella": "d6a96209cc69b073"
 },
 "/en-vivo/obra/data-musica-feria-internacional-de-musica-independiente/": {
 "fecha": "2026-12-23",
@@ -1617,7 +1625,7 @@
 },
 "/en-vivo/obra/despedida-de-fin-de-ano-sunset-cicloturismo-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "d2507ebc0ce9a580"
+"huella": "184a6ab6c96556cb"
 },
 "/en-vivo/obra/despedida-de-para-nadie-cinema-paradiso-marcos-fava-en-vivo/": {
 "fecha": "2026-12-24",
@@ -1801,7 +1809,7 @@
 },
 "/en-vivo/obra/el-barrio-esta-de-festejo/": {
 "fecha": "2026-12-27",
-"huella": "b0348b24498837e4"
+"huella": "e4a411fac7a474b8"
 },
 "/en-vivo/obra/el-bicherio-y-la-guagua/": {
 "fecha": "2026-12-23",
@@ -1813,7 +1821,7 @@
 },
 "/en-vivo/obra/el-club-de-la-timba-despedida-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "72f6778ae230f6de"
+"huella": "830dc93933c8babb"
 },
 "/en-vivo/obra/el-club-de-los-corazones-rotos/": {
 "fecha": "2026-12-23",
@@ -1840,8 +1848,8 @@
 "huella": "6dd0a2b7cb47e351"
 },
 "/en-vivo/obra/el-encuentro-vol-3/": {
-"fecha": "2026-12-26",
-"huella": "6d3ea8a8b083681b"
+"fecha": "2026-12-27",
+"huella": "977ee24e022437b8"
 },
 "/en-vivo/obra/el-escrito-de-todas-las-cosas-dario-grandinetti/": {
 "fecha": "2026-12-23",
@@ -1985,7 +1993,7 @@
 },
 "/en-vivo/obra/el-ultimo-brindis-del-ano-en-osadia-orquesta-simple/": {
 "fecha": "2026-12-27",
-"huella": "95fc6786ee121d48"
+"huella": "2ccd116efd1435e5"
 },
 "/en-vivo/obra/el-ultimo-show-de-evvil-hasta-el-ano-que-viene-junto-a-macabra-mdq-y-a/": {
 "fecha": "2026-12-24",
@@ -2001,7 +2009,7 @@
 },
 "/en-vivo/obra/el-ultimo-todo-kun-el-principe-del-acordeon-nes-dj/": {
 "fecha": "2026-12-27",
-"huella": "c840e12149892892"
+"huella": "0f7d50b27b407893"
 },
 "/en-vivo/obra/el-unipersonal-de-lucho-mellera/": {
 "fecha": "2026-12-23",
@@ -2045,7 +2053,7 @@
 },
 "/en-vivo/obra/en-bajada-en-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "1f4c547828d0b03c"
+"huella": "25f0e12cde54b6f2"
 },
 "/en-vivo/obra/en-bajada/": {
 "fecha": "2026-12-23",
@@ -2145,7 +2153,7 @@
 },
 "/en-vivo/obra/ensamble-roda-de-samba-taller-de-verano/": {
 "fecha": "2026-12-27",
-"huella": "aae2b3982f17dd36"
+"huella": "71c96fef960f9162"
 },
 "/en-vivo/obra/ensamble-sinfonico/": {
 "fecha": "2026-12-23",
@@ -2208,8 +2216,8 @@
 "huella": "85e970652ec42271"
 },
 "/en-vivo/obra/especial-jintae-day-noche-de-kpop/": {
-"fecha": "2026-12-26",
-"huella": "0a318e7f6f9c1df1"
+"fecha": "2026-12-27",
+"huella": "da90e90ee0cb55a3"
 },
 "/en-vivo/obra/especial-navidad-en-feria-71/": {
 "fecha": "2026-12-24",
@@ -2233,7 +2241,7 @@
 },
 "/en-vivo/obra/essencia-brasil-en-vivo-homenaje-a-djavan/": {
 "fecha": "2026-12-27",
-"huella": "4c0b456ab3698722"
+"huella": "61ab8e2f3ff6fe8a"
 },
 "/en-vivo/obra/estado-de-crisis-v/": {
 "fecha": "2026-12-23",
@@ -2256,8 +2264,8 @@
 "huella": "de2fe92b7f2c9a2c"
 },
 "/en-vivo/obra/etiqueta-negra-apertura-de-ano/": {
-"fecha": "2026-12-24",
-"huella": "b265e6c7ac884a1f"
+"fecha": "2026-12-27",
+"huella": "4153277847a5bdc5"
 },
 "/en-vivo/obra/etiqueta-negra-orquesta-sinfonica-juvenil-de-pba/": {
 "fecha": "2026-12-23",
@@ -2305,7 +2313,7 @@
 },
 "/en-vivo/obra/experiencia-dalia-gutmann/": {
 "fecha": "2026-12-27",
-"huella": "a567ff36dbc35611"
+"huella": "4e449fe6f002918f"
 },
 "/en-vivo/obra/experiencia-de-navidad/": {
 "fecha": "2026-12-24",
@@ -2321,7 +2329,7 @@
 },
 "/en-vivo/obra/expo-alquimia-expo-de-emprendedores-y-artesanos-ultima-edicion-del-ano/": {
 "fecha": "2026-12-27",
-"huella": "9288908057db086b"
+"huella": "5f92407fb3cfc30c"
 },
 "/en-vivo/obra/expo-bar-cortez/": {
 "fecha": "2026-12-23",
@@ -2449,11 +2457,7 @@
 },
 "/en-vivo/obra/feria-200-ultimo-fin-de-semana-del-2026/": {
 "fecha": "2026-12-27",
-"huella": "3b692dea5525627e"
-},
-"/en-vivo/obra/feria-71-ultimas-2-fechas-del-2026/": {
-"fecha": "2026-12-27",
-"huella": "8745d8a74f5dc712"
+"huella": "fbc5d599e0b0dfbf"
 },
 "/en-vivo/obra/feria-71/": {
 "fecha": "2026-12-23",
@@ -2497,7 +2501,7 @@
 },
 "/en-vivo/obra/feria-club-de-la-comedia/": {
 "fecha": "2026-12-27",
-"huella": "1b6a7ffa5481ebbd"
+"huella": "41f7e507cb152ad5"
 },
 "/en-vivo/obra/feria-cruce/": {
 "fecha": "2026-12-24",
@@ -2603,10 +2607,6 @@
 "fecha": "2026-12-23",
 "huella": "af2b5312014f1489"
 },
-"/en-vivo/obra/feria-navidena-en-ss-vintage/": {
-"fecha": "2026-12-27",
-"huella": "2bb0d51cd5e668ef"
-},
 "/en-vivo/obra/feria-navidena/": {
 "fecha": "2026-12-24",
 "huella": "96e20edc49bac031"
@@ -2626,10 +2626,6 @@
 "/en-vivo/obra/feria-retro-de-coleccionismo-y-antiguedades/": {
 "fecha": "2026-12-24",
 "huella": "aab46851a3f43aaf"
-},
-"/en-vivo/obra/feria-urban-trip-ultimo-gran-remate/": {
-"fecha": "2026-12-27",
-"huella": "cb9512dde1bffaa2"
 },
 "/en-vivo/obra/feria-urban-trip/": {
 "fecha": "2026-12-26",
@@ -2729,7 +2725,7 @@
 },
 "/en-vivo/obra/fiesta-3-ciudades/": {
 "fecha": "2026-12-27",
-"huella": "1875de8442aab95c"
+"huella": "230f738382085d16"
 },
 "/en-vivo/obra/fiesta-carinhosa/": {
 "fecha": "2026-12-23",
@@ -2901,7 +2897,7 @@
 },
 "/en-vivo/obra/florencia-gimenez/": {
 "fecha": "2026-12-27",
-"huella": "67ea1eb42be5d8f7"
+"huella": "2555bafdf084328f"
 },
 "/en-vivo/obra/fogones-el-cabra-los-impescables/": {
 "fecha": "2026-12-23",
@@ -2909,7 +2905,7 @@
 },
 "/en-vivo/obra/folklore-a-la-carta-benja-labriola-y-ale-marchesotti/": {
 "fecha": "2026-12-27",
-"huella": "e2dde69c65eda506"
+"huella": "a625c3db94e5b81a"
 },
 "/en-vivo/obra/folklore-acustico/": {
 "fecha": "2026-12-23",
@@ -2997,11 +2993,11 @@
 },
 "/en-vivo/obra/ghg-trio-festejamos-el-comienzo-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "932524f1f4956cf7"
+"huella": "54621141b8a5ee47"
 },
 "/en-vivo/obra/gin-tapeo-tarot/": {
 "fecha": "2026-12-27",
-"huella": "8deea7379cf33cb7"
+"huella": "d2041e326cec7f5c"
 },
 "/en-vivo/obra/giros-lo-malo-del-despues/": {
 "fecha": "2026-12-23",
@@ -3053,7 +3049,7 @@
 },
 "/en-vivo/obra/gran-lady-cierra-el-ano-en-ensenada/": {
 "fecha": "2026-12-27",
-"huella": "beae2c86331e7ee0"
+"huella": "af8b93fe1c0c9d8f"
 },
 "/en-vivo/obra/gran-muestra-anual-2026-studio-phoenix-quinta-edicion/": {
 "fecha": "2026-12-23",
@@ -3077,7 +3073,7 @@
 },
 "/en-vivo/obra/guasones-presentacion-oficial-de-exilio/": {
 "fecha": "2026-12-27",
-"huella": "1c43bc17e74c7a0d"
+"huella": "f7cf96e946ebe02d"
 },
 "/en-vivo/obra/guasones/": {
 "fecha": "2026-12-23",
@@ -3113,7 +3109,7 @@
 },
 "/en-vivo/obra/harlem-nocturne/": {
 "fecha": "2026-12-27",
-"huella": "3f2f44f8e0236224"
+"huella": "acee2b8502f85337"
 },
 "/en-vivo/obra/hasta-abajo/": {
 "fecha": "2026-12-24",
@@ -3145,7 +3141,7 @@
 },
 "/en-vivo/obra/hielasangre-tributo-a-la-renga-despedida-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "2f945118e895b6b5"
+"huella": "b773fbff7a53bb85"
 },
 "/en-vivo/obra/hijas-de-las-hijas-y-ale-rodriguez-en-la-salamanca/": {
 "fecha": "2026-12-24",
@@ -3280,8 +3276,8 @@
 "huella": "7ab06884d438e040"
 },
 "/en-vivo/obra/iniciacion-del-verano/": {
-"fecha": "2026-12-26",
-"huella": "f1f4524591ebdcdd"
+"fecha": "2026-12-27",
+"huella": "a02e61ea751b263d"
 },
 "/en-vivo/obra/insignificante-el-peso-de-lo-que-no-se-ve/": {
 "fecha": "2026-12-23",
@@ -3293,7 +3289,7 @@
 },
 "/en-vivo/obra/intensivo-de-verano-de-reparto-cubano-2027/": {
 "fecha": "2026-12-27",
-"huella": "f6a712d89d86868c"
+"huella": "8d8da1b232f73707"
 },
 "/en-vivo/obra/intermezzo-experiencia-social/": {
 "fecha": "2026-12-23",
@@ -3309,7 +3305,7 @@
 },
 "/en-vivo/obra/intra-fin-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "b0f11ffe79292d31"
+"huella": "fe587a877b161e2a"
 },
 "/en-vivo/obra/invisible-juan-sola/": {
 "fecha": "2026-12-23",
@@ -3405,7 +3401,7 @@
 },
 "/en-vivo/obra/jorge-vazquez-cena-show-nueva-fecha-27-12/": {
 "fecha": "2026-12-27",
-"huella": "8de53ce04a667d94"
+"huella": "49e3e6d0fa5bc3aa"
 },
 "/en-vivo/obra/josefina-ignisci/": {
 "fecha": "2026-12-23",
@@ -3469,7 +3465,7 @@
 },
 "/en-vivo/obra/juntada-cumbiera/": {
 "fecha": "2026-12-27",
-"huella": "774a8e32eca8fe86"
+"huella": "3dddb5426a829e74"
 },
 "/en-vivo/obra/juntada-de-dibujos-vampiricos/": {
 "fecha": "2026-12-23",
@@ -3496,8 +3492,8 @@
 "huella": "6d4377a9ae289003"
 },
 "/en-vivo/obra/jupiter-en-casa-duo-set/": {
-"fecha": "2026-12-26",
-"huella": "eefa84a40f7cce8f"
+"fecha": "2026-12-27",
+"huella": "34a3ca2076e2a5d7"
 },
 "/en-vivo/obra/k-pop-la-plata-5ta-edicion-especial-enhypen-navidad-k-pop/": {
 "fecha": "2026-12-24",
@@ -3520,12 +3516,12 @@
 "huella": "e49999b199303322"
 },
 "/en-vivo/obra/kat-riggins-her-blues-revival-en-espacio-live/": {
-"fecha": "2026-12-26",
-"huella": "ab15e280713d480b"
+"fecha": "2026-12-27",
+"huella": "0f1053cf8eee27df"
 },
 "/en-vivo/obra/katarro-por-matt-en-blondie-cultural/": {
 "fecha": "2026-12-27",
-"huella": "fb6afe7bef1eca1f"
+"huella": "2976bb696864c3ad"
 },
 "/en-vivo/obra/kermes-tiendita-fin-de-ano/": {
 "fecha": "2026-12-24",
@@ -3749,11 +3745,11 @@
 },
 "/en-vivo/obra/la-isla-show-de-alumnas-2026/": {
 "fecha": "2026-12-27",
-"huella": "a7676e283ed4de3d"
+"huella": "2afe015bca7e475e"
 },
 "/en-vivo/obra/la-jam-de-blues-la-plata-ultima-jam-del-2026/": {
 "fecha": "2026-12-27",
-"huella": "31745dc8dbc24b68"
+"huella": "4d822c6217051f42"
 },
 "/en-vivo/obra/la-k-onga/": {
 "fecha": "2026-12-23",
@@ -3849,19 +3845,19 @@
 },
 "/en-vivo/obra/la-pentatonica-abridora-de-mundos-taller-intensivo/": {
 "fecha": "2026-12-27",
-"huella": "3f475825f41462db"
+"huella": "c79e86d7687a21f5"
 },
 "/en-vivo/obra/la-plata-1980-ciudad-de-buenos-aires-2016-2018-carlos-jauregui-montali/": {
 "fecha": "2026-12-27",
-"huella": "0b71da28966a2d4e"
+"huella": "4bef16ef6207da57"
 },
 "/en-vivo/obra/la-plata-1980-expo/": {
 "fecha": "2026-12-27",
-"huella": "91a9b83028ae6ab5"
+"huella": "2a1fdae29a2c2ea5"
 },
 "/en-vivo/obra/la-plata-baila-tango-festival-y-campeonato/": {
 "fecha": "2026-12-27",
-"huella": "6d686f37e08d6d59"
+"huella": "12045fb98aa9fdb1"
 },
 "/en-vivo/obra/la-plata-ciudad-que-canta/": {
 "fecha": "2026-12-24",
@@ -3873,7 +3869,7 @@
 },
 "/en-vivo/obra/la-plata-pedalea/": {
 "fecha": "2026-12-27",
-"huella": "8622bf08b1609795"
+"huella": "349afc1bf00e7eaa"
 },
 "/en-vivo/obra/la-plata-prog-craneo-tatuado-camerino-chavez-mateo-trio-alfa-sintesis/": {
 "fecha": "2026-12-23",
@@ -4061,7 +4057,7 @@
 },
 "/en-vivo/obra/leo-garcia/": {
 "fecha": "2026-12-27",
-"huella": "d35074dcf5582678"
+"huella": "78c41f8147a04257"
 },
 "/en-vivo/obra/leona-brisar-alvaro-solo-danzas-subterraneas/": {
 "fecha": "2026-12-23",
@@ -4145,7 +4141,7 @@
 },
 "/en-vivo/obra/los-amados-bailables-festejan-carnaval/": {
 "fecha": "2026-12-27",
-"huella": "d12a6a8481a0096d"
+"huella": "1fda6f463b0eb9ca"
 },
 "/en-vivo/obra/los-amantes-de-la-casa-azul/": {
 "fecha": "2026-12-23",
@@ -4157,7 +4153,7 @@
 },
 "/en-vivo/obra/los-autenticos-inoxidables-en-mune-del-tanque/": {
 "fecha": "2026-12-27",
-"huella": "6b4e1957b067a004"
+"huella": "e003ccd93dc386cb"
 },
 "/en-vivo/obra/los-bidu/": {
 "fecha": "2026-12-23",
@@ -4225,7 +4221,7 @@
 },
 "/en-vivo/obra/lpp-despide-el-ano-en-punta-lara/": {
 "fecha": "2026-12-27",
-"huella": "02ccb7f2e75230bd"
+"huella": "be5d2d1c5c269e32"
 },
 "/en-vivo/obra/lucas-cordeiro-brasil-festival-timbre-stage-dive/": {
 "fecha": "2026-12-23",
@@ -4265,7 +4261,7 @@
 },
 "/en-vivo/obra/lumina-funk-soul-r-b/": {
 "fecha": "2026-12-27",
-"huella": "ceb40617a53b43dd"
+"huella": "c90f9c2111627d24"
 },
 "/en-vivo/obra/luna-llena-en-el-rio/": {
 "fecha": "2026-12-23",
@@ -4365,11 +4361,11 @@
 },
 "/en-vivo/obra/marky-ramone/": {
 "fecha": "2026-12-27",
-"huella": "bc47ad543dd7810d"
+"huella": "fa3c11a75724a2c1"
 },
 "/en-vivo/obra/martin-babenco-presenta-queen-y-elton-john-especial-san-valentin/": {
-"fecha": "2026-12-26",
-"huella": "dd4d07311fe5b560"
+"fecha": "2026-12-27",
+"huella": "4ff149fcc615d990"
 },
 "/en-vivo/obra/martin-catoira/": {
 "fecha": "2026-12-26",
@@ -4396,8 +4392,8 @@
 "huella": "182e926824ba92c1"
 },
 "/en-vivo/obra/matinee-crucial-amparo-constancia-fruto-distante-y-prejuicio/": {
-"fecha": "2026-12-26",
-"huella": "86e516eca6b1cabc"
+"fecha": "2026-12-27",
+"huella": "abc63eb886deeff5"
 },
 "/en-vivo/obra/maybe-teatro/": {
 "fecha": "2026-12-23",
@@ -4421,7 +4417,7 @@
 },
 "/en-vivo/obra/mega-fiesta-aniversario-zeta-bar-lounge-sueno-stereo-tributo-a-soda-st/": {
 "fecha": "2026-12-27",
-"huella": "4fc546a7d4c9fe0f"
+"huella": "50ef066fd5fe0da9"
 },
 "/en-vivo/obra/memphis-la-blusera/": {
 "fecha": "2026-12-23",
@@ -4469,7 +4465,7 @@
 },
 "/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "c562370f728a9b3e"
+"huella": "2dc19c4a14689f4b"
 },
 "/en-vivo/obra/miercoles-nocturna-a-isla-santiago-la-plata-pedalea/": {
 "fecha": "2026-12-23",
@@ -4477,7 +4473,7 @@
 },
 "/en-vivo/obra/mike-chouhy-ruido-de-mate/": {
 "fecha": "2026-12-27",
-"huella": "a9394094803b1d6c"
+"huella": "32f865dac04f9aad"
 },
 "/en-vivo/obra/milonga-de-la-plaza/": {
 "fecha": "2026-12-27",
@@ -4493,7 +4489,7 @@
 },
 "/en-vivo/obra/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsk/": {
 "fecha": "2026-12-27",
-"huella": "573d17732061f253"
+"huella": "302b726f08d2674c"
 },
 "/en-vivo/obra/mini-recital-maru/": {
 "fecha": "2026-12-24",
@@ -4529,11 +4525,11 @@
 },
 "/en-vivo/obra/monoantueno-y-los-habitantes-capitan-sudamerica-daro-valz/": {
 "fecha": "2026-12-27",
-"huella": "315dcbba02847b17"
+"huella": "9d48ff855622b7e0"
 },
 "/en-vivo/obra/monstruos/": {
 "fecha": "2026-12-27",
-"huella": "076b904f12ea4886"
+"huella": "04563d97a18e8dc8"
 },
 "/en-vivo/obra/mora-de-marco/": {
 "fecha": "2026-12-23",
@@ -4572,8 +4568,8 @@
 "huella": "a95f0f97c5cb8b98"
 },
 "/en-vivo/obra/mr-collins-tributo-a-phil-collins-genesis/": {
-"fecha": "2026-12-26",
-"huella": "a0f99aa686c1b9d6"
+"fecha": "2026-12-27",
+"huella": "67ecbab8283ba8d0"
 },
 "/en-vivo/obra/mtias-iriarte-arana-mayor-stella/": {
 "fecha": "2026-12-23",
@@ -4581,7 +4577,7 @@
 },
 "/en-vivo/obra/mucha-guitarrita-en-el-teatro-favaloro-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "ad4ef93dc5b2bc86"
+"huella": "b0bdd3895de65b3c"
 },
 "/en-vivo/obra/muerde/": {
 "fecha": "2026-12-23",
@@ -4817,7 +4813,7 @@
 },
 "/en-vivo/obra/navidad-en-el-barrio/": {
 "fecha": "2026-12-27",
-"huella": "2ad0aa4df872ca48"
+"huella": "d0aa8e2022a1fdf0"
 },
 "/en-vivo/obra/navidad-en-sanma-fenix-active-night/": {
 "fecha": "2026-12-26",
@@ -4865,7 +4861,7 @@
 },
 "/en-vivo/obra/new-year-s-party/": {
 "fecha": "2026-12-27",
-"huella": "c8b675af9a14efc8"
+"huella": "ad39f2b12271af96"
 },
 "/en-vivo/obra/nexa-la-plata-encuentro-de-freelancers/": {
 "fecha": "2026-12-24",
@@ -4897,7 +4893,7 @@
 },
 "/en-vivo/obra/no-te-va-a-gustar/": {
 "fecha": "2026-12-27",
-"huella": "cb173d71c03a979c"
+"huella": "a4ee12b1641eae31"
 },
 "/en-vivo/obra/no-te-va-gustar/": {
 "fecha": "2026-12-23",
@@ -4973,7 +4969,7 @@
 },
 "/en-vivo/obra/noche-de-show-futttura-tributo-a-tini-fitness-dance-gl/": {
 "fecha": "2026-12-27",
-"huella": "dc11b82d61f99882"
+"huella": "6282ad3a3c3c929a"
 },
 "/en-vivo/obra/noche-de-tango-y-jazz/": {
 "fecha": "2026-12-23",
@@ -5033,7 +5029,7 @@
 },
 "/en-vivo/obra/nomada-tango-queer-clase-de-tango-mostri-y-practica-abierta/": {
 "fecha": "2026-12-27",
-"huella": "3ab7f30669b1b7a3"
+"huella": "14fc35aa9c156eb9"
 },
 "/en-vivo/obra/nos-vemos-a-la-salida-trama/": {
 "fecha": "2026-12-23",
@@ -5065,7 +5061,7 @@
 },
 "/en-vivo/obra/ocean-matinee-2/": {
 "fecha": "2026-12-27",
-"huella": "c3d6f4bf173d1476"
+"huella": "ba56cb5ecacbc531"
 },
 "/en-vivo/obra/oktubre-en-formato-sinfonico/": {
 "fecha": "2026-12-23",
@@ -5209,7 +5205,7 @@
 },
 "/en-vivo/obra/pausa-islena-edicion-verano/": {
 "fecha": "2026-12-27",
-"huella": "4b610fa023cf6454"
+"huella": "48aec703eb4d6fe3"
 },
 "/en-vivo/obra/payaso-manotas/": {
 "fecha": "2026-12-23",
@@ -5221,7 +5217,7 @@
 },
 "/en-vivo/obra/peach-x-kongo-ano-nuevo/": {
 "fecha": "2026-12-27",
-"huella": "8e274db0b2cdf73d"
+"huella": "0454523f1c16a699"
 },
 "/en-vivo/obra/pedro-aznar-fran-evangelista/": {
 "fecha": "2026-12-23",
@@ -5337,7 +5333,7 @@
 },
 "/en-vivo/obra/piazzolla-electronico-x-nico-sorin-la-plata-ciudad-de-gatos/": {
 "fecha": "2026-12-27",
-"huella": "015fdf7599f40652"
+"huella": "fd9c6e40c65e2cc3"
 },
 "/en-vivo/obra/pibes-chorros-de-miguel-kunst/": {
 "fecha": "2026-12-23",
@@ -5349,7 +5345,7 @@
 },
 "/en-vivo/obra/picheo-808-ano-nuevo-en-la-plata/": {
 "fecha": "2026-12-27",
-"huella": "b90403ae4ec8a261"
+"huella": "fae6674857b0ddbf"
 },
 "/en-vivo/obra/picheo-halloween/": {
 "fecha": "2026-12-23",
@@ -5437,7 +5433,7 @@
 },
 "/en-vivo/obra/post-brindis/": {
 "fecha": "2026-12-27",
-"huella": "7cf6b25c78d0ed14"
+"huella": "c4b9278ffa6d2af8"
 },
 "/en-vivo/obra/posta-querandies-un-encuentro-con-nuestras-raices/": {
 "fecha": "2026-12-23",
@@ -5593,11 +5589,11 @@
 },
 "/en-vivo/obra/recorrida-masonica-nocturna-la-plata-oculta/": {
 "fecha": "2026-12-27",
-"huella": "bd24319c1e7badf1"
+"huella": "6bab0900779d86f0"
 },
 "/en-vivo/obra/recorrida-masonica-nocturna/": {
-"fecha": "2026-12-23",
-"huella": "851ae86c9491e391"
+"fecha": "2026-12-27",
+"huella": "83da7e924aa3c4a1"
 },
 "/en-vivo/obra/recorrido-ciencia-al-toque/": {
 "fecha": "2026-12-23",
@@ -5605,7 +5601,7 @@
 },
 "/en-vivo/obra/recorrido-de-reyes-magos-caboverdeanos/": {
 "fecha": "2026-12-27",
-"huella": "6a3345d158751642"
+"huella": "1468f78e377869cb"
 },
 "/en-vivo/obra/recorrido-musical-dedicado-a-obras-de-carlos-guastavino/": {
 "fecha": "2026-12-23",
@@ -5661,7 +5657,7 @@
 },
 "/en-vivo/obra/roda-hipica-hernan-y-la-champions-liga-mais-uma-samba/": {
 "fecha": "2026-12-27",
-"huella": "16524fd7c5cb2c7c"
+"huella": "8b7087aa47ac80d0"
 },
 "/en-vivo/obra/roda-hipica-junto-a-el-polaco/": {
 "fecha": "2026-12-24",
@@ -5677,7 +5673,7 @@
 },
 "/en-vivo/obra/roda-hipica-orquesta-kaluquena-en-vivo/": {
 "fecha": "2026-12-27",
-"huella": "3a7ced14f6d5f6a5"
+"huella": "9bb8ac8ec87bc5c9"
 },
 "/en-vivo/obra/roda-hipica-presenta-a-hernan-y-la-champions-liga/": {
 "fecha": "2026-12-26",
@@ -5717,15 +5713,15 @@
 },
 "/en-vivo/obra/ropa-sucia-munecos-fin-de-ano-2026-calle-11-y-32/": {
 "fecha": "2026-12-27",
-"huella": "da92b8680ca4af7f"
+"huella": "37b3deb9b0d99b94"
 },
 "/en-vivo/obra/ropa-sucia-munecos-fin-de-ano-2026-calle-13-y-72/": {
 "fecha": "2026-12-27",
-"huella": "4a7b5d0fe4fdd1a8"
+"huella": "9138cfdcc8a10187"
 },
 "/en-vivo/obra/ropa-sucia-munecos-fin-de-ano-2026-calle-31-y-40/": {
 "fecha": "2026-12-27",
-"huella": "4b64ddfa058cb6cc"
+"huella": "649637ecf8ddb42b"
 },
 "/en-vivo/obra/rosaura-alle-dieci/": {
 "fecha": "2026-12-23",
@@ -5761,7 +5757,7 @@
 },
 "/en-vivo/obra/sali-del-garaje-festival-de-cierre/": {
 "fecha": "2026-12-27",
-"huella": "9700a7084529c2b4"
+"huella": "5ea953158a6dbab2"
 },
 "/en-vivo/obra/sali-del-garaje-quinta-fecha/": {
 "fecha": "2026-12-23",
@@ -5836,8 +5832,8 @@
 "huella": "4d4774ef8842391a"
 },
 "/en-vivo/obra/sebastian-otero-en-la-fonda-de-pachin/": {
-"fecha": "2026-12-23",
-"huella": "6a5759cef9a76263"
+"fecha": "2026-12-27",
+"huella": "8e62f690584eb2d8"
 },
 "/en-vivo/obra/segunda-mano/": {
 "fecha": "2026-12-23",
@@ -5860,12 +5856,12 @@
 "huella": "db73003ac2db6cce"
 },
 "/en-vivo/obra/seminario-de-verano-iniciacion-a-las-puntas/": {
-"fecha": "2026-12-24",
-"huella": "7c3df3a89100f7f8"
+"fecha": "2026-12-27",
+"huella": "940059765d45b225"
 },
 "/en-vivo/obra/seminario-intensivo-de-monologos/": {
 "fecha": "2026-12-27",
-"huella": "857f1e22ba161863"
+"huella": "7abb9555798a60c2"
 },
 "/en-vivo/obra/senoras-bien-psycouachas-tvt/": {
 "fecha": "2026-12-23",
@@ -5961,7 +5957,7 @@
 },
 "/en-vivo/obra/sociedad-platense-de-stand-up/": {
 "fecha": "2026-12-27",
-"huella": "83b81b2d6a62ea4d"
+"huella": "9dad0c77ae92adaa"
 },
 "/en-vivo/obra/sofia-viola-20-anos-deluxe/": {
 "fecha": "2026-12-23",
@@ -6022,6 +6018,10 @@
 "/en-vivo/obra/suenan-las-plantas-con-poemas/": {
 "fecha": "2026-12-23",
 "huella": "0461da6bad79803d"
+},
+"/en-vivo/obra/sueno-stereo-tributo-a-soda-stereo/": {
+"fecha": "2026-12-27",
+"huella": "b9ccd1baf57e5bbc"
 },
 "/en-vivo/obra/sueno-stereo/": {
 "fecha": "2026-12-24",
@@ -6084,12 +6084,12 @@
 "huella": "11950442b412010e"
 },
 "/en-vivo/obra/taller-intensivo-de-teatro-nivel-avanzado-por-gonzalo-alba/": {
-"fecha": "2026-12-26",
-"huella": "56feb7dfe289a26e"
+"fecha": "2026-12-27",
+"huella": "7fd568b4080adf01"
 },
 "/en-vivo/obra/taller-intensivo-de-teatro-nivel-inicial-por-gonzalo-alba/": {
-"fecha": "2026-12-26",
-"huella": "d8304a11a4a14c00"
+"fecha": "2026-12-27",
+"huella": "20a84377141359ab"
 },
 "/en-vivo/obra/taller-y-cata-de-cafe/": {
 "fecha": "2026-12-23",
@@ -6157,7 +6157,7 @@
 },
 "/en-vivo/obra/the-jazz-room-tributo-a-frank-sinatra-y-louis-armstrong/": {
 "fecha": "2026-12-27",
-"huella": "9667400cba3180ed"
+"huella": "1dabdd8fda645bfe"
 },
 "/en-vivo/obra/the-jazz-room-un-viaje-al-corazon-de-nueva-orleans/": {
 "fecha": "2026-12-23",
@@ -6189,7 +6189,7 @@
 },
 "/en-vivo/obra/tiempo-de-leccion/": {
 "fecha": "2026-12-27",
-"huella": "31e2a7712bea1664"
+"huella": "cbe19e5ab9376465"
 },
 "/en-vivo/obra/tierra-tribal-y-calibre-en-vivo/": {
 "fecha": "2026-12-24",
@@ -6197,7 +6197,7 @@
 },
 "/en-vivo/obra/tingo-kermesse-5-aniversario/": {
 "fecha": "2026-12-27",
-"huella": "796938ea605c92f0"
+"huella": "93987abf31b0586b"
 },
 "/en-vivo/obra/tio-valen/": {
 "fecha": "2026-12-23",
@@ -6321,7 +6321,7 @@
 },
 "/en-vivo/obra/ugh-la-plata-dj-set-fin-de-ano/": {
 "fecha": "2026-12-27",
-"huella": "4eb7e0e6801542a5"
+"huella": "183a7041237fee2f"
 },
 "/en-vivo/obra/ulises-manggini-dias-de-odio/": {
 "fecha": "2026-12-27",
@@ -6333,15 +6333,19 @@
 },
 "/en-vivo/obra/ultima-del-ano-en-wild-hops-city-bell/": {
 "fecha": "2026-12-27",
-"huella": "0eedbd12653592fd"
+"huella": "85468789395c7fc7"
 },
 "/en-vivo/obra/ultima-jarana-del-ano/": {
 "fecha": "2026-12-27",
-"huella": "823b8bb4dc639c42"
+"huella": "7befeaf7076a0262"
 },
 "/en-vivo/obra/ultima-visita-guiada-historica-del-ano-en-la-casona-del-casco-santa-ro/": {
 "fecha": "2026-12-27",
-"huella": "e71eb839c4ac1039"
+"huella": "38ae83d539be5411"
+},
+"/en-vivo/obra/ultimo-club/": {
+"fecha": "2026-12-27",
+"huella": "e4a6b34ea5a9a828"
 },
 "/en-vivo/obra/ultimo-reviente-del-ano-en-copia-club/": {
 "fecha": "2026-12-24",
@@ -6349,7 +6353,7 @@
 },
 "/en-vivo/obra/ultimo-ride-del-ano-en-el-bosque/": {
 "fecha": "2026-12-27",
-"huella": "a831fecfad73bf50"
+"huella": "c77de82a9a0e8222"
 },
 "/en-vivo/obra/ultimo-sabado-copado/": {
 "fecha": "2026-12-27",
@@ -6401,7 +6405,7 @@
 },
 "/en-vivo/obra/una-buena-mujer/": {
 "fecha": "2026-12-27",
-"huella": "2f0d2a072114a531"
+"huella": "80fd1c006ebe2714"
 },
 "/en-vivo/obra/una-familia-feliz-dir-holger-tappe/": {
 "fecha": "2026-12-23",
@@ -6625,11 +6629,11 @@
 },
 "/en-vivo/otros/": {
 "fecha": "2026-12-27",
-"huella": "cb242a272ba8baab"
+"huella": "5b88fed351120de5"
 },
 "/en-vivo/sala/": {
 "fecha": "2026-12-27",
-"huella": "951f2ca50ba7b657"
+"huella": "51c4eff50f7cb440"
 },
 "/en-vivo/sala/area-chica/": {
 "fecha": "2026-12-23",
@@ -6653,7 +6657,7 @@
 },
 "/en-vivo/sala/blondie-cultural/": {
 "fecha": "2026-12-27",
-"huella": "2ed7ed29e034a82a"
+"huella": "b59e92f6705232d9"
 },
 "/en-vivo/sala/bunker-refugio-de-sabores/": {
 "fecha": "2026-12-27",
@@ -6672,12 +6676,12 @@
 "huella": "2b6cd2235034d1c2"
 },
 "/en-vivo/sala/casa-metro/": {
-"fecha": "2026-12-23",
-"huella": "e269db78667eb073"
+"fecha": "2026-12-27",
+"huella": "e66d5bb2acd09f13"
 },
 "/en-vivo/sala/casa-pulsar/": {
-"fecha": "2026-12-24",
-"huella": "2f42b23ba38f1146"
+"fecha": "2026-12-27",
+"huella": "9fa3dcd80037f4e5"
 },
 "/en-vivo/sala/casa-suiza/": {
 "fecha": "2026-12-23",
@@ -6692,8 +6696,8 @@
 "huella": "b8b1453f9ddb109e"
 },
 "/en-vivo/sala/catedral-de-la-plata/": {
-"fecha": "2026-12-26",
-"huella": "9785cef703f3b9a9"
+"fecha": "2026-12-27",
+"huella": "c61463c7e70e72b0"
 },
 "/en-vivo/sala/celci-asociacion-pugliese/": {
 "fecha": "2026-12-23",
@@ -6756,8 +6760,8 @@
 "huella": "8072bcc801d1d4f7"
 },
 "/en-vivo/sala/comunidad-ferroviaria/": {
-"fecha": "2026-12-23",
-"huella": "5bb04572a03bbc78"
+"fecha": "2026-12-27",
+"huella": "874654a7293e3318"
 },
 "/en-vivo/sala/comunidad-raices-fm-raices-rock/": {
 "fecha": "2026-12-23",
@@ -6777,7 +6781,7 @@
 },
 "/en-vivo/sala/desafinado-club/": {
 "fecha": "2026-12-27",
-"huella": "fc1cff4174aa7f30"
+"huella": "bb041f04fe163d42"
 },
 "/en-vivo/sala/dynamo-teatro/": {
 "fecha": "2026-12-23",
@@ -6797,7 +6801,7 @@
 },
 "/en-vivo/sala/escenario-40/": {
 "fecha": "2026-12-27",
-"huella": "ed2507ec46b24eda"
+"huella": "5d67f2c5f837bec5"
 },
 "/en-vivo/sala/espacio-44/": {
 "fecha": "2026-12-23",
@@ -6812,8 +6816,8 @@
 "huella": "0810d826fb26a62b"
 },
 "/en-vivo/sala/espacio-live/": {
-"fecha": "2026-12-26",
-"huella": "bc8995ba96e3761c"
+"fecha": "2026-12-27",
+"huella": "3509a9f8139b18d8"
 },
 "/en-vivo/sala/espacio-medusa/": {
 "fecha": "2026-12-26",
@@ -6828,8 +6832,8 @@
 "huella": "a73d1999939205f5"
 },
 "/en-vivo/sala/esquina-america/": {
-"fecha": "2026-12-26",
-"huella": "6ac77e9c8aaf60a6"
+"fecha": "2026-12-27",
+"huella": "0f07777e67df8dec"
 },
 "/en-vivo/sala/estadio-atenas/": {
 "fecha": "2026-12-23",
@@ -6897,7 +6901,7 @@
 },
 "/en-vivo/sala/meridiano-v/": {
 "fecha": "2026-12-27",
-"huella": "411c90d642d853c8"
+"huella": "3ccc7646cc68e10b"
 },
 "/en-vivo/sala/museo-almafuerte/": {
 "fecha": "2026-12-23",
@@ -6933,11 +6937,11 @@
 },
 "/en-vivo/sala/pena-de-las-bellas-artes/": {
 "fecha": "2026-12-27",
-"huella": "591f28d978d6fdcf"
+"huella": "00afb9fa7d1df643"
 },
 "/en-vivo/sala/plaza-moreno/": {
-"fecha": "2026-12-26",
-"huella": "e61c4befa22a6818"
+"fecha": "2026-12-27",
+"huella": "2c3682456b412ab3"
 },
 "/en-vivo/sala/puerta-b/": {
 "fecha": "2026-12-23",
@@ -6945,7 +6949,7 @@
 },
 "/en-vivo/sala/pura-vida/": {
 "fecha": "2026-12-27",
-"huella": "f4b0921c932113bb"
+"huella": "32be43140687cc85"
 },
 "/en-vivo/sala/raices-del-dawson/": {
 "fecha": "2026-12-27",
@@ -7057,14 +7061,14 @@
 },
 "/en-vivo/taller/": {
 "fecha": "2026-12-27",
-"huella": "89bccb1551cc4bbb"
+"huella": "a9b4840ce0666bac"
 },
 "/en-vivo/teatro/": {
 "fecha": "2026-12-27",
-"huella": "dcacf3f3a31161eb"
+"huella": "9bc34d13ba59bc02"
 },
 "/en-vivo/verano/": {
 "fecha": "2026-12-27",
-"huella": "8dc2795df6b01041"
+"huella": "7102f928ba18adad"
 }
 }
