@@ -76,13 +76,20 @@ def _puntas(lista: list) -> list:
     return [lista[i // 2] if i % 2 == 0 else lista[n - 1 - i // 2] for i in range(n)]
 
 
-def _cards_semana(envivo: str, anio: int) -> list[tuple[str, str]]:
+def _fecha_de_bloque(dia: int, mes: int, jueves: date) -> date:
+    """Los títulos de En Vivo no traen año ("Viernes 1 de enero"). La ventana
+    arranca en la edición y dura días: un mes anterior al del jueves es del año
+    siguiente. Sin esto, la última semana de diciembre ponía enero primero."""
+    return date(jueves.year + (mes < jueves.month), mes, dia)
+
+
+def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     """Devuelve (fecha_iso, html) de las tarjetas de la semana, con imagen primero."""
     candidatas = []
     for dia, mes, cuerpo in DAY_RE.findall(envivo):
         if mes not in MESES:
             continue
-        iso = date(anio, MESES.index(mes) + 1, int(dia)).isoformat()
+        iso = _fecha_de_bloque(int(dia), MESES.index(mes) + 1, jueves).isoformat()
         for m in CARD_RE.finditer(cuerpo):
             candidatas.append((iso, m.group(1), m.group(0)))
     # Intercalar días para que todos los días de la semana tengan representación.
@@ -122,7 +129,7 @@ def actualizar_bloques(index_path: Path, envivo_path: Path, jueves: date) -> tup
     if not envivo_path.exists():
         return 0, 0
     envivo = envivo_path.read_text(encoding="utf-8")
-    semana = _cards_semana(envivo, jueves.year)
+    semana = _cards_semana(envivo, jueves)
     viene = []
     m = re.search(r'<section id="lo-que-se-viene".*?</section>', envivo, re.S)
     if m:
