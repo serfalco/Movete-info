@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Agenda cultural de La Plata: qué hacer esta semana · MoVeTe</title>
-  <meta name="description" content="Agenda cultural de La Plata: qué hacer hoy, este finde y toda la semana. Cine, teatro, recitales, stand up, ferias y eventos, con horarios y salas.">
+  <meta name="description" content="Agenda cultural de La Plata: qué hacer hoy, este finde y toda la semana. Cine, teatro, recitales, stand up y más espectáculos, con horarios y salas.">
   <link rel="canonical" href="https://movete.info/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MoVeTe">
@@ -370,11 +370,9 @@
     .mv-chip[data-rubro="infantil"]{--cat:var(--c-infantil)}
     .mv-chip[data-rubro="humor"]{--cat:var(--c-humor)}
     .mv-chip[data-rubro="impro"]{--cat:var(--c-impro)}
-    .mv-chip[data-rubro="taller"]{--cat:var(--c-taller)}
-    .mv-chip[data-rubro="a-plasticas"]{--cat:var(--c-a-plasticas)}
-    .mv-chip[data-rubro="ferias"]{--cat:var(--c-ferias)}
     .mv-chip[data-rubro="charlas"]{--cat:var(--c-charlas)}
-    .mv-chip[data-rubro="otros"]{--cat:var(--c-otros)}
+    a.mv-chip{text-decoration:none}
+    .mv-chip-otros:not(.is-on){border-color:transparent;background:none;color:var(--muted);font-weight:600;padding-inline:6px}
     .mv-seleccion{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin:4px 0 0;font-size:.92rem}
     .mv-seleccion[hidden]{display:none}
     .mv-seleccion strong{font-family:var(--font-action);font-weight:900}
@@ -392,6 +390,7 @@
     .mv-more{margin-top:18px;display:flex;gap:10px;flex-wrap:wrap}
     .mv-about{font-size:.95rem;max-width:720px;color:color-mix(in srgb,var(--ink) 80%,transparent)}
     .mv-empty{padding:18px 0}
+    .mv-ademas{margin:16px 0 0;font-size:.88rem;color:var(--muted)}
     .mv-block .event-card[hidden]{display:none}
 
     /* Botón grande al mapa cultural: va debajo de la portada, sin tocarla. */
@@ -462,19 +461,17 @@
           <div class="mv-fila">
             <span class="mv-fila-nombre" id="mv-f-que">Qué</span>
             <div class="mv-chips" role="group" aria-labelledby="mv-f-que" data-grupo="rubro">
-              <button type="button" class="mv-chip is-on" data-rubro="todas" data-v="" aria-pressed="true">Todas</button>
+              <button type="button" class="mv-chip is-on" data-rubro="todas" data-v="" aria-pressed="true">Espectáculos</button>
               <button type="button" class="mv-chip" data-rubro="teatro" data-v="teatro" aria-pressed="false">Teatro</button>
               <button type="button" class="mv-chip" data-rubro="musica" data-v="musica" aria-pressed="false">Música</button>
               <button type="button" class="mv-chip" data-rubro="stand-up" data-v="stand-up" aria-pressed="false">Stand up</button>
+              <a class="mv-chip" href="/cine/">Cine</a>
               <button type="button" class="mv-chip" data-rubro="infantil" data-v="infantil" aria-pressed="false">Infantil</button>
               <button type="button" class="mv-chip" data-rubro="danza" data-v="danza" aria-pressed="false">Danza</button>
               <button type="button" class="mv-chip" data-rubro="humor" data-v="humor" aria-pressed="false">Humor</button>
               <button type="button" class="mv-chip" data-rubro="impro" data-v="impro" aria-pressed="false">Impro</button>
-              <button type="button" class="mv-chip" data-rubro="ferias" data-v="ferias" aria-pressed="false">Ferias y fiestas</button>
-              <button type="button" class="mv-chip" data-rubro="taller" data-v="taller" aria-pressed="false">Talleres</button>
-              <button type="button" class="mv-chip" data-rubro="a-plasticas" data-v="a-plasticas" aria-pressed="false">Artes plásticas</button>
               <button type="button" class="mv-chip" data-rubro="charlas" data-v="charlas" aria-pressed="false">Charlas y letras</button>
-              <button type="button" class="mv-chip" data-rubro="otros" data-v="otros" aria-pressed="false">Otros</button>
+              <button type="button" class="mv-chip mv-chip-otros" data-rubro="mas" data-v="mas" aria-pressed="false">Ferias y otros</button>
             </div>
           </div>
           <p class="mv-seleccion" data-mv-seleccion hidden aria-live="polite"><span data-mv-resumen></span> <button type="button" class="mv-limpiar" data-mv-limpiar>Limpiar filtros</button></p>
@@ -489,7 +486,7 @@
       </div>
       <div class="grid cards" id="mv-grid">
 <!-- PORTADA:SEMANA -->
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-27" data-precio="" data-franja="tarde"
              data-texto="la plata pedalea plaza moreno otros"
              data-titulo="La Plata Pedalea" data-inicio="2026-12-27T10:00" data-lugar="Plaza Moreno"
@@ -515,7 +512,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-27" data-precio="" data-franja="tarde"
              data-texto="lpp despide el ano en punta lara punta lara parador 4 ferias y fiestas"
              data-titulo="LPP Despide el Año en Punta Lara" data-inicio="2026-12-27T10:00" data-lugar="Punta Lara Parador 4"
@@ -593,7 +590,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-27" data-precio="" data-franja="tarde"
              data-texto="feria urban trip – ultimo gran remate club chacarita ferias y fiestas"
              data-titulo="Feria Urban Trip – Último Gran Remate" data-inicio="2026-12-27T13:00" data-lugar="Club Chacarita"
@@ -619,7 +616,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-27" data-precio="gratis" data-franja="tarde"
              data-texto="ultima visita guiada historica del ano en la casona del casco santa rosa casona del casco santa rosa - parque pereyra iraola ferias y fiestas"
              data-titulo="Última visita guiada histórica del año en la Casona del Casco Santa Rosa" data-inicio="2026-12-27T14:00" data-lugar="Casona del Casco Santa Rosa - Parque Pereyra Iraola"
@@ -645,7 +642,33 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-27" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-27" data-precio="gratis" data-under="1" data-franja="tarde"
+             data-texto="juntada cumbiera galpon de las artes musica"
+             data-titulo="Juntada Cumbiera" data-inicio="2026-12-27T15:00" data-lugar="Galpón de las Artes"
+             data-direccion="Calle 71 e/ 13 y 14, La Plata" data-link="https://movete.info/en-vivo/obra/juntada-cumbiera/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/2efd798df302e7dc.webp" alt="Afiche de Juntada Cumbiera" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">27 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/juntada-cumbiera/">Juntada Cumbiera</a></h3>
+      <p class="event-meta">15:00 hs · Galpón de las Artes · <span class="event-precio" style="font-weight:600">Gratis</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+71+e%2F+13+y+14%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Galpón de las Artes en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 71 e/ 13 y 14, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-27" data-precio="" data-franja="tarde"
              data-texto="feria navidena en ss vintage ss vintage ferias y fiestas"
              data-titulo="Feria Navideña en SS Vintage" data-inicio="2026-12-27T15:30" data-lugar="SS Vintage"
@@ -668,32 +691,6 @@
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
           <span class="map-address">Diagonal 73 e/ 4 y 5 N° 955, La Plata</span>
-        </span>
-      </a>
-    </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="a-plasticas"
-             data-dia="2026-12-27" data-precio="" data-franja="tarde"
-             data-texto="expo alquimia: expo de emprendedores y artesanos (ultima edicion del ano) expo alquimia artes plasticas"
-             data-titulo="Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)" data-inicio="2026-12-27T16:00" data-lugar="Expo Alquimia"
-             data-direccion="Calle 60 N° 379 e/ 2 y 3, La Plata" data-link="https://movete.info/en-vivo/obra/expo-alquimia-expo-de-emprendedores-y-artesanos-ultima-edicion-del-ano/">
-      
-      <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/b196d1c1b85ba198.webp" alt="Afiche de Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)" loading="lazy" decoding="async"
-             onerror="this.style.visibility='hidden'">
-      </div>
-      <div class="event-card-topline">
-        <p class="event-date">27 DIC</p>
-        <p class="pill">Artes plásticas</p>
-      </div>
-      <h3><a href="/en-vivo/obra/expo-alquimia-expo-de-emprendedores-y-artesanos-ultima-edicion-del-ano/">Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)</a></h3>
-      <p class="event-meta">16:00 hs · Expo Alquimia</p>
-      
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+60+N%C2%B0+379+e%2F+2+y+3%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Expo Alquimia en Google Maps">
-        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
-        <span class="map-copy">
-          <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 60 N° 379 e/ 2 y 3, La Plata</span>
         </span>
       </a>
     </article>
@@ -723,7 +720,33 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="a-plasticas"
+             data-dia="2026-12-27" data-precio="" data-franja="tarde"
+             data-texto="expo alquimia: expo de emprendedores y artesanos (ultima edicion del ano) expo alquimia artes plasticas"
+             data-titulo="Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)" data-inicio="2026-12-27T16:00" data-lugar="Expo Alquimia"
+             data-direccion="Calle 60 N° 379 e/ 2 y 3, La Plata" data-link="https://movete.info/en-vivo/obra/expo-alquimia-expo-de-emprendedores-y-artesanos-ultima-edicion-del-ano/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/b196d1c1b85ba198.webp" alt="Afiche de Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">27 DIC</p>
+        <p class="pill">Artes plásticas</p>
+      </div>
+      <h3><a href="/en-vivo/obra/expo-alquimia-expo-de-emprendedores-y-artesanos-ultima-edicion-del-ano/">Expo Alquimia: Expo de Emprendedores y Artesanos (Última edición del año)</a></h3>
+      <p class="event-meta">16:00 hs · Expo Alquimia</p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+60+N%C2%B0+379+e%2F+2+y+3%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Expo Alquimia en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 60 N° 379 e/ 2 y 3, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-27" data-precio="" data-franja="tarde"
              data-texto="feria 200 - ultimo fin de semana del 2026 feria 200 ferias y fiestas"
              data-titulo="Feria 200 - Último fin de semana del 2026" data-inicio="2026-12-27T16:00" data-lugar="Feria 200"
@@ -746,32 +769,6 @@
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
           <span class="map-address">Calle 200 e/ 39 y 40, Lisandro Olmos, La Plata</span>
-        </span>
-      </a>
-    </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="a-plasticas"
-             data-dia="2026-12-27" data-precio="" data-franja="tarde"
-             data-texto="la plata 1980 / ciudad de buenos aires 2016 - 2018 - carlos jauregui montalivet pena de las bellas artes artes plasticas"
-             data-titulo="La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet" data-inicio="2026-12-27T17:00" data-lugar="Peña de las Bellas Artes"
-             data-direccion="Calle 49 N° 879, La Plata" data-link="https://movete.info/en-vivo/obra/la-plata-1980-ciudad-de-buenos-aires-2016-2018-carlos-jauregui-montali/">
-      
-      <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/225c14a8003482cc.webp" alt="Afiche de La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet" loading="lazy" decoding="async"
-             onerror="this.style.visibility='hidden'">
-      </div>
-      <div class="event-card-topline">
-        <p class="event-date">27 DIC</p>
-        <p class="pill">Artes plásticas</p>
-      </div>
-      <h3><a href="/en-vivo/obra/la-plata-1980-ciudad-de-buenos-aires-2016-2018-carlos-jauregui-montali/">La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet</a></h3>
-      <p class="event-meta">17:00 hs · <a href="/en-vivo/sala/pena-de-las-bellas-artes/">Peña de las Bellas Artes</a></p>
-      
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+49+N%C2%B0+879%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Peña de las Bellas Artes en Google Maps">
-        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
-        <span class="map-copy">
-          <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 49 N° 879, La Plata</span>
         </span>
       </a>
     </article>
@@ -801,29 +798,81 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="ferias"
-             data-dia="2026-12-27" data-precio="pago" data-franja="noche"
-             data-texto="gin, tapeo &amp; tarot amsterdam baxar ferias y fiestas"
-             data-titulo="Gin, tapeo &amp; tarot" data-inicio="2026-12-27T20:00" data-lugar="Amsterdam Baxar"
-             data-direccion="Calle 50 e/ 5 y 6, Baxar Mercado, La Plata" data-link="https://movete.info/en-vivo/obra/gin-tapeo-tarot/">
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="a-plasticas"
+             data-dia="2026-12-27" data-precio="" data-franja="tarde"
+             data-texto="la plata 1980 / ciudad de buenos aires 2016 - 2018 - carlos jauregui montalivet pena de las bellas artes artes plasticas"
+             data-titulo="La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet" data-inicio="2026-12-27T17:00" data-lugar="Peña de las Bellas Artes"
+             data-direccion="Calle 49 N° 879, La Plata" data-link="https://movete.info/en-vivo/obra/la-plata-1980-ciudad-de-buenos-aires-2016-2018-carlos-jauregui-montali/">
       
       <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/6c94d242da881546.webp" alt="Afiche de Gin, tapeo &amp; tarot" loading="lazy" decoding="async"
+        <img src="https://movete.info/assets/afiches/225c14a8003482cc.webp" alt="Afiche de La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">27 DIC</p>
+        <p class="pill">Artes plásticas</p>
+      </div>
+      <h3><a href="/en-vivo/obra/la-plata-1980-ciudad-de-buenos-aires-2016-2018-carlos-jauregui-montali/">La Plata 1980 / Ciudad de Buenos Aires 2016 - 2018 - Carlos Jáuregui Montalivet</a></h3>
+      <p class="event-meta">17:00 hs · <a href="/en-vivo/sala/pena-de-las-bellas-artes/">Peña de las Bellas Artes</a></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+49+N%C2%B0+879%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Peña de las Bellas Artes en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 49 N° 879, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
+             data-dia="2026-12-27" data-precio="" data-franja="tarde"
+             data-texto="feria - club de la comedia meridiano v ferias y fiestas"
+             data-titulo="Feria - Club de la comedia" data-inicio="2026-12-27T18:00" data-lugar="Meridiano V"
+             data-direccion="Av. 71 y 17, La Plata" data-link="https://movete.info/en-vivo/obra/feria-club-de-la-comedia/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/b0fb8d690321c146.webp" alt="Afiche de Feria - Club de la comedia" loading="lazy" decoding="async"
              onerror="this.style.visibility='hidden'">
       </div>
       <div class="event-card-topline">
         <p class="event-date">27 DIC</p>
         <p class="pill">Ferias y fiestas</p>
       </div>
-      <h3><a href="/en-vivo/obra/gin-tapeo-tarot/">Gin, tapeo &amp; tarot</a></h3>
-      <p class="event-meta">20:00 hs · Amsterdam Baxar · <span class="event-precio" style="font-weight:600">$15.000</span></p>
+      <h3><a href="/en-vivo/obra/feria-club-de-la-comedia/">Feria - Club de la comedia</a></h3>
+      <p class="event-meta">18:00 hs · <a href="/en-vivo/sala/meridiano-v/">Meridiano V</a></p>
       
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+50+e%2F+5+y+6%2C+Baxar+Mercado%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Amsterdam Baxar en Google Maps">
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+71+y+17%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Meridiano V en Google Maps">
         <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 50 e/ 5 y 6, Baxar Mercado, La Plata</span>
+          <span class="map-address">Av. 71 y 17, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
+             data-dia="2026-12-27" data-precio="" data-franja="tarde"
+             data-texto="feria 71 - ultimas 2 fechas del 2026 club de comedia resto bar ferias y fiestas"
+             data-titulo="Feria 71 - Últimas 2 fechas del 2026" data-inicio="2026-12-27T18:00" data-lugar="Club de Comedia Resto Bar"
+             data-direccion="Calle 71 entre 17 y 18 #1119, La Plata" data-link="https://movete.info/en-vivo/obra/feria-71-ultimas-2-fechas-del-2026/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/29837b248cd8aaa5.webp" alt="Afiche de Feria 71 - Últimas 2 fechas del 2026" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">27 DIC</p>
+        <p class="pill">Ferias y fiestas</p>
+      </div>
+      <h3><a href="/en-vivo/obra/feria-71-ultimas-2-fechas-del-2026/">Feria 71 - Últimas 2 fechas del 2026</a></h3>
+      <p class="event-meta">18:00 hs · Club de Comedia Resto Bar</p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+71+entre+17+y+18+%231119%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Club de Comedia Resto Bar en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 71 entre 17 y 18 #1119, La Plata</span>
         </span>
       </a>
     </article>
@@ -879,6 +928,32 @@
         </span>
       </a>
     </article>
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="ferias"
+             data-dia="2026-12-27" data-precio="pago" data-franja="noche"
+             data-texto="gin, tapeo &amp; tarot amsterdam baxar ferias y fiestas"
+             data-titulo="Gin, tapeo &amp; tarot" data-inicio="2026-12-27T20:00" data-lugar="Amsterdam Baxar"
+             data-direccion="Calle 50 e/ 5 y 6, Baxar Mercado, La Plata" data-link="https://movete.info/en-vivo/obra/gin-tapeo-tarot/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/6c94d242da881546.webp" alt="Afiche de Gin, tapeo &amp; tarot" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">27 DIC</p>
+        <p class="pill">Ferias y fiestas</p>
+      </div>
+      <h3><a href="/en-vivo/obra/gin-tapeo-tarot/">Gin, tapeo &amp; tarot</a></h3>
+      <p class="event-meta">20:00 hs · Amsterdam Baxar · <span class="event-precio" style="font-weight:600">$15.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+50+e%2F+5+y+6%2C+Baxar+Mercado%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Amsterdam Baxar en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 50 e/ 5 y 6, Baxar Mercado, La Plata</span>
+        </span>
+      </a>
+    </article>
 <article data-fecha="2026-12-27" class="event-card has-media" data-category="musica"
              data-dia="2026-12-27" data-precio="" data-franja="noche"
              data-texto="sali del garaje — festival de cierre calle nueva york musica"
@@ -897,7 +972,7 @@
       <p class="event-meta">21:00 hs · Calle Nueva York</p>
       
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-27" data-precio="pago" data-franja="noche"
              data-texto="darlo trolo buena vista otros"
              data-titulo="Darlo Trolo" data-inicio="2026-12-27T21:00" data-lugar="Buena Vista"
@@ -923,7 +998,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-27" data-precio="gratis" data-franja="noche"
              data-texto="ropa sucia - munecos fin de ano 2026 (calle 11 y 32) calle 11 y 32 otros"
              data-titulo="Ropa Sucia - Muñecos Fin de Año 2026 (Calle 11 y 32)" data-inicio="2026-12-27T21:00" data-lugar="Calle 11 y 32"
@@ -949,7 +1024,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-27" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-27" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-27" data-precio="pago" data-franja="noche"
              data-texto="jorge vazquez – cena show (nueva fecha 27/12) el expreso otros"
              data-titulo="Jorge Vázquez – Cena show (nueva fecha 27/12)" data-inicio="2026-12-27T21:00" data-lugar="El Expreso"
@@ -975,7 +1050,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-28" class="event-card has-media" data-category="a-plasticas"
+<article data-fecha="2026-12-28" hidden class="event-card has-media" data-category="a-plasticas"
              data-dia="2026-12-28" data-precio="" data-franja="tarde"
              data-texto="la plata 1980 - expo pena de las bellas artes artes plasticas"
              data-titulo="La Plata 1980 - Expo" data-inicio="2026-12-28T18:00" data-lugar="Peña de las Bellas Artes"
@@ -1045,7 +1120,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-28" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-28" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-28" data-precio="gratis" data-franja="noche"
              data-texto="ropa sucia - munecos fin de ano 2026 (calle 31 y 40) calle 31 y 40 otros"
              data-titulo="Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)" data-inicio="2026-12-28T20:30" data-lugar="Calle 31 y 40"
@@ -1071,7 +1146,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-28" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-28" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-28" data-precio="pago" data-franja="noche"
              data-texto="caracol a contramano - 20 anos - tercera vuelta pura vida otros"
              data-titulo="Caracol a contramano - 20 años - tercera vuelta" data-inicio="2026-12-28T21:00" data-lugar="Pura Vida"
@@ -1123,7 +1198,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-29" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-29" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-29" data-precio="pago" data-franja="noche"
              data-texto="cata de fin de ano lagg whisky club la plata otros"
              data-titulo="Cata de Fin de Año Lagg" data-inicio="2026-12-29T20:30" data-lugar="Whisky Club La Plata"
@@ -1149,7 +1224,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-29" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-29" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-29" data-precio="gratis" data-franja="noche"
              data-texto="los autenticos inoxidables en mune del tanque mune del tanque otros"
              data-titulo="Los Auténticos Inoxidables en Muñe del Tanque" data-inicio="2026-12-29T23:00" data-lugar="Muñe del Tanque"
@@ -1201,32 +1276,6 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-30" class="event-card has-media" data-category="ferias"
-             data-dia="2026-12-30" data-precio="pago" data-franja="noche"
-             data-texto="miercoles de copas: especial fin de ano bunker refugio de sabores ferias y fiestas"
-             data-titulo="Miércoles de Copas: Especial Fin de Año" data-inicio="2026-12-30T19:00" data-lugar="Búnker Refugio de Sabores"
-             data-direccion="Calle 5 N° 759, entre 47 y 48, La Plata" data-link="https://movete.info/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/">
-      
-      <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/bfdbcadb447a708f.webp" alt="Afiche de Miércoles de Copas: Especial Fin de Año" loading="lazy" decoding="async"
-             onerror="this.style.visibility='hidden'">
-      </div>
-      <div class="event-card-topline">
-        <p class="event-date">30 DIC</p>
-        <p class="pill">Ferias y fiestas</p>
-      </div>
-      <h3><a href="/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/">Miércoles de Copas: Especial Fin de Año</a></h3>
-      <p class="event-meta">19:00 hs · <a href="/en-vivo/sala/bunker-refugio-de-sabores/">Búnker Refugio de Sabores</a> · <span class="event-precio" style="font-weight:600">$12.000</span></p>
-      
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+5+N%C2%B0+759%2C+entre+47+y+48%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Búnker Refugio de Sabores en Google Maps">
-        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
-        <span class="map-copy">
-          <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 5 N° 759, entre 47 y 48, La Plata</span>
-        </span>
-      </a>
-    </article>
 <article data-fecha="2026-12-30" class="event-card has-media" data-category="musica"
              data-dia="2026-12-30" data-precio="" data-under="1" data-franja="noche"
              data-texto="el ultimo todo: kun, el principe del acordeon &amp; nes dj miraflores musica"
@@ -1250,6 +1299,32 @@
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
           <span class="map-address">Calle 8 Nº 1330 (entre 59 y 60), La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-30" hidden class="event-card has-media" data-category="ferias"
+             data-dia="2026-12-30" data-precio="pago" data-franja="noche"
+             data-texto="miercoles de copas: especial fin de ano bunker refugio de sabores ferias y fiestas"
+             data-titulo="Miércoles de Copas: Especial Fin de Año" data-inicio="2026-12-30T19:00" data-lugar="Búnker Refugio de Sabores"
+             data-direccion="Calle 5 N° 759, entre 47 y 48, La Plata" data-link="https://movete.info/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/bfdbcadb447a708f.webp" alt="Afiche de Miércoles de Copas: Especial Fin de Año" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">30 DIC</p>
+        <p class="pill">Ferias y fiestas</p>
+      </div>
+      <h3><a href="/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/">Miércoles de Copas: Especial Fin de Año</a></h3>
+      <p class="event-meta">19:00 hs · <a href="/en-vivo/sala/bunker-refugio-de-sabores/">Búnker Refugio de Sabores</a> · <span class="event-precio" style="font-weight:600">$12.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+5+N%C2%B0+759%2C+entre+47+y+48%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Búnker Refugio de Sabores en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 5 N° 759, entre 47 y 48, La Plata</span>
         </span>
       </a>
     </article>
@@ -1279,29 +1354,29 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-30" class="event-card has-media" data-category="otros"
-             data-dia="2026-12-30" data-precio="pago" data-franja="noche"
-             data-texto="en bajada en la plata pura vida otros"
-             data-titulo="En Bajada en la Plata" data-inicio="2026-12-30T21:00" data-lugar="Pura Vida"
-             data-direccion="Diagonal 78 N° 733 e/ 8 y 61, La Plata" data-link="https://movete.info/en-vivo/obra/en-bajada-en-la-plata/">
+<article data-fecha="2026-12-30" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-30" data-precio="gratis" data-under="1" data-franja="noche"
+             data-texto="hielasangre - tributo a la renga (despedida de ano) teatro rene favaloro musica"
+             data-titulo="Hielasangre - Tributo a La Renga (Despedida de año)" data-inicio="2026-12-30T20:00" data-lugar="Teatro René Favaloro"
+             data-direccion="Calle 67 e/ 116 y 117, La Plata" data-link="https://movete.info/en-vivo/obra/hielasangre-tributo-a-la-renga-despedida-de-ano/">
       
       <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/ea9f12805ad3a8c8.webp" alt="Afiche de En Bajada en la Plata" loading="lazy" decoding="async"
+        <img src="https://movete.info/assets/afiches/f0a89a09d027ba00.webp" alt="Afiche de Hielasangre - Tributo a La Renga (Despedida de año)" loading="lazy" decoding="async"
              onerror="this.style.visibility='hidden'">
       </div>
       <div class="event-card-topline">
         <p class="event-date">30 DIC</p>
-        <p class="pill">Otros</p>
+        <p class="pill">Música</p>
       </div>
-      <h3><a href="/en-vivo/obra/en-bajada-en-la-plata/">En Bajada en la Plata</a></h3>
-      <p class="event-meta">21:00 hs · <a href="/en-vivo/sala/pura-vida/">Pura Vida</a> · <span class="event-precio" style="font-weight:600">$10.000</span></p>
+      <h3><a href="/en-vivo/obra/hielasangre-tributo-a-la-renga-despedida-de-ano/">Hielasangre - Tributo a La Renga (Despedida de año)</a></h3>
+      <p class="event-meta">20:00 hs · <a href="/en-vivo/sala/teatro-rene-favaloro/">Teatro René Favaloro</a> · <span class="event-precio" style="font-weight:600">Gratis</span></p>
       
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Diagonal+78+N%C2%B0+733+e%2F+8+y+61%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Pura Vida en Google Maps">
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+67+e%2F+116+y+117%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Teatro René Favaloro en Google Maps">
         <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Diagonal 78 N° 733 e/ 8 y 61, La Plata</span>
+          <span class="map-address">Calle 67 e/ 116 y 117, La Plata</span>
         </span>
       </a>
     </article>
@@ -1331,7 +1406,33 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-30" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-30" hidden class="event-card has-media" data-category="otros"
+             data-dia="2026-12-30" data-precio="pago" data-franja="noche"
+             data-texto="en bajada en la plata pura vida otros"
+             data-titulo="En Bajada en la Plata" data-inicio="2026-12-30T21:00" data-lugar="Pura Vida"
+             data-direccion="Diagonal 78 N° 733 e/ 8 y 61, La Plata" data-link="https://movete.info/en-vivo/obra/en-bajada-en-la-plata/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/ea9f12805ad3a8c8.webp" alt="Afiche de En Bajada en la Plata" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">30 DIC</p>
+        <p class="pill">Otros</p>
+      </div>
+      <h3><a href="/en-vivo/obra/en-bajada-en-la-plata/">En Bajada en la Plata</a></h3>
+      <p class="event-meta">21:00 hs · <a href="/en-vivo/sala/pura-vida/">Pura Vida</a> · <span class="event-precio" style="font-weight:600">$10.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Diagonal+78+N%C2%B0+733+e%2F+8+y+61%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Pura Vida en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Diagonal 78 N° 733 e/ 8 y 61, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-30" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-30" data-precio="gratis" data-franja="noche"
              data-texto="ropa sucia - munecos fin de ano 2026 (calle 13 y 72) calle 13 y 72 otros"
              data-titulo="Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)" data-inicio="2026-12-30T22:00" data-lugar="Calle 13 y 72"
@@ -1357,7 +1458,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-30" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-30" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-30" data-precio="" data-franja="noche"
              data-texto="ultima del ano en wild hops city bell wild hops city bell otros"
              data-titulo="Última del año en Wild Hops City Bell" data-inicio="2026-12-30T23:00" data-lugar="Wild Hops City Bell"
@@ -1383,7 +1484,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-31" data-precio="" data-franja="noche"
              data-texto="cena de fin de ano a la canasta con la familia ferretera teatro bar cultural la ferreteria ferias y fiestas"
              data-titulo="Cena de fin de año a la canasta con la familia ferretera" data-inicio="2026-12-31T21:00" data-lugar="Teatro Bar Cultural La Ferretería"
@@ -1409,7 +1510,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-31" data-precio="" data-franja="noche"
              data-texto="cena show de ano nuevo: gaston obregon ostaria valtellinese ferias y fiestas"
              data-titulo="Cena Show de Año Nuevo: Gastón Obregón" data-inicio="2026-12-31T21:00" data-lugar="Ostaria Valtellinese"
@@ -1435,7 +1536,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="otros"
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="otros"
              data-dia="2026-12-31" data-precio="pago" data-franja="noche"
              data-texto="cena de fin de ano con show de jorge manarino parrilla don clemente otros"
              data-titulo="Cena de Fin de Año con show de Jorge Manarino" data-inicio="2026-12-31T22:30" data-lugar="Parrilla Don Clemente"
@@ -1487,7 +1588,111 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="picheo 808 - ano nuevo en la plata club san luis musica"
+             data-titulo="Picheo 808 - Año Nuevo en La Plata" data-inicio="2026-12-31T23:59" data-lugar="Club San Luis"
+             data-direccion="Av. 520, La Plata" data-link="https://movete.info/en-vivo/obra/picheo-808-ano-nuevo-en-la-plata/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/c4c227d6ceaf75b4.webp" alt="Afiche de Picheo 808 - Año Nuevo en La Plata" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/picheo-808-ano-nuevo-en-la-plata/">Picheo 808 - Año Nuevo en La Plata</a></h3>
+      <p class="event-meta">23:59 hs · Club San Luis · <span class="event-precio" style="font-weight:600">$20.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+520%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Club San Luis en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Av. 520, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="ano nuevo: jaguar hood x medusa x the fox la plata rugby club musica"
+             data-titulo="Año Nuevo: Jaguar Hood x Medusa x The Fox" data-inicio="2026-12-31T23:59" data-lugar="La Plata Rugby Club"
+             data-direccion="Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata" data-link="https://movete.info/en-vivo/obra/ano-nuevo-jaguar-hood-x-medusa-x-the-fox/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/86e9829e74f37660.webp" alt="Afiche de Año Nuevo: Jaguar Hood x Medusa x The Fox" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/ano-nuevo-jaguar-hood-x-medusa-x-the-fox/">Año Nuevo: Jaguar Hood x Medusa x The Fox</a></h3>
+      <p class="event-meta">23:59 hs · La Plata Rugby Club · <span class="event-precio" style="font-weight:600">$25.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Camino+Parque+Centenario+entre+495+y+496%2C+Manuel+B.+Gonnet%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a La Plata Rugby Club en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="circus ano nuevo 2027: magdalena en chacra el descanso chacra el descanso musica"
+             data-titulo="Circus Año Nuevo 2027: Magdalena en Chacra El Descanso" data-inicio="2026-12-31T23:59" data-lugar="Chacra El Descanso"
+             data-direccion="Calle 167 n.º 2307, Los Hornos, La Plata" data-link="https://movete.info/en-vivo/obra/circus-ano-nuevo-2027-magdalena-en-chacra-el-descanso/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/8222784b15f04ae3.webp" alt="Afiche de Circus Año Nuevo 2027: Magdalena en Chacra El Descanso" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/circus-ano-nuevo-2027-magdalena-en-chacra-el-descanso/">Circus Año Nuevo 2027: Magdalena en Chacra El Descanso</a></h3>
+      <p class="event-meta">23:59 hs · Chacra El Descanso · <span class="event-precio" style="font-weight:600">$30.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+167+n.%C2%BA+2307%2C+Los+Hornos%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Chacra El Descanso en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 167 n.º 2307, Los Hornos, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="new year&#x27;s party brow bar musica"
+             data-titulo="New Year&#x27;s Party" data-inicio="2026-12-31T23:59" data-lugar="Brow bar"
+             data-direccion="Calle 61 N° 861 esq. 12, La Plata" data-link="https://movete.info/en-vivo/obra/new-year-s-party/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/ac76faa350e581e8.webp" alt="Afiche de New Year&#x27;s Party" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/new-year-s-party/">New Year&#x27;s Party</a></h3>
+      <p class="event-meta">23:59 hs · Brow bar · <span class="event-precio" style="font-weight:600">$25.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+61+N%C2%B0+861+esq.+12%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Brow bar en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 61 N° 861 esq. 12, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-31" data-precio="pago" data-franja="noche"
              data-texto="ano nuevo 2027 en hipico music bar (dress code blanco) club hipico la plata ferias y fiestas"
              data-titulo="Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco)" data-inicio="2026-12-31T23:59" data-lugar="Club Hípico La Plata"
@@ -1513,29 +1718,107 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="otros"
-             data-dia="2026-12-31" data-precio="pago" data-franja="noche"
-             data-texto="juebless fin de ano casaca otros"
-             data-titulo="Juebless Fin de Año" data-inicio="2027-01-01T02:00" data-lugar="Casaca"
-             data-direccion="Calle 5 N° 1512, La Plata" data-link="https://movete.info/en-vivo/obra/juebless-fin-de-ano/">
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="claptone | new year&#x27;s eve 2027 vonharv musica"
+             data-titulo="Claptone | New Year&#x27;s Eve 2027" data-inicio="2027-01-01T01:00" data-lugar="Vonharv"
+             data-direccion="Av. 19 e/ 511 y 514, Gonnet, La Plata" data-link="https://movete.info/en-vivo/obra/claptone-new-year-s-eve-2027/">
       
       <div class="event-card-media">
-        <img src="https://movete.info/assets/afiches/d9e446a745aac2e8.webp" alt="Afiche de Juebless Fin de Año" loading="lazy" decoding="async"
+        <img src="https://movete.info/assets/afiches/ad8bc10f6c1121c4.webp" alt="Afiche de Claptone | New Year&#x27;s Eve 2027" loading="lazy" decoding="async"
              onerror="this.style.visibility='hidden'">
       </div>
       <div class="event-card-topline">
         <p class="event-date">31 DIC</p>
-        <p class="pill">Otros</p>
+        <p class="pill">Música</p>
       </div>
-      <h3><a href="/en-vivo/obra/juebless-fin-de-ano/">Juebless Fin de Año</a></h3>
-      <p class="event-meta">Noche del jueves 31, desde las 2 AM · Casaca · <span class="event-precio" style="font-weight:600">$15.750</span></p>
+      <h3><a href="/en-vivo/obra/claptone-new-year-s-eve-2027/">Claptone | New Year&#x27;s Eve 2027</a></h3>
+      <p class="event-meta">Noche del jueves 31, desde la 1 AM · Vonharv · <span class="event-precio" style="font-weight:600">$120.000</span></p>
       
-      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+5+N%C2%B0+1512%2C+La+Plata" target="_blank" rel="noopener"
-         aria-label="Cómo llegar a Casaca en Google Maps">
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+19+e%2F+511+y+514%2C+Gonnet%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Vonharv en Google Maps">
         <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
         <span class="map-copy">
           <span class="map-label">Cómo llegar</span>
-          <span class="map-address">Calle 5 N° 1512, La Plata</span>
+          <span class="map-address">Av. 19 e/ 511 y 514, Gonnet, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="" data-under="1" data-franja="noche"
+             data-texto="ano nuevo en somnus galpon de las artes musica"
+             data-titulo="Año Nuevo en Somnus" data-inicio="2027-01-01T01:00" data-lugar="Galpón de las Artes"
+             data-direccion="Calle 71 e/ 13 y 14, La Plata" data-link="https://movete.info/en-vivo/obra/ano-nuevo-en-somnus/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/07e6605fa8335b43.webp" alt="Afiche de Año Nuevo en Somnus" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/ano-nuevo-en-somnus/">Año Nuevo en Somnus</a></h3>
+      <p class="event-meta">Noche del jueves 31, desde la 1 AM · Galpón de las Artes</p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+71+e%2F+13+y+14%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Galpón de las Artes en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 71 e/ 13 y 14, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="" data-under="1" data-franja="noche"
+             data-texto="ugh! la plata - dj set fin de ano brow bar musica"
+             data-titulo="UGH! La Plata - DJ Set Fin de Año" data-inicio="2027-01-01T01:30" data-lugar="Brow bar"
+             data-direccion="Calle 61 N° 861 esq. 12, La Plata" data-link="https://movete.info/en-vivo/obra/ugh-la-plata-dj-set-fin-de-ano/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/24f76ed933710600.webp" alt="Afiche de UGH! La Plata - DJ Set Fin de Año" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/ugh-la-plata-dj-set-fin-de-ano/">UGH! La Plata - DJ Set Fin de Año</a></h3>
+      <p class="event-meta">Noche del jueves 31, desde la 1:30 AM · Brow bar</p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+61+N%C2%B0+861+esq.+12%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Brow bar en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 61 N° 861 esq. 12, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" class="event-card has-media" data-category="musica"
+             data-dia="2026-12-31" data-precio="pago" data-under="1" data-franja="noche"
+             data-texto="ano nuevo by b1900 en grand hall grand hall musica"
+             data-titulo="Año Nuevo by B1900 en Grand Hall" data-inicio="2027-01-01T01:30" data-lugar="Grand Hall"
+             data-direccion="Av. 13 y calle 47, La Plata" data-link="https://movete.info/en-vivo/obra/ano-nuevo-by-b1900-en-grand-hall/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/8cd766a72f33d5a4.webp" alt="Afiche de Año Nuevo by B1900 en Grand Hall" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Música</p>
+      </div>
+      <h3><a href="/en-vivo/obra/ano-nuevo-by-b1900-en-grand-hall/">Año Nuevo by B1900 en Grand Hall</a></h3>
+      <p class="event-meta">Noche del jueves 31, desde la 1:30 AM · Grand Hall · <span class="event-precio" style="font-weight:600">$30.000</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+13+y+calle+47%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Grand Hall en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Av. 13 y calle 47, La Plata</span>
         </span>
       </a>
     </article>
@@ -1565,7 +1848,33 @@
         </span>
       </a>
     </article>
-<article data-fecha="2026-12-31" class="event-card has-media" data-category="ferias"
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="otros"
+             data-dia="2026-12-31" data-precio="pago" data-franja="noche"
+             data-texto="juebless fin de ano casaca otros"
+             data-titulo="Juebless Fin de Año" data-inicio="2027-01-01T02:00" data-lugar="Casaca"
+             data-direccion="Calle 5 N° 1512, La Plata" data-link="https://movete.info/en-vivo/obra/juebless-fin-de-ano/">
+      
+      <div class="event-card-media">
+        <img src="https://movete.info/assets/afiches/d9e446a745aac2e8.webp" alt="Afiche de Juebless Fin de Año" loading="lazy" decoding="async"
+             onerror="this.style.visibility='hidden'">
+      </div>
+      <div class="event-card-topline">
+        <p class="event-date">31 DIC</p>
+        <p class="pill">Otros</p>
+      </div>
+      <h3><a href="/en-vivo/obra/juebless-fin-de-ano/">Juebless Fin de Año</a></h3>
+      <p class="event-meta">Noche del jueves 31, desde las 2 AM · Casaca · <span class="event-precio" style="font-weight:600">$15.750</span></p>
+      
+      <a class="map-link event-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+5+N%C2%B0+1512%2C+La+Plata" target="_blank" rel="noopener"
+         aria-label="Cómo llegar a Casaca en Google Maps">
+        <img class="map-icon" src="/assets/icons/google-maps.svg" alt="">
+        <span class="map-copy">
+          <span class="map-label">Cómo llegar</span>
+          <span class="map-address">Calle 5 N° 1512, La Plata</span>
+        </span>
+      </a>
+    </article>
+<article data-fecha="2026-12-31" hidden class="event-card has-media" data-category="ferias"
              data-dia="2026-12-31" data-precio="pago" data-franja="noche"
              data-texto="ano nuevo remix - club rmx hipodromo de la plata ferias y fiestas"
              data-titulo="Año Nuevo Remix - Club RMX" data-inicio="2027-01-01T02:00" data-lugar="Hipódromo de La Plata"
@@ -1591,7 +1900,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2027-01-01" class="event-card has-media" data-category="taller"
+<article data-fecha="2027-01-01" hidden class="event-card has-media" data-category="taller"
              data-dia="2027-01-01" data-precio="" data-franja="tarde"
              data-texto="cineclub de verano: taller de analisis y dialogo con el cine meridiano v taller"
              data-titulo="Cineclub de verano: Taller de análisis y diálogo con el cine" data-inicio="2027-01-01T16:00" data-lugar="Meridiano V"
@@ -1617,7 +1926,7 @@
         </span>
       </a>
     </article>
-<article data-fecha="2027-01-02" class="event-card has-media" data-category="otros"
+<article data-fecha="2027-01-02" hidden class="event-card has-media" data-category="otros"
              data-dia="2027-01-02" data-precio="" data-franja="noche"
              data-texto="apertura costanera salsera y bachatera costanera de punta lara otros"
              data-titulo="Apertura Costanera Salsera y Bachatera" data-inicio="2027-01-02T19:30" data-lugar="Costanera de Punta Lara"
@@ -1724,6 +2033,7 @@
 <!-- /PORTADA:SEMANA -->
       </div>
       <p class="mv-empty" id="mv-empty" hidden>Nada para esa combinación en lo destacado. <button type="button" class="mv-limpiar" data-mv-limpiar>Limpiar filtros</button> o <a href="/en-vivo/" data-mv-todo>buscalo en toda la agenda →</a></p>
+      <p class="mv-ademas" data-mv-ademas hidden><span></span> <button type="button" class="mv-limpiar">Ver</button></p>
       <p class="mv-more"><a class="button small" href="/en-vivo/">Ver toda la agenda en vivo</a> <a class="button small" href="/cine/">Cartelera de cine</a></p>
     </section>
 
@@ -1954,7 +2264,11 @@
       var hay = {};
       cards.forEach(function (c) { hay[c.dataset.category] = true; });
       // Teatro, Musica, Stand up e Infantil quedan siempre; el resto, solo si
-      // hay algo de ese rubro en la grilla.
+      // hay algo de ese rubro en la grilla. Lo que no es escena (ferias,
+      // fiestas, talleres, muestras...) va junto en "Ferias y otros".
+      var escena = { teatro: 1, musica: 1, 'stand-up': 1, humor: 1, impro: 1, danza: 1, infantil: 1, charlas: 1 };
+      var esEscena = function (c) { return !!escena[c.dataset.category]; };
+      hay.mas = cards.some(function (c) { return !esEscena(c); });
       var fijos = { todas: 1, teatro: 1, musica: 1, 'stand-up': 1, infantil: 1 };
       chipsRubro.forEach(function (b) { if (!fijos[b.dataset.rubro] && !hay[b.dataset.rubro]) b.hidden = true; });
       chipsRubro = chipsRubro.filter(function (b) { return !b.hidden; });
@@ -1967,7 +2281,21 @@
         if (cuando === 'finde') return f >= findeIni && f <= findeFin;
         return true;
       };
-      var okRubro = function (c) { return rubro === 'todas' || c.dataset.category === rubro; };
+      // Sin rubro elegido se ve solo la escena; buscando por texto, todo.
+      var okRubro = function (c, buscando) {
+        if (rubro === 'todas') return buscando || esEscena(c);
+        return rubro === 'mas' ? !esEscena(c) : c.dataset.category === rubro;
+      };
+      // Los 12 de entrada: hasta 6 lugares para lo que no es música, que si no
+      // llena todo por cantidad. Se muestran igual en orden de fecha y hora.
+      var deEntrada = (function () {
+        var ver = cards.filter(esEscena);
+        var otras = ver.filter(function (c) { return c.dataset.category !== 'musica'; });
+        var musica = ver.filter(function (c) { return c.dataset.category === 'musica'; });
+        var n = Math.max(6, 12 - musica.length);
+        return otras.slice(0, n).concat(musica).slice(0, 12);
+      })();
+      var ademas = document.querySelector('[data-mv-ademas]');
       // Buscador de la portada: filtra lo destacado al escribir (respetando
       // cuándo y qué) y, con Enter, lleva a /en-vivo/?q= (toda la agenda).
       var form = document.querySelector('[data-home-buscador]');
@@ -1990,14 +2318,19 @@
       };
       var aplicar = function () {
         var palabras = sinAcentos(q).split(/\s+/).filter(Boolean);
-        var n = 0, mostrados = 0;
+        var n = 0, aparte = 0;
         var libre = cuando === 'todo' && rubro === 'todas' && !palabras.length;
         cards.forEach(function (c) {
           var texto = sinAcentos((c.dataset.texto || '') + ' ' + (c.dataset.titulo || ''));
-          var s = okCuando(c) && okRubro(c) && palabras.every(function (p) { return texto.indexOf(p) !== -1; });
+          var s = okCuando(c) && okRubro(c, palabras.length > 0) && palabras.every(function (p) { return texto.indexOf(p) !== -1; });
           if (s) n++;
-          c.hidden = !s || (libre && ++mostrados > 12);
+          if (okCuando(c) && !esEscena(c)) aparte++;
+          c.hidden = !s || (libre && deEntrada.indexOf(c) === -1);
         });
+        if (ademas) {
+          ademas.hidden = rubro !== 'todas' || palabras.length > 0 || !aparte;
+          ademas.firstElementChild.textContent = 'También hay ferias, fiestas, talleres y muestras (' + aparte + ').';
+        }
         marcar(chipsCuando, 'cuando', cuando);
         marcar(chipsRubro, 'rubro', rubro);
         document.getElementById('mv-empty').hidden = n > 0;
@@ -2034,6 +2367,10 @@
       });
       chipsRubro.forEach(function (b) {
         b.addEventListener('click', function () { rubro = b.dataset.rubro; aplicar(); });
+      });
+      if (ademas) ademas.querySelector('button').addEventListener('click', function () {
+        rubro = 'mas'; aplicar();
+        document.getElementById('salidas').scrollIntoView({ block: 'start' });
       });
       if (input) {
         var espera;
