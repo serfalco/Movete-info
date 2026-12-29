@@ -1,24 +1,21 @@
 [
   {
-    "precio": 22000,
+    "precio": 15000,
     "moneda": "ARS",
     "disponibilidad": "disponible",
     "elenco": [
-      "Martín Alvarez",
-      "Ivana Barcelona",
-      "Alana Bilbao",
-      "Cecilia Bucolo",
-      "Sabrina Lauría",
-      "Damián Papasodaro"
+      "Orly Bonifacio",
+      "cesar cordoba",
+      "Ayelen Sosa"
     ],
-    "sinopsis": "La obra presenta cuatro cuentos clásicos de Poe (Corazón delator/ Gato negro/ Berenice/ La máscara de la muerte roja), desde una perspectiva feminista. No es solo una obra de teatro. Es una experiencia de vida",
-    "titulo": "Empoederadas",
-    "fecha": "2026-12-26 21:30:00",
+    "sinopsis": "TIEMPO DE LECCIÓN habla de aquello que todos creemos saber hasta que la vida nos obliga a enfrentarlo. Habla del joven que quiere ser elegido. Del hombre maduro que teme su soledad. De una mujer que no quiere pertenecerle a nadie.",
+    "titulo": "Tiempo de lección",
+    "fecha": "2027-01-09 21:00:00",
     "lugar": "Escenario 40",
     "direccion": "Calle 40 Nº 1180, La Plata",
     "categoria": "teatro",
-    "url": "https://teatrocerca.com.ar/obra/empoederadas/funcion/la-plata/escenario-40/26-diciembre-2026",
+    "url": "https://teatrocerca.com.ar/obra/tiempo-de-leccion/funcion/la-plata/escenario-40/9-enero-2027",
     "fuente": "teatrocerca",
-    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20260908001652-c437c833.webp"
+    "imagen": "https://teatrocerca.com.ar/uploads/posters/poster-20261229034326-4d109f9d.webp"
   }
 ]

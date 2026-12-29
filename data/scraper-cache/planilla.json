@@ -1,25 +1,5 @@
 [
   {
-    "titulo": "Salí del Garaje — Festival de cierre",
-    "fecha": "2026-12-27 21:00:00",
-    "lugar": "Calle Nueva York",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://elmundodeberisso.com.ar/2026/10/18/sali-del-gararje-se-viene-la-segunda/",
-    "fuente": "planilla",
-    "imagen": "https://elmundodeberisso.com.ar/wp-content/uploads/2026/10/sali_del_garaje_2.webp"
-  },
-  {
-    "titulo": "La Isla - Show de Alumnas 2026",
-    "fecha": "2026-12-27 20:30:00",
-    "lugar": "Doble-T",
-    "direccion": "Calle 23 565, entre 43 y 44",
-    "categoria": "musica",
-    "url": "https://teatrina.com/obras/la-isla-show-de-alumnas-2026",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "En Bajada",
     "fecha": "2026-12-30 21:00:00",
     "lugar": "Pura Vida Bar",
@@ -96,6 +76,36 @@
     "direccion": "Calle 56 N° 685 entre 8 y 9",
     "categoria": "musica",
     "url": "https://www.passline.com/eventos/kat-riggins-her-blues-revival-en-espacio-live",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Charly por Cinema Verité",
+    "fecha": "2027-02-12 20:30:00",
+    "lugar": "Espacio Live",
+    "direccion": "Calle 56 N° 685 entre 8 y 9",
+    "categoria": "musica",
+    "url": "https://seruporcinema.com.ar/shows/la-plata/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "999 presenta FTF: Milena Adamis, Hello Katy, Valentina Spirito y Dist",
+    "fecha": "2027-02-27 23:55:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "Calle 3 y 526",
+    "categoria": "musica",
+    "url": "https://getdogma.app/web/event/eEu8ToOL5cb9",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Sociedad Platense de Stand Up",
+    "fecha": "2027-01-08 21:30:00",
+    "lugar": "Tres Empanadas Comedia",
+    "direccion": "Calle 43 N° 1349, esquina 22",
+    "categoria": "stand-up",
+    "url": "https://tresempanadas.com.ar/reservas/2027-01-08-sociedad-platense-de-stand-up/",
     "fuente": "planilla",
     "imagen": ""
   }

@@ -1,43 +1,13 @@
 [
   {
-    "titulo": "La Plata 1980 - Expo",
-    "fecha": "2026-12-28 18:00:00",
-    "lugar": "La Peña de las Bellas Artes",
+    "titulo": "Plataforma La Bienal",
+    "fecha": "2026-12-29 12:00:00",
+    "lugar": "Pasaje Dardo Rocha",
     "direccion": "",
     "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/la-plata-1980-expo-en-la-pena-de-las-bellas-artes-20261226120041",
+    "url": "https://agendalaplata.ar/evento/plataforma-la-bienal-en-pasaje-dardo-rocha-20261228110335",
     "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226120042.jpg"
-  },
-  {
-    "titulo": "El barrio está de festejo",
-    "fecha": "2026-12-28 19:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
-  },
-  {
-    "titulo": "Último club",
-    "fecha": "2026-12-28 20:00:00",
-    "lugar": "Esquina América",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/ultimo-club-en-esquina-america-20261227111413",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261227111414.jpg"
-  },
-  {
-    "titulo": "Caracol a contramano",
-    "fecha": "2026-12-28 21:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/caracol-a-contramano-en-pura-vida-20261227113619",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261227113620.jpg"
+    "imagen": "https://agendalaplata.ar/_fotos/20261228110336.jpg"
   },
   {
     "titulo": "La Plata 1980 - Expo",
@@ -60,6 +30,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
   },
   {
+    "titulo": "Bärfuss Bar de Fábrica — Cerveza & Street Food",
+    "fecha": "2026-12-29 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/barfuss-bar-de-fabrica-cerveza-street-food-en-barfuss-20261228111015",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261228111016.jpg"
+  },
+  {
     "titulo": "Sueño Stereo - Tributo a Soda Stereo",
     "fecha": "2026-12-29 22:00:00",
     "lugar": "La Plata",
@@ -68,6 +48,16 @@
     "url": "https://agendalaplata.ar/evento/sueno-stereo-tributo-a-soda-stereo-en-mune-del-tanque-20261227120124",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261227120125.jpg"
+  },
+  {
+    "titulo": "Plataforma La Bienal",
+    "fecha": "2026-12-30 12:00:00",
+    "lugar": "Pasaje Dardo Rocha",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/plataforma-la-bienal-en-pasaje-dardo-rocha-20261228110335",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261228110336.jpg"
   },
   {
     "titulo": "Acrobacia en pareja",
@@ -100,6 +90,16 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
   },
   {
+    "titulo": "Bärfuss Bar de Fábrica — Cerveza & Street Food",
+    "fecha": "2026-12-30 19:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "ferias",
+    "url": "https://agendalaplata.ar/evento/barfuss-bar-de-fabrica-cerveza-street-food-en-barfuss-20261228111015",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261228111016.jpg"
+  },
+  {
     "titulo": "Hiela Sangre",
     "fecha": "2026-12-30 20:00:00",
     "lugar": "Teatro René Favaloro",
@@ -118,6 +118,26 @@
     "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
+  },
+  {
+    "titulo": "Ropa Sucia - Muñecos Fin de Año 2026",
+    "fecha": "2026-12-30 22:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/ropa-sucia-munecos-fin-de-ano-2026-en-13-y-72-20261228111741",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261228111742.jpg"
+  },
+  {
+    "titulo": "Plataforma La Bienal",
+    "fecha": "2026-12-31 12:00:00",
+    "lugar": "Pasaje Dardo Rocha",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/plataforma-la-bienal-en-pasaje-dardo-rocha-20261228110335",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261228110336.jpg"
   },
   {
     "titulo": "Cena de fin de año a la canasta con la familia ferretera",
@@ -272,6 +292,16 @@
   {
     "titulo": "La Plata baila tango - Festival y campeonato",
     "fecha": "2027-03-26 16:00:00",
+    "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://agendalaplata.ar/evento/la-plata-baila-tango-festival-y-campeonato-casa-del-tango-y-biblioteca-popular-carlos-gardel-20260707193209",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20260707193210.jpg"
+  },
+  {
+    "titulo": "La Plata baila tango - Festival y campeonato",
+    "fecha": "2027-03-27 16:00:00",
     "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
     "direccion": "",
     "categoria": "danza",

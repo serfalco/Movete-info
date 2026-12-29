@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T21:49:09",
+  "generado": "2026-12-29T04:09:26",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -11,9 +11,15 @@
   ],
   "correcciones_de_rubro": [
     {
-      "titulo": "Caracol a contramano - 20 años - tercera vuelta",
-      "lugar": "Pura Vida",
+      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026",
+      "lugar": "La Plata",
       "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Los Amados Bailables Festejan Carnaval",
+      "lugar": "Casa Metro",
+      "antes": "ferias",
       "ahora": "musica"
     },
     {
@@ -23,8 +29,20 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)",
-      "lugar": "Calle 31 y 40",
+      "titulo": "Guasones - Presentación oficial de Exilio",
+      "lugar": "Hipódromo de La Plata",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "No te va a gustar",
+      "lugar": "Hipódromo de La Plata",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
+      "lugar": "Espacio Live La Plata",
       "antes": "musica",
       "ahora": "musica"
     },
@@ -100,15 +118,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Última del año en Wild Hops City Bell",
-      "lugar": "Wild Hops City Bell",
+      "titulo": "Nocturna de los Muñecos + Birrenbrindis",
+      "lugar": "Plaza Moreno",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Cena de Fin de Año con show de Jorge Manarino",
-      "lugar": "Parrilla Don Clemente",
+      "titulo": "Última del año en Wild Hops City Bell",
+      "lugar": "Wild Hops City Bell",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -130,6 +148,13 @@
     {
       "titulo": "Apertura Costanera Salsera y Bachatera",
       "lugar": "Costanera de Punta Lara",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Café y Tarot - Café con Desconocidos",
+      "lugar": "Nucha",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -184,6 +209,20 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Café con Desconocidos – La Plata",
+      "lugar": "Nucha",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Escenas Breves - Laboratorio de escritura y creación teatral",
+      "lugar": "Teatro Abierto",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "PokefanFest La Plata 2027",
       "lugar": "Club Ateneo Popular - La unión Bar",
       "fuente": "quehay",
@@ -191,8 +230,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
-      "lugar": "Espacio Live",
+      "titulo": "Carnaval de la Región 2027",
+      "lugar": "Corsódromo de Ensenada",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -226,5 +265,20 @@
       "el_titulo_sugiere": ""
     }
   ],
-  "ferias_descartadas": []
+  "ferias_descartadas": [
+    {
+      "titulo": "Nocturnas de Cicloturismo La Plata",
+      "lugar": "Plaza Moreno",
+      "fecha": "2027-01-07 20:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/nocturnas-de-cicloturismo-la-plata-2026-12-31"
+    },
+    {
+      "titulo": "Mercury Fest Matiné: Summer Fest",
+      "lugar": "Grand Hall",
+      "fecha": "2027-01-08 20:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08"
+    }
+  ]
 }

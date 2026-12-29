@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
+    "fecha": "2027-02-13 21:00:00",
+    "lugar": "Espacio Live La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://www.passline.com/eventos/martin-babenco-presenta-queen-y-elton-john-especial-san-valentin",
+    "fuente": "passline",
+    "imagen": "https://www.passline.com/imagenes/eventos/martin-babenco-presenta-queen-y-elton-john-especial-san-valentin-590460-rec.jpg"
+  },
+  {
+    "titulo": "Kat Riggins & her Blues Revival, en Espacio Live",
+    "fecha": "2027-02-14 21:00:00",
+    "lugar": "Espacio Live La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://www.passline.com/eventos/kat-riggins-her-blues-revival-en-espacio-live",
+    "fuente": "passline",
+    "imagen": "https://www.passline.com/imagenes/eventos/kat-riggins-her-blues-revival-en-espacio-live-590457-rec.jpg"
+  },
+  {
     "titulo": "Essencia Brasil en vivo - Homenaje a Djavan",
     "fecha": "2027-02-19 21:00:00",
     "lugar": "Espacio Live La Plata",
@@ -18,5 +38,15 @@
     "url": "https://www.passline.com/eventos/dario-jalfin-el-dr-musica-canciones-por-dentro-charly",
     "fuente": "passline",
     "imagen": "https://www.passline.com/imagenes/eventos/dario-jalfin-el-dr-musica-canciones-por-dentro-charly-588209-rec.jpg"
+  },
+  {
+    "titulo": "Ella es tan cargosa",
+    "fecha": "2027-05-08 20:00:00",
+    "lugar": "Casa Suiza",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://www.passline.com/eventos/ella-es-tan-cargosa-590929",
+    "fuente": "passline",
+    "imagen": "https://www.passline.com/imagenes/eventos/ella-es-tan-cargosa-590929-rec.jpg"
   }
 ]

@@ -1,37 +1,25 @@
 [
   {
-    "sinopsis": "Despedida de año de El Club de la Timba en formato extendido hasta las 4 AM. 20 hs: Club de la Timba (pasos esenciales de baile y rueda). 21 hs: Banda en vivo Manu Caminos y Latin B.A. 22 a 4 hs: After Club con DJ Cani (salsa y timba…",
-    "titulo": "El Club de la Timba - Despedida de Año",
-    "fecha": "2026-12-28 20:00:00",
-    "lugar": "Esquina América",
-    "direccion": "Calle 18 y 71 N° 1152, Meridiano V, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/el-club-de-la-timba-despedida-de-ano-2026-12-28",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-7f3b5922d82cac76cac2/1080.webp"
-  },
-  {
-    "sinopsis": "Ropa Sucia (tributo a Patricio Rey y sus Redonditos de Ricota) se presenta en los tradicionales muñecos de fin de año en La Plata. Entrada libre y gratuita.",
-    "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 31 y 40)",
-    "fecha": "2026-12-28 20:30:00",
-    "lugar": "Calle 31 y 40",
-    "direccion": "Calle 31 y 40, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ropa-sucia-munecos-fin-de-ano-2026-calle-31-y-40-2026-12-28",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-5846bc06a75c56d95249/1080.webp"
-  },
-  {
-    "precio": 18000,
-    "moneda": "ARS",
-    "titulo": "Caracol a contramano - 20 años - tercera vuelta",
-    "fecha": "2026-12-28 21:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "sinopsis": "Recorrido por las muestras e instalaciones de Plataforma, la Bienal de Arte de La Plata, en el Centro Municipal de las Artes (Pasaje Dardo Rocha). De lunes a domingo de 12 a 19 h, con entrada libre y gratuita.",
+    "titulo": "Plataforma La Bienal",
+    "fecha": "2026-12-29 12:00:00",
+    "lugar": "Pasaje Dardo Rocha",
+    "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata",
     "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/caracol-a-contramano-20-anos-tercera-vuelta-2026-12-28",
+    "url": "https://www.quehaylp.com/evento/plataforma-la-bienal-2026-12-29",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-64bb99afc3d0114988e3/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-bed03a195f61f676c2c9/1080.webp"
+  },
+  {
+    "sinopsis": "Feria de fin de año de ropa vintage con nuevos ingresos en SS Vintage. Martes 29 y miércoles 30 de diciembre de 15:30 a 19:30 hs, y jueves 31 de diciembre de 12:00 a 16:00 hs.",
+    "titulo": "Feria de Fin de Año en SS Vintage",
+    "fecha": "2026-12-29 15:30:00",
+    "lugar": "SS Vintage",
+    "direccion": "Diagonal 73 e/ 4 y 5 N° 955, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-de-fin-de-ano-en-ss-vintage-2026-12-29",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-9bddd9015bc1978526d1/1080.webp"
   },
   {
     "titulo": "Tingo Kermesse - 5° Aniversario",
@@ -42,6 +30,17 @@
     "url": "https://www.quehaylp.com/evento/tingo-kermesse-5-aniversario-2026-12-29",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-1c80ddfc88ecbfaec302/1080.webp"
+  },
+  {
+    "sinopsis": "De Rumba en vivo en MDT (Muñe del Tanque) despidiendo el año y presentando su último lanzamiento \"Tu Me Pones\".",
+    "titulo": "De Rumba en vivo en MDT",
+    "fecha": "2026-12-29 19:00:00",
+    "lugar": "Muñe del Tanque",
+    "direccion": "Calle 31 y 40, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/de-rumba-en-vivo-en-mdt-2026-12-29",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-341c78b7e4f121570716/1080.webp"
   },
   {
     "precio": 70000,
@@ -56,6 +55,17 @@
     "imagen": "https://img.quehaylp.com/f/import-eabf5ba6737ad93e3cba/1080.webp"
   },
   {
+    "sinopsis": "Sueño Stereo (@suenostereotributoasoda) cierra el año con una noche a puro Soda Stereo en Muñe del Tanque. Entrada libre y gratuita, apto para todo público.",
+    "titulo": "Sueño Stereo, tributo a Soda",
+    "fecha": "2026-12-29 22:00:00",
+    "lugar": "Muñe del Tanque",
+    "direccion": "Calle 31 y 40, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/sueno-stereo-tributo-a-soda-2026-12-29",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-56021c64333c1380d32e/1080.webp"
+  },
+  {
     "sinopsis": "Show en vivo de Los Auténticos Inoxidables (tributo a Los Auténticos Decadentes) para despedir el 2026. Entrada libre y gratuita para toda la familia.",
     "titulo": "Los Auténticos Inoxidables en Muñe del Tanque",
     "fecha": "2026-12-29 23:00:00",
@@ -65,6 +75,17 @@
     "url": "https://www.quehaylp.com/evento/los-autenticos-inoxidables-en-mune-del-tanque-2026-12-29",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-c1a7b83949f771a7d454/1080.webp"
+  },
+  {
+    "sinopsis": "La propuesta está dirigida a jóvenes y adultos y no requiere experiencia previa (tampoco hace falta venir con pareja fija).",
+    "titulo": "Acrobacia en pareja",
+    "fecha": "2026-12-30 14:30:00",
+    "lugar": "Barrio Meridiano V",
+    "direccion": "Calle 17 y 71, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/acrobacia-en-pareja-2026-12-30",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-f61dda0b4ed5cff080b9/1080.webp"
   },
   {
     "sinopsis": "Gran Lady (tributo a Los Redondos con voz femenina) cierra el año junto al mega muñeco en homenaje al Indio del proyecto \"Mi Único Héroe En Este Lío\" de Tiempo de Estar.",
@@ -122,6 +143,17 @@
     "imagen": "https://img.quehaylp.com/f/import-c208e6ae195b024c16e2/1080.webp"
   },
   {
+    "sinopsis": "Bicicleteada nocturna por los muñecos de fin de año en La Plata y tercer tiempo de birrenbrindis, organizada por La Plata Pedalea. Apta todo el mundo. Requisitos: bici en condiciones, casco, cámara y luces.",
+    "titulo": "Nocturna de los Muñecos + Birrenbrindis",
+    "fecha": "2026-12-30 20:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "Calle 12 y 51, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/nocturna-de-los-munecos-birrenbrindis-2026-12-30",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d6a36130da1a93d9efea/1080.webp"
+  },
+  {
     "precio": 10000,
     "moneda": "ARS",
     "sinopsis": "Show en Pura Vida Bar. Entradas por Alpogo.",
@@ -146,6 +178,17 @@
     "imagen": "https://img.quehaylp.com/f/ev-afc7d96afdcbd725fc8a/1080.webp"
   },
   {
+    "sinopsis": "Última noche de música en vivo del año junto a Lorenzo Aramburú presentando \"La auténtica rockola\", música de todos los tiempos. Se abona derecho a espectáculo. Reservas por WhatsApp al 221-576-1288.",
+    "titulo": "Lorenzo Aramburú: La auténtica rockola",
+    "fecha": "2026-12-30 21:30:00",
+    "lugar": "Entre Pueblos City Bell",
+    "direccion": "Calle 13c #372 e/ 473 y 472, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/lorenzo-aramburu-la-autentica-rockola-2026-12-30",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7676de77d7f3870b778e/1080.webp"
+  },
+  {
     "sinopsis": "Ropa Sucia (tributo a Patricio Rey y sus Redonditos de Ricota) se presenta en los tradicionales muñecos de fin de año en La Plata. Entrada libre y gratuita.",
     "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)",
     "fecha": "2026-12-30 22:00:00",
@@ -155,6 +198,17 @@
     "url": "https://www.quehaylp.com/evento/ropa-sucia-munecos-fin-de-ano-2026-calle-13-y-72-2026-12-30",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-5846bc06a75c56d95249/1080.webp"
+  },
+  {
+    "sinopsis": "Mr. Moon despide el año en vivo en Nash. Musicaliza Mauro DJ (@mauro.m.dj). Reservas por WhatsApp al 221 20014 32.",
+    "titulo": "Mr. Moon en vivo - Despedida de año",
+    "fecha": "2026-12-30 22:00:00",
+    "lugar": "Nash",
+    "direccion": "Avenida 7 esquina 43, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/mr-moon-en-vivo-despedida-de-ano-2026-12-30",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-ff5565853ec283c02639/1080.webp"
   },
   {
     "sinopsis": "Evento en Wild Hops City Bell. Entradas por Venti.",
@@ -168,6 +222,41 @@
     "imagen": "https://img.quehaylp.com/f/import-75b8257332bb1fea96f0/1080.webp"
   },
   {
+    "sinopsis": "Cena Show de Año Nuevo en Ostaria Valtellinese con la presentación en vivo de Gastón Obregón. Incluye menú de 4 pasos, mesa navideña, mesa dulce y bebida libre toda la noche. Reservas por WhatsApp al (221) 536 5695.",
+    "titulo": "Cena Show de Año Nuevo: Gastón Obregón",
+    "fecha": "2026-12-31 21:00:00",
+    "lugar": "Ostaria Valtellinese",
+    "direccion": "Calle 47 Nº 987 e/ 14 y 15, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/cena-show-de-ano-nuevo-gaston-obregon-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c674fa8609451196f9b9/1080.webp"
+  },
+  {
+    "precio": 150000,
+    "moneda": "ARS",
+    "titulo": "Cena de Año Nuevo en Coronillo (City Bell)",
+    "fecha": "2026-12-31 21:00:00",
+    "lugar": "Coronillo",
+    "direccion": "Calle 146 y Arroyo Carnaval, City Bell, La Plata",
+    "categoria": "infantil",
+    "url": "https://www.quehaylp.com/evento/cena-de-ano-nuevo-en-coronillo-city-bell-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/31c62e60-e9c8-4b1f-9ed1-b9f914bab96c/1080.webp"
+  },
+  {
+    "precio": 160000,
+    "moneda": "ARS",
+    "titulo": "Cena de Año Nuevo en DQ (Don Quijote) - Plaza Paso",
+    "fecha": "2026-12-31 21:00:00",
+    "lugar": "Don Quijote (DQ)",
+    "direccion": "Plaza Paso 146, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/cena-de-ano-nuevo-en-dq-don-quijote-plaza-paso-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/18b1e44d-caf7-4994-9a73-7dab0f734215/1080.webp"
+  },
+  {
     "sinopsis": "¡¡HOLA !!! ¡ Te proponemos estar juntos para recibir el 2026 ! ¡Están todos invitados ! Quienes no tengan con quien pasarla o no sepan dónde ponerse o simplemente que quieran empezar el año con nosotros. ¡VENITE CON TU FAMILIA , TUS AMIGOS!",
     "titulo": "Cena de fin de año a la canasta con la familia ferretera",
     "fecha": "2026-12-31 21:00:00",
@@ -179,15 +268,16 @@
     "imagen": "https://img.quehaylp.com/f/ev-ac155599a26b6b3f2fad/1080.webp"
   },
   {
-    "sinopsis": "Cena Show de Año Nuevo en Ostaria Valtellinese con la presentación en vivo de Gastón Obregón. Incluye menú de 4 pasos, mesa navideña, mesa dulce y bebida libre toda la noche. Reservas por WhatsApp al (221) 536 5695.",
-    "titulo": "Cena Show de Año Nuevo: Gastón Obregón",
+    "precio": 160000,
+    "moneda": "ARS",
+    "titulo": "Cena de Año Nuevo en DQ (Don Quijote) - City Bell",
     "fecha": "2026-12-31 21:00:00",
-    "lugar": "Ostaria Valtellinese",
-    "direccion": "Calle 47 Nº 987 e/ 14 y 15, La Plata, La Plata",
+    "lugar": "Don Quijote City Bell (DQ)",
+    "direccion": "Diagonal Jorge Bell 375, City Bell, La Plata",
     "categoria": "ferias",
-    "url": "https://www.quehaylp.com/evento/cena-show-de-ano-nuevo-gaston-obregon-2026-12-31",
+    "url": "https://www.quehaylp.com/evento/cena-de-ano-nuevo-en-dq-don-quijote-city-bell-2026-12-31",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-c674fa8609451196f9b9/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/ef6ba407-7f98-4a14-afba-95fbb101b21c/1080.webp"
   },
   {
     "precio": 59000,
@@ -200,6 +290,32 @@
     "url": "https://www.quehaylp.com/evento/cena-de-fin-de-ano-con-show-de-jorge-manarino-2026-12-31",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-816d64c08e0b953121e5/1080.webp"
+  },
+  {
+    "precio": 30000,
+    "moneda": "ARS",
+    "sinopsis": "Celebración de Año Nuevo 2027 de Circus al aire libre en Chacra El Descanso (Calle 167 Nº 2307, Los Hornos, La Plata) encabezada por la DJ y productora internacional Magdalena (Diynamic / Hamburgo).",
+    "titulo": "Circus Año Nuevo 2027: Magdalena en Chacra El Descanso",
+    "fecha": "2026-12-31 23:59:00",
+    "lugar": "Chacra El Descanso",
+    "direccion": "Calle 167 n.º 2307, Los Hornos, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/circus-ano-nuevo-magdalena-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/ev-1c11eae6fcd1ea4ba8e2/1080.webp"
+  },
+  {
+    "precio": 25000,
+    "moneda": "ARS",
+    "sinopsis": "Jaguar Hood, Medusa y The Fox reciben el 2027 juntos en La Plata Rugby Club, a puro cachengue. Para mayores de 18. El QR es válido hasta las 02:30.",
+    "titulo": "Año Nuevo: Jaguar Hood x Medusa x The Fox",
+    "fecha": "2026-12-31 23:59:00",
+    "lugar": "La Plata Rugby Club",
+    "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/ano-nuevo-jaguar-hood-x-medusa-x-the-fox-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-528e7988dfb053baaa6b/1080.webp"
   },
   {
     "precio": 15000,
@@ -228,53 +344,27 @@
     "imagen": "https://img.quehaylp.com/f/import-932215bf-3148-47db-b5a3-66a154bd3d33-68c9ef6a/1080.webp"
   },
   {
-    "precio": 30000,
-    "moneda": "ARS",
-    "sinopsis": "Celebración de Año Nuevo 2027 de Circus al aire libre en Chacra El Descanso (Calle 167 Nº 2307, Los Hornos, La Plata) encabezada por la DJ y productora internacional Magdalena (Diynamic / Hamburgo).",
-    "titulo": "Circus Año Nuevo 2027: Magdalena en Chacra El Descanso",
-    "fecha": "2026-12-31 23:59:00",
-    "lugar": "Chacra El Descanso",
-    "direccion": "Calle 167 n.º 2307, Los Hornos, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/circus-ano-nuevo-magdalena-2026-12-31",
+    "sinopsis": "Fiesta de Año Nuevo 2027 al aire libre organizada por Zafary Producciones, con DJs Santi Mazza, Tomi Barbe y Juano. Evento exclusivo para mayores de 18 años (Sector VIP +21). Venta de tickets presencial en @wallace.berisso (Av.",
+    "titulo": "Año Nuevo 2027 - Zafary Producciones",
+    "fecha": "2027-01-01 00:00:00",
+    "lugar": "Class Eventos",
+    "direccion": "Calle 12 entre 157 y 158, Berisso, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/ano-nuevo-2027-zafary-producciones-2027-01-01",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/ev-1c11eae6fcd1ea4ba8e2/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-b3b635ed9d36e12e42a1/1080.webp"
   },
   {
-    "precio": 25000,
+    "precio": 12000,
     "moneda": "ARS",
-    "titulo": "New Year's Party",
-    "fecha": "2026-12-31 23:59:00",
-    "lugar": "Brow bar",
-    "direccion": "Calle 61 N° 861 esq. 12, La Plata, La Plata",
+    "titulo": "Vibra Prod: Año Nuevo",
+    "fecha": "2027-01-01 00:30:00",
+    "lugar": "Vibra Prod (dirección por Instagram)",
+    "direccion": "Casco urbano, La Plata (dirección por mensaje a @vibraa.prod), La Plata",
     "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/new-year-s-party-2026-12-31",
+    "url": "https://www.quehaylp.com/evento/vibra-prod-ano-nuevo-2027-01-01",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-716519b32a51c15b3636/1080.webp"
-  },
-  {
-    "precio": 25000,
-    "moneda": "ARS",
-    "sinopsis": "Jaguar Hood, Medusa y The Fox reciben el 2027 juntos en La Plata Rugby Club, a puro cachengue. Para mayores de 18. El QR es válido hasta las 02:30.",
-    "titulo": "Año Nuevo: Jaguar Hood x Medusa x The Fox",
-    "fecha": "2026-12-31 23:59:00",
-    "lugar": "La Plata Rugby Club",
-    "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ano-nuevo-jaguar-hood-x-medusa-x-the-fox-2026-12-31",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-528e7988dfb053baaa6b/1080.webp"
-  },
-  {
-    "sinopsis": "Fiesta de Año Nuevo en Somnus con @dist_gomboc, @duz.dj y @as25.k. Segunda tanda de entradas disponible por @revamos_com.",
-    "titulo": "Año Nuevo en Somnus",
-    "fecha": "2027-01-01 01:00:00",
-    "lugar": "Galpón de las Artes",
-    "direccion": "Calle 71 e/ 13 y 14, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ano-nuevo-en-somnus-2027-01-01",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-daf74847f06c14cfc9b1/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/f389c55c-a5c1-4c37-9f95-e032a800ae6c/1080.webp"
   },
   {
     "precio": 120000,
@@ -290,6 +380,43 @@
     "imagen": "https://img.quehaylp.com/f/import-32ced6fc-98bb-44bf-8942-c8775f862df8-d854ef40/1080.webp"
   },
   {
+    "sinopsis": "Fiesta de Año Nuevo en Somnus con @dist_gomboc, @duz.dj y @as25.k. Segunda tanda de entradas disponible por @revamos_com.",
+    "titulo": "Año Nuevo en Somnus",
+    "fecha": "2027-01-01 01:00:00",
+    "lugar": "Galpón de las Artes",
+    "direccion": "Calle 71 e/ 13 y 14, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/ano-nuevo-en-somnus-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-daf74847f06c14cfc9b1/1080.webp"
+  },
+  {
+    "precio": 8000,
+    "moneda": "ARS",
+    "sinopsis": "Fiesta Maldito Año Nuevo en El Basilón La Plata con DJ Diablo Huma. Entradas anticipadas a la venta. Reservas por WhatsApp al 1170022098.",
+    "titulo": "Maldito Año Nuevo - DJ Diablo Huma",
+    "fecha": "2027-01-01 01:30:00",
+    "lugar": "EL BASILON",
+    "direccion": "Calle 8 esq. 57, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/maldito-ano-nuevo-dj-diablo-huma-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-3515cb878e487fec3e41/1080.webp"
+  },
+  {
+    "precio": 25000,
+    "moneda": "ARS",
+    "sinopsis": "Fiesta de Fin de Año de UGH! ft. AKIRA en Brow Bar (Calle 61 esq. 12, La Plata), en la madrugada del viernes 1 de enero, con ingreso desde la 1:30.",
+    "titulo": "UGH! New Year's Party ft. AKIRA",
+    "fecha": "2027-01-01 01:30:00",
+    "lugar": "Brow bar",
+    "direccion": "Calle 61 N° 861 esq. 12, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/new-year-s-party-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-4c151c6769bba697ee8c/1080.webp"
+  },
+  {
     "precio": 30000,
     "moneda": "ARS",
     "sinopsis": "Fiesta de Año Nuevo en Grand Hall, después del brindis, con barra libre y música de Mazbe, Manu Morales y Cache. Desde la 01:30 hasta las 07:00. Para mayores de 18.",
@@ -301,28 +428,6 @@
     "url": "https://www.quehaylp.com/evento/ano-nuevo-by-b1900-en-grand-hall-2027-01-01",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-6c45ba69e17e9bc26958/1080.webp"
-  },
-  {
-    "sinopsis": "Fiesta de Fin de Año UGH! La Plata junto a @ricardogoliaok y @akira.dcc, con DJ set de pop (Taylor Swift, Sabrina Carpenter, Olivia Rodrigo, Chappell Roan, Charli XCX, One Direction, Clásicos de Disney y más). Evento +18.",
-    "titulo": "UGH! La Plata - DJ Set Fin de Año",
-    "fecha": "2027-01-01 01:30:00",
-    "lugar": "Brow bar",
-    "direccion": "Calle 61 N° 861 esq. 12, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ugh-la-plata-dj-set-fin-de-ano-2027-01-01",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-4c151c6769bba697ee8c/1080.webp"
-  },
-  {
-    "sinopsis": "Peach y Kongo reciben el 2027 con Laury Villalba, Tobias GM, Eze Saenz, Moran DJ, Francisco Idili, Simon Balducci, Toto Chiavassa, Agustin Cardozo y Piova. Abre a las 02:00.",
-    "titulo": "Peach x Kongo: Año Nuevo",
-    "fecha": "2027-01-01 02:00:00",
-    "lugar": "Ubicación secreta",
-    "direccion": "Ubicación secreta, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/peach-x-kongo-ano-nuevo-2027-01-01",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-9469ccc4cecac88189b6/1080.webp"
   },
   {
     "precio": 15750,
@@ -350,6 +455,29 @@
     "imagen": "https://img.quehaylp.com/f/import-97d0afba1979b050ae41/1080.webp"
   },
   {
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "Perreito de Año Nuevo",
+    "fecha": "2027-01-01 02:00:00",
+    "lugar": "Guajira Bar",
+    "direccion": "Calle 49 N° 484, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/perreito-de-ano-nuevo-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-0fea2decc76aeeff3e67/1080.webp"
+  },
+  {
+    "sinopsis": "Peach y Kongo reciben el 2027 con Laury Villalba, Tobias GM, Eze Saenz, Moran DJ, Francisco Idili, Simon Balducci, Toto Chiavassa, Agustin Cardozo y Piova. Abre a las 02:00.",
+    "titulo": "Peach x Kongo: Año Nuevo",
+    "fecha": "2027-01-01 02:00:00",
+    "lugar": "Ubicación secreta",
+    "direccion": "Ubicación secreta, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/peach-x-kongo-ano-nuevo-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-9469ccc4cecac88189b6/1080.webp"
+  },
+  {
     "precio": 40000,
     "moneda": "ARS",
     "sinopsis": "INTRA despide el año con tres sets en los que las parejas de DJs comparten cabina. El afiche reúne a Borja con Fani, a Manu Barcelo con Maia Dros y a Come To Me con GG Export. Dana Cozzi acompaña la pista con un set visual.",
@@ -363,6 +491,18 @@
     "imagen": "https://img.quehaylp.com/f/import-fe0e5cc48928b53c24b4/1080.webp"
   },
   {
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "Neon Party: New Year Pool Party 2027",
+    "fecha": "2027-01-01 03:00:00",
+    "lugar": "Neon Party (dirección por Instagram)",
+    "direccion": "Zona barrio Hipódromo, La Plata (dirección por mensaje a @neonparty.lp), La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/neon-party-new-year-pool-party-2027-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/7556c0ed-1c0a-42b5-9a60-a5d3338d769d/1080.webp"
+  },
+  {
     "sinopsis": "Taller de análisis y diálogo con el cine de todos los tiempos (Cineclub de verano - Edición Enero), a cargo de Amancio Daniel Morel (Lic. y Prof. en Artes Audiovisuales, UNLP).",
     "titulo": "Cineclub de verano: Taller de análisis y diálogo con el cine",
     "fecha": "2027-01-01 16:00:00",
@@ -374,11 +514,22 @@
     "imagen": "https://img.quehaylp.com/f/import-b0be6374a98d14faaf6d/1080.webp"
   },
   {
+    "sinopsis": "Festi Pura con las presentaciones en vivo de Franquito y los Ilegales, Álvaro Solo, Argonauta, Anómica y Reicaiga. Entrada gratis.",
+    "titulo": "Festi Pura",
+    "fecha": "2027-01-01 21:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/festi-pura-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-27e0e027d9d628b0e241/1080.webp"
+  },
+  {
     "sinopsis": "Apertura de temporada de la Costanera Salsera y Bachatera organizada por Aldy & Javi – Fuego Latino. Para ir solo/a, en pareja, con amigos/as o en familia; no hace falta saber bailar.",
     "titulo": "Apertura Costanera Salsera y Bachatera",
     "fecha": "2027-01-02 19:30:00",
     "lugar": "Costanera de Punta Lara",
-    "direccion": "Costanera, entre Bolívar y San Martín, La Plata",
+    "direccion": "Parador 2, Av. Almirante Brown 550, Punta Lara, La Plata",
     "categoria": "otros",
     "url": "https://www.quehaylp.com/evento/apertura-costanera-salsera-y-bachatera-2027-01-02",
     "fuente": "quehay",
@@ -418,6 +569,28 @@
     "imagen": "https://img.quehaylp.com/f/import-cdffdabbd8e2c91e98f7/1080.webp"
   },
   {
+    "sinopsis": "Últimos días de la muestra \"Al Unísono\" de Mariano Vilela y Pablo Morgante en MACLA Museo. Cierre: domingo 3 de enero de 2027. Más info en @maclamuseo y @chinomorgante.",
+    "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
+    "fecha": "2027-01-03 00:00:00",
+    "lugar": "MACLA - Museo de Arte Contemporáneo Latinoamericano (Pasaje Dardo Rocha)",
+    "direccion": "Calle 50 entre 6 y 7, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/al-unisono-mariano-vilela-y-pablo-morgante-2027-01-03",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-2bd59218bfc4d3724b74/1080.webp"
+  },
+  {
+    "sinopsis": "Experiencia de café, tarot y conexiones reales para compartir, conocer personas nuevas y disfrutar de una tarde diferente junto a @almacosmica._. No es necesario ir acompañado/a.",
+    "titulo": "Café y Tarot - Café con Desconocidos",
+    "fecha": "2027-01-03 17:00:00",
+    "lugar": "Nucha",
+    "direccion": "Calle 5 entre 54 y 55, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/cafe-y-tarot-cafe-con-desconocidos-2027-01-03",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-585cc9bc1af151c80e1f/1080.webp"
+  },
+  {
     "sinopsis": "Clases de Salsa desde cero (lineal / mambo On1) en Aldy & Javi – Fuego Latino. Sin experiencia, sin pareja y sin necesidad de saber bailar. Primera clase sin cargo.",
     "titulo": "Salsa desde cero - Fuego Latino",
     "fecha": "2027-01-04 20:00:00",
@@ -427,6 +600,28 @@
     "url": "https://www.quehaylp.com/evento/salsa-desde-cero-fuego-latino-2027-01-01",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-1ecedbf8196d79979e5b/1080.webp"
+  },
+  {
+    "sinopsis": "Taller de verano de percusión y ritmo con señas (nivel inicial). No se necesita experiencia ni instrumento. Cupo limitado hasta agotar límite de tambores. Consultas e inscripciones por mensaje privado a @percusionista_taller_ensamble.",
+    "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
+    "fecha": "2027-01-05 18:00:00",
+    "lugar": "El Conventillo Centro Cultural",
+    "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/taller-de-percusion-y-ritmo-con-senas-nivel-inicial-2027-01-05",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c32a1e78750673e013b0/1080.webp"
+  },
+  {
+    "sinopsis": "Festejo de Reyes en Berisso con juegos, música en vivo con Celina, cosas dulces, sorteos y muchas sorpresas. Organiza F.A.O.S (Frente de Agrupaciones y Organizaciones Sociales) y Movimiento Popular La Dignidad.",
+    "titulo": "Vení a festejar Reyes",
+    "fecha": "2027-01-05 18:00:00",
+    "lugar": "Calle 14 e/ 155 y 156",
+    "direccion": "Calle 14 e/ 155 y 156, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/veni-a-festejar-reyes-2027-01-05",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-8e214dcf2d18ba2b6caa/1080.webp"
   },
   {
     "sinopsis": "Clases de Bachata desde cero en Aldy & Javi – Fuego Latino. Empezamos desde el primer paso, sin experiencia ni pareja. Primera clase sin cargo.",
@@ -451,6 +646,19 @@
     "url": "https://www.quehaylp.com/evento/roda-hipica-presenta-a-hernan-y-la-champions-liga-2027-01-05",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-616d4e7fa6b688d50291/1080.webp"
+  },
+  {
+    "precio": 15000,
+    "moneda": "ARS",
+    "sinopsis": "Este martes 5 carinhosos presenta a Sara Hebe",
+    "titulo": "Sara Hebe junto a carinhosos",
+    "fecha": "2027-01-05 20:00:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "Calle 3 y 526, Tolosa, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/sara-hebe-junto-a-carinhosos-2027-01-05",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-f4738e905e9c14b82377/1080.webp"
   },
   {
     "precio": 90000,
@@ -508,6 +716,17 @@
     "imagen": "https://img.quehaylp.com/f/import-735657e3de535de77075/1080.webp"
   },
   {
+    "sinopsis": "Salidas nocturnas de cicloturismo organizadas por Cicloturismo La Plata. Actividad gratuita y sin inscripción previa, todos los jueves a las 20:00 hs desde Plaza Moreno.",
+    "titulo": "Nocturnas de Cicloturismo La Plata",
+    "fecha": "2027-01-07 20:00:00",
+    "lugar": "Plaza Moreno",
+    "direccion": "Calle 12 y 51, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/nocturnas-de-cicloturismo-la-plata-2026-12-31",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-db5235983933b75d36ae/1080.webp"
+  },
+  {
     "sinopsis": "Clase de Tango Mostri (roles libres, no necesitás experiencia ni pareja) guiada por Cissa (@tangodis01) y Pato (@pato.arq) a las 20:30 hs, seguida de práctica abierta milonguerx con micrófono abierto para cantar tangos a las 22:00 hs.",
     "titulo": "Nómada Tango Queer: Clase de Tango Mostri y Práctica Abierta",
     "fecha": "2027-01-07 20:30:00",
@@ -517,6 +736,18 @@
     "url": "https://www.quehaylp.com/evento/nomada-tango-queer-clase-de-tango-mostri-y-practica-abierta-2027-01-07",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-6b0d6686c0c1a8d94ec7/1080.webp"
+  },
+  {
+    "precio": 5000,
+    "moneda": "ARS",
+    "titulo": "Los Leños + Pájaro Loco + Herida de Tiempo",
+    "fecha": "2027-01-08 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/los-lenos-pajaro-loco-herida-de-tiempo-2027-01-08",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-ae5705d6daaf30ad06a3/1080.webp"
   },
   {
     "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Cuarta fecha con EMI RAMIREZ. Entrada gratuita.",
@@ -530,15 +761,15 @@
     "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
   },
   {
-    "sinopsis": "Mega Fiesta Aniversario de Zeta Bar Lounge con show en vivo de Sueño Stereo (banda tributo a Soda Stereo). Habrá menú especial aniversario, tragos en la barra, sorteos y sorpresas. Reservas por WhatsApp al 2213604679.",
-    "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
-    "fecha": "2027-01-08 21:00:00",
-    "lugar": "Zeta Bar Lounge",
-    "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/mega-fiesta-aniversario-zeta-bar-lounge-sueno-stereo-tributo-a-soda-st-2027-01-08",
+    "sinopsis": "Primera Mercury Fest Matiné del año: Summer Fest, exclusiva para chicos y chicas de 11 a 14 años. Dress code: colores de verano (no obligatorio). Entradas disponibles en el link de la bio de @mercury.fest.",
+    "titulo": "Mercury Fest Matiné: Summer Fest",
+    "fecha": "2027-01-08 20:00:00",
+    "lugar": "Grand Hall",
+    "direccion": "Av. 13 y calle 47, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-a3b4571623f466266d45/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-7b152176ca030776b028/1080.webp"
   },
   {
     "precio": 11500,
@@ -552,6 +783,17 @@
     "url": "https://www.quehaylp.com/evento/ocean-matinee-2-2027-01-08",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-272b30faf9eedbe10a30/1080.webp"
+  },
+  {
+    "sinopsis": "Mega Fiesta Aniversario de Zeta Bar Lounge con show en vivo de Sueño Stereo (banda tributo a Soda Stereo). Habrá menú especial aniversario, tragos en la barra, sorteos y sorpresas. Reservas por WhatsApp al 2213604679.",
+    "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
+    "fecha": "2027-01-08 21:00:00",
+    "lugar": "Zeta Bar Lounge",
+    "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/mega-fiesta-aniversario-zeta-bar-lounge-sueno-stereo-tributo-a-soda-st-2027-01-08",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a3b4571623f466266d45/1080.webp"
   },
   {
     "precio": 10000,
@@ -576,6 +818,17 @@
     "url": "https://www.quehaylp.com/evento/bon-odori-la-plata-2027-01-09",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/curaduria-b0ac7e53247ba6750f4112dd/1080.webp"
+  },
+  {
+    "sinopsis": "Tour literario \"La Plata, ciudad de Rodolfo Walsh\" (Edición Centenario 1927-2027) a cargo de Mariana Iglesias (@coolturarte). Recorrido por la ciudad vinculando vida y obra del autor de Operación Masacre. Duración: 2 horas.",
+    "titulo": "Tour literario: La Plata, ciudad de Rodolfo Walsh",
+    "fecha": "2027-01-09 18:00:00",
+    "lugar": "Casa Curutchet",
+    "direccion": "Blvd. 53 N° 320 e/ 1 y 2, La Plata, La Plata",
+    "categoria": "teatro",
+    "url": "https://www.quehaylp.com/evento/tour-literario-la-plata-ciudad-de-rodolfo-walsh-2027-01-09",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-6c8e752089426b825396/1080.webp"
   },
   {
     "sinopsis": "Especial JinTae Day - Noche de Kpop para celebrar a Jin y V (BTS). Habrá bloques, buffet, show fandancer y stores con productos kpopers. Preventas disponibles (incluyen consumición + regalito del JinTae Day).",
@@ -637,15 +890,27 @@
     "imagen": "https://img.quehaylp.com/f/import-71b9ae9b08299b4609b6/1080.webp"
   },
   {
-    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
-    "titulo": "Javier Malosetti Trío",
-    "fecha": "2027-01-15 20:00:00",
-    "lugar": "Desafinado Club",
-    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
-    "categoria": "impro",
-    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "Fiesta Retro: Verano 2027 - Standby en vivo",
+    "fecha": "2027-01-09 22:30:00",
+    "lugar": "Siddharta Club",
+    "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/fiesta-retro-verano-2027-standby-en-vivo-2027-01-09",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-62bb11f97eb98e961ee5/1080.webp"
+  },
+  {
+    "sinopsis": "Taller de verano de Tela y Trapecio (entrenamiento técnico y poético) a cargo de @estefiapas. Martes y jueves a las 19:00 hs, comienza el martes 12 de enero.",
+    "titulo": "Taller de Verano: Tela y Trapecio - Técnico y poético",
+    "fecha": "2027-01-12 19:00:00",
+    "lugar": "La Gran Siete - Arte y Cultura",
+    "direccion": "Calle 62 Nº 276 (entre 1 y 115), La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/taller-de-verano-tela-y-trapecio-tecnico-y-poetico-2027-01-12",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-891d4a9ffeab5069d0d0/1080.webp"
   },
   {
     "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Quinta fecha con BONGIO. Entrada gratuita.",
@@ -657,6 +922,17 @@
     "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-bongio-2027-01-15",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+  },
+  {
+    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
+    "titulo": "Javier Malosetti Trío",
+    "fecha": "2027-01-15 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "impro",
+    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
   },
   {
     "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
@@ -689,6 +965,17 @@
     "url": "https://www.quehaylp.com/evento/jupiter-en-casa-duo-set-2027-01-16",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-780f02019432de98fd1b/1080.webp"
+  },
+  {
+    "sinopsis": "Presentación de Juan Palomino en Desafinado Club. Entradas por WhatsApp al +54 9 2213995833. Reservas y entradas por WhatsApp al +54 9 221 399-5833 o por @desafinadoclub.",
+    "titulo": "Juan Palomino",
+    "fecha": "2027-01-16 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/juan-palomino-2027-01-16",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-4d4340c408f487af3774/1080.webp"
   },
   {
     "precio": 12000,
@@ -727,6 +1014,17 @@
     "imagen": "https://img.quehaylp.com/f/import-69cf550f6ed7df118534/1080.webp"
   },
   {
+    "sinopsis": "Lito Vitale Trío presenta \"Música Instrumental Argentina\" junto a Mariano Delgado y Juampi Di Leone. Artista invitada: Marcela Galván. Entradas por WhatsApp al +54 9 2213995833.",
+    "titulo": "Lito Vitale Trío - \"Música Instrumental Argentina\"",
+    "fecha": "2027-01-17 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/lito-vitale-trio-musica-instrumental-argentina-2027-01-17",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-3fc0e6227c09ad7699b9/1080.webp"
+  },
+  {
     "precio": 43000,
     "moneda": "ARS",
     "sinopsis": "NAVEGACIÓN, FOGÓN, GUITARREADA Y RITUAL DE LUNA LLENA ● Viernes 22 de Enero, de 20hs a 00:30hs. ● Embarque: Génova 4898, Berisso. Salimos desde Berisso y realizamos una navegación tranquiladurante 25 minutos en barco, hasta Isla Paulino.",
@@ -738,6 +1036,39 @@
     "url": "https://www.quehaylp.com/evento/luna-llena-en-el-rio-enero-2027-01-22",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/ev-52969a48a23d81d2f236/1080.webp"
+  },
+  {
+    "sinopsis": "Seminario Intensivo de Verano de ENOE (Escuela de Narración Oral Escénica - Laboratorio de la Palabra en Escena), a cargo de Roxana Del Castillo, Pedro Parcet, Raúl Cuevas y Claudio Ledesma.",
+    "titulo": "ENOE - Seminario Intensivo de Verano: Escuela de Narración Oral Escénica",
+    "fecha": "2027-01-23 10:00:00",
+    "lugar": "La Mercería Teatro",
+    "direccion": "Calle 1 N.º 210 entre 36 y 37, La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/enoe-seminario-intensivo-de-verano-escuela-de-narracion-oral-escenica-2027-01-23",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c82d6e1068e676c85c6e/1080.webp"
+  },
+  {
+    "sinopsis": "Encuentro de Café con Desconocidos en La Plata, organizado por @cafecondesconocidos en @nu.laplata.",
+    "titulo": "Café con Desconocidos – La Plata",
+    "fecha": "2027-01-24 17:00:00",
+    "lugar": "Nucha",
+    "direccion": "Calle 5 entre 54 y 55, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/cafe-con-desconocidos-la-plata-2027-01-24",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-53c9099fcf082b63b874/1080.webp"
+  },
+  {
+    "sinopsis": "Laboratorio de escritura y creación teatral con Mariana Ozafrain. Martes de febrero de 18 a 20:30 hs (4 encuentros, 10 horas totales). Consultas e inscripciones por mensaje directo.",
+    "titulo": "Escenas Breves - Laboratorio de escritura y creación teatral",
+    "fecha": "2027-02-02 18:00:00",
+    "lugar": "Teatro Abierto",
+    "direccion": "Avenida 38 1261, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/escenas-breves-laboratorio-de-escritura-y-creacion-teatral-2027-02-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-7ff4f3bf68cf79dde0cb/1080.webp"
   },
   {
     "precio": 90000,
@@ -762,6 +1093,17 @@
     "url": "https://www.quehaylp.com/evento/taller-intensivo-de-teatro-nivel-inicial-por-gonzalo-alba-2027-02-03",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-37fbe5244d5228dd0fdd/1080.webp"
+  },
+  {
+    "sinopsis": "Seminario intensivo de actuación coordinado por Blas Arrese Igor. Miércoles de febrero de 19 a 21:30 hs. Consultas e inscripciones por mensaje directo.",
+    "titulo": "Seminario Intensivo de Actuación",
+    "fecha": "2027-02-03 19:00:00",
+    "lugar": "Teatro Abierto",
+    "direccion": "Avenida 38 1261, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/seminario-intensivo-de-actuacion-2027-02-03",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a8249b89b375e6b30fae/1080.webp"
   },
   {
     "sinopsis": "Taller intensivo de teatro (Nivel Avanzado, con experiencia) a cargo de Gonzalo Alba. Cuatro encuentros los jueves 4, 11, 18 y 25 de febrero de 19 a 21 h para trabajar escenas, roles, situación y texto. Cupos limitados.",
@@ -808,6 +1150,39 @@
     "url": "https://www.quehaylp.com/evento/pokefanfest-la-plata-2027-2027-02-07",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-f33e69f2832c2d25bfdc/1080.webp"
+  },
+  {
+    "sinopsis": "Gran festival popular de carnaval con desfile de comparsas de la región, organizado por la Municipalidad de Ensenada. Acceso libre y gratuito para toda la familia.",
+    "titulo": "Carnaval de la Región 2027",
+    "fecha": "2027-02-07 20:00:00",
+    "lugar": "Corsódromo de Ensenada",
+    "direccion": "Av. Horacio Cestino, Ensenada, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/carnaval-de-la-region-2027-2027-02-07",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-fb309b2f111a87471471/1080.webp"
+  },
+  {
+    "sinopsis": "Taller de canto coral de verano 2027: El placer de juntarse a cantar. Coordina: Emiliano Navazo. Miércoles y/o jueves de febrero de 18:30 a 20:30 hs (comienza el 10/2). No se necesita experiencia previa.",
+    "titulo": "Taller de canto coral de verano 2027",
+    "fecha": "2027-02-10 18:30:00",
+    "lugar": "Estación Provincial",
+    "direccion": "Calle 17 y 71, La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/taller-de-canto-coral-de-verano-2027-2027-02-10",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a32616c94d82d263b2b8/1080.webp"
+  },
+  {
+    "sinopsis": "Taller de dramaturgia del movimiento 'El cuerpo en acción' con Martín Figueroa. Único encuentro el jueves 11 de febrero de 18 a 20:00 hs. Consultas e inscripciones por mensaje directo.",
+    "titulo": "Cuerpo en Acción - Taller de dramaturgia del movimiento",
+    "fecha": "2027-02-11 18:00:00",
+    "lugar": "Teatro Abierto",
+    "direccion": "Avenida 38 1261, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/cuerpo-en-accion-taller-de-dramaturgia-del-movimiento-2027-02-11",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-35c8bf08a191a657a56e/1080.webp"
   },
   {
     "sinopsis": "Celebración del Año Nuevo Chino en el Paseo del Bosque de La Plata, con entrada libre y gratuita. Contará con 80.000 m2 de evento, 60 shows de cultura oriental y 24 horas de escenario en vivo.",
@@ -908,17 +1283,6 @@
     "imagen": "https://img.quehaylp.com/f/import-23e1550ee98d0096550e/1080.webp"
   },
   {
-    "sinopsis": "ARRANCAMOS EL 2027 EN LA @comunidadferroviaria! El sábado 20/2 nos encontramos por primera vez en este lugar tan especial. Estamos preparando un show distinto que no te podés perder!",
-    "titulo": "Etiqueta Negra",
-    "fecha": "2027-02-20 21:00:00",
-    "lugar": "Comunidad Ferroviaria",
-    "direccion": "Calle 3 y 526, Tolosa, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/etiqueta-negra-2027-02-20",
-    "fuente": "quehay",
-    "imagen": "https://agendalaplata.ar/_fotos/20261227120332.jpg"
-  },
-  {
     "titulo": "Canticuénticos - 20 años",
     "fecha": "2027-02-27 19:30:00",
     "lugar": "Teatro Metro",
@@ -949,6 +1313,16 @@
     "url": "https://www.quehaylp.com/evento/fiesta-3-ciudades-2027-02-27",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/ev-60b6e0d46b8f34d7b6b4/1080.webp"
+  },
+  {
+    "titulo": "999 en Comunidad Ferroviaria: Milena Adamis, Hello Katy, Valentina Spirito y Dist",
+    "fecha": "2027-02-27 23:59:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "Calle 3 y 526, Tolosa, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/999-en-comunidad-ferroviaria-milena-adamis-hello-katy-valentina-spirit-2027-02-27",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/ac5e463d-7a91-4ed9-87c0-d5c9a6cb6d19/1080.webp"
   },
   {
     "sinopsis": "Ruido de mate es un unipersonal de stand up de Mike Chouhy. En el monólogo, Chouhy salta de la paternidad y la pareja a las películas de Disney y los cumpleaños con chizitos.",
