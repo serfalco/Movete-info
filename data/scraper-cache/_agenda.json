@@ -1237,5 +1237,19 @@
   "hora": "21:00",
   "lugar": "Pura Vida Bar",
   "direccion": "Diagonal 78 entre 8 y 61"
+ },
+ {
+  "titulo": "Feria del Playón",
+  "fecha": "2027-01-02",
+  "hora": "18:00",
+  "lugar": "Playón de la Estación Provincial",
+  "direccion": "Calle 17 y 71"
+ },
+ {
+  "titulo": "Mike Stern Band",
+  "fecha": "2027-03-11",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52"
  }
 ]

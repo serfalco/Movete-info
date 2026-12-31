@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://movete.info/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://movete.info/cine/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/cine/pelis/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://movete.info/cine/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/cine/pelis/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/a-plasticas/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/archivo/</loc><lastmod>2026-12-31</lastmod></url>
@@ -22,22 +22,22 @@
   <url><loc>https://movete.info/en-vivo/semana-santa/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/stand-up/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/taller/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://movete.info/en-vivo/teatro/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/verano/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-03/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-10/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-17/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/cine/2026-12-24/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://movete.info/cine/2026-12-31/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-03/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-10/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-17/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-24/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://movete.info/en-vivo/2026-12-31/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://movete.info/cine/sala/cinema-city/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/cine/sala/cinema-ocho/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/cine/sala/cinema-paradiso/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/cine/sala/cinema-rocha/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://movete.info/cine/sala/cinema-san-martin/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://movete.info/cine/sala/cinema-city/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/cine/sala/cinema-ocho/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/cine/sala/cinema-paradiso/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/cine/sala/cinema-rocha/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/cine/sala/cinema-san-martin/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/area-chica/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/sala/ateneo-nestor-kirchner/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1293,6 +1293,7 @@
   <url><loc>https://movete.info/en-vivo/obra/miercoles-de-copas-especial-fin-de-ano/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/miercoles-nocturna-a-isla-santiago-la-plata-pedalea/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/mike-chouhy-ruido-de-mate/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://movete.info/en-vivo/obra/mike-stern-band/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/milonga-de-la-plaza/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/milonga-la-distrital-4ta-edicion/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://movete.info/en-vivo/obra/milonga-pa-recordarte/</loc><lastmod>2026-12-23</lastmod></url>

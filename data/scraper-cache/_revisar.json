@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T09:10:15",
+  "generado": "2026-12-31T10:24:49",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -71,9 +71,21 @@
       "ahora": "musica"
     },
     {
+      "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
+      "lugar": "Lo del Pipi Resto Bar",
+      "antes": "humor",
+      "ahora": "ferias"
+    },
+    {
       "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
       "lugar": "Estación Provincial",
       "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "GHG Trío - Festejamos el Comienzo de Año",
+      "lugar": "Teatro Bar Cultural La Ferretería",
+      "antes": "teatro",
       "ahora": "musica"
     },
     {
@@ -143,6 +155,13 @@
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
+      "lugar": "Lo del Pipi Resto Bar",
+      "fuente": "quehay",
+      "rubro": "ferias",
+      "el_titulo_sugiere": "humor"
     },
     {
       "titulo": "Los Chicos de la Rosa en Cortez",
