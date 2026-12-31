@@ -30,6 +30,7 @@
       <a href="/cine/">Cine</a>
       <a href="/en-vivo/" aria-current="page">En vivo</a>
       <a href="/mapa/">Mapa</a>
+      <a href="#newsletter">Newsletter</a>
     </nav>
   </header>
 
@@ -176,6 +177,18 @@
     </div>
             </section>
             
+    <aside id="newsletter" class="nl-linea" aria-label="Newsletter">
+      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
+        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
+        <span class="nl-campo">
+          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
+          <button type="submit">Sumarme</button>
+        </span>
+        <input type="hidden" name="embed" value="1">
+      </form>
+      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
+    </aside>
+
 
             <section class="day-block" data-filter-section>
               <h2>Viernes 1 de enero</h2>
@@ -964,6 +977,10 @@
       var alguna = Array.prototype.some.call(s.querySelectorAll(".event-card[data-dia]"), function (t) { return t.style.display !== "none"; });
       s.style.display = alguna ? "" : "none";
     });
+    // La invitación al newsletter va después del primer día con resultados.
+    var nl = raiz.querySelector(".nl-linea");
+    var primero = Array.prototype.filter.call(secciones, function (s) { return s.style.display !== "none"; })[0];
+    if (nl && primero && primero.nextElementSibling !== nl) primero.after(nl);
     var filtrando = estado.q || estado.dia || estado.franja || estado.cat || estado.precio;
     cuenta.innerHTML = filtrando ? n + (n === 1 ? " evento" : " eventos") + ' · <button type="button" data-limpiar>limpiar filtros</button>' : tarjetas.length + " eventos esta semana";
     // Lo plegado al final de cada día se abre solo si se lo está buscando.
@@ -1019,21 +1036,21 @@
       <p class="eyebrow">Anticipadas</p>
       <h2>Lo que viene</h2>
       <div class="grid cards">
-            <article class="event-card future" data-category="musica" data-titulo="Guasones en el Hipódromo de La Plata" data-lugar="Hipódromo de La Plata">
+            <article class="event-card future" data-category="musica" data-titulo="Guasones - Presentación oficial de Exilio" data-lugar="Hipódromo de La Plata">
               <div class="event-card-topline">
                 <p class="event-date">6 MAR</p>
                 <p class="pill">Música</p>
               </div>
-              <h3><a href="/en-vivo/obra/guasones-en-el-hipodromo-de-la-plata/">Guasones en el Hipódromo de La Plata</a></h3>
+              <h3><a href="/en-vivo/obra/guasones-presentacion-oficial-de-exilio/">Guasones - Presentación oficial de Exilio</a></h3>
               <p class="event-meta"><a href="/en-vivo/sala/hipodromo-de-la-plata/">Hipódromo de La Plata</a></p>
             </article>
             
-            <article class="event-card future" data-category="musica" data-titulo="No Te Va Gustar en el Hipódromo de La Plata" data-lugar="Hipódromo de La Plata">
+            <article class="event-card future" data-category="musica" data-titulo="No te va a gustar" data-lugar="Hipódromo de La Plata">
               <div class="event-card-topline">
                 <p class="event-date">13 MAR</p>
                 <p class="pill">Música</p>
               </div>
-              <h3><a href="/en-vivo/obra/no-te-va-gustar-en-el-hipodromo-de-la-plata/">No Te Va Gustar en el Hipódromo de La Plata</a></h3>
+              <h3><a href="/en-vivo/obra/no-te-va-a-gustar/">No te va a gustar</a></h3>
               <p class="event-meta"><a href="/en-vivo/sala/hipodromo-de-la-plata/">Hipódromo de La Plata</a></p>
             </article>
             </div>
@@ -1048,17 +1065,6 @@
       <a href="/cine/">Ver cartelera de cine →</a>
     </section>
 
-    <aside class="nl-linea" aria-label="Newsletter">
-      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
-        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
-        <span class="nl-campo">
-          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
-          <button type="submit">Sumarme</button>
-        </span>
-        <input type="hidden" name="embed" value="1">
-      </form>
-      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
-    </aside>
     <p class="site-notice">La info puede cambiar. Confirmá horarios y disponibilidad con cada sala o espacio; reservá o sacá entradas según corresponda.</p>
   </main>
 

@@ -1,6 +1,14 @@
 {
-  "generado": "2026-12-31T11:44:10",
-  "horarios_en_conflicto": [],
+  "generado": "2026-12-31T11:56:29",
+  "horarios_en_conflicto": [
+    {
+      "dia": "2027-02-20",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "se_publica": "21:00 (genda)",
+      "otra_fuente": "17:00 (quehay)"
+    }
+  ],
   "correcciones_de_rubro": [
     {
       "titulo": "Humorísimas: El Show del Verano",
@@ -33,13 +41,31 @@
       "ahora": "humor"
     },
     {
-      "titulo": "Guasones en el Hipódromo de La Plata",
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Los Amados Bailables Festejan Carnaval",
+      "lugar": "Casa Metro",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Guasones - Presentación oficial de Exilio",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
     },
     {
-      "titulo": "No Te Va Gustar en el Hipódromo de La Plata",
+      "titulo": "No te va a gustar",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
@@ -111,21 +137,9 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Los Amados Bailables Festejan Carnaval",
-      "lugar": "Auditorio Charly García, Casa Metro",
-      "antes": "musica",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Sebastián Otero en La Fonda de Pachín",
       "lugar": "La Fonda de Pachín",
       "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
-      "antes": "musica",
       "ahora": "musica"
     }
   ],
@@ -150,6 +164,13 @@
       "fuente": "genda",
       "rubro": "otros",
       "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "La Plata baila tango - Festival y campeonato",
+      "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+      "fuente": "genda",
+      "rubro": "danza",
+      "el_titulo_sugiere": "musica"
     },
     {
       "titulo": "Juebless Fin de Año",
@@ -231,13 +252,6 @@
     {
       "titulo": "Módulo Entrenamiento Fotográfico: Urbano & Callejero",
       "lugar": "Espacio [ f ] Casa de Fotografía",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Luna llena en el río",
-      "lugar": "Isla Paulino",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""

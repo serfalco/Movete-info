@@ -30,6 +30,7 @@
       <a href="/cine/">Cine</a>
       <a href="/en-vivo/" aria-current="page">En vivo</a>
       <a href="/mapa/">Mapa</a>
+      <a href="#newsletter">Newsletter</a>
     </nav>
   </header>
 
@@ -225,6 +226,18 @@
     </article>
     </div></details>
       </section>
+    <aside id="newsletter" class="nl-linea" aria-label="Newsletter">
+      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
+        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
+        <span class="nl-campo">
+          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
+          <button type="submit">Sumarme</button>
+        </span>
+        <input type="hidden" name="embed" value="1">
+      </form>
+      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
+    </aside>
+
 
       <section class="day-block" data-dia="2027-01-02">
         <h2>Sábado 2 de enero</h2>
@@ -407,22 +420,15 @@
       var h = s.querySelector("h2"); if (h) { h.textContent = "Hoy · " + h.textContent; }
     }
   });
+  // La invitación al newsletter sigue al primer día que queda a la vista.
+  var nl = document.querySelector(".day-block ~ .nl-linea"), primero = Array.prototype.filter.call(
+    document.querySelectorAll(".day-block[data-dia]"), function (s) { return s.style.display !== "none"; })[0];
+  if (nl && primero && primero.parentNode === nl.parentNode) { primero.after(nl); }
   if (!visibles) { var v = document.getElementById("agenda-vacia"); if (v) { v.hidden = false; v.style.display = ""; } }
 })();
 </script>
     </section>
 
-    <aside class="nl-linea" aria-label="Newsletter">
-      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
-        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
-        <span class="nl-campo">
-          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
-          <button type="submit">Sumarme</button>
-        </span>
-        <input type="hidden" name="embed" value="1">
-      </form>
-      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
-    </aside>
     <p class="site-notice">La info puede cambiar. Confirmá horarios y disponibilidad con la sala.</p>
     <p style="margin-top:24px"><a href="/en-vivo/">← Volver a la cartelera de En Vivo</a></p>
   </main>

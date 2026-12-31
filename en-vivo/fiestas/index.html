@@ -30,6 +30,7 @@
       <a href="/cine/">Cine</a>
       <a href="/en-vivo/" aria-current="page">En vivo</a>
       <a href="/mapa/">Mapa</a>
+      <a href="#newsletter">Newsletter</a>
     </nav>
   </header>
 
@@ -2164,12 +2165,16 @@
       var h = s.querySelector("h2"); if (h) { h.textContent = "Hoy · " + h.textContent; }
     }
   });
+  // La invitación al newsletter sigue al primer día que queda a la vista.
+  var nl = document.querySelector(".day-block ~ .nl-linea"), primero = Array.prototype.filter.call(
+    document.querySelectorAll(".day-block[data-dia]"), function (s) { return s.style.display !== "none"; })[0];
+  if (nl && primero && primero.parentNode === nl.parentNode) { primero.after(nl); }
   if (!visibles) { var v = document.getElementById("agenda-vacia"); if (v) { v.hidden = false; v.style.display = ""; } }
 })();
 </script><h2 style="margin-top:28px">Más para hacer en La Plata</h2><ul class="obra-mas" style="line-height:1.8"><li><a href="/en-vivo/verano/">Qué hacer en el verano en La Plata →</a></li><li><a href="/en-vivo/fiestas/">Navidad y Año Nuevo en La Plata →</a></li><li><a href="/en-vivo/carnaval/">Carnaval en La Plata →</a></li><li><a href="/en-vivo/hoy/">Qué hacer hoy en La Plata →</a></li><li><a href="/en-vivo/fin-de-semana/">Qué hacer este fin de semana →</a></li><li><a href="/en-vivo/gratis/">Gratis y a la gorra en La Plata →</a></li><li><a href="/en-vivo/sala/">Salas y espacios culturales de La Plata →</a></li><li><a href="/">Agenda cultural de La Plata →</a></li></ul>
     </section>
 
-    <aside class="nl-linea" aria-label="Newsletter">
+    <aside id="newsletter" class="nl-linea" aria-label="Newsletter">
       <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
         <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
         <span class="nl-campo">
