@@ -1,0 +1,835 @@
+[
+ {
+  "titulo": "Plataforma La Bienal",
+  "fecha": "2026-12-31",
+  "hora": "12:00",
+  "lugar": "Pasaje Dardo Rocha",
+  "direccion": ""
+ },
+ {
+  "titulo": "Cena de fin de año a la canasta con la familia ferretera",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
+  "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata"
+ },
+ {
+  "titulo": "Post brindis",
+  "fecha": "2026-12-31",
+  "hora": "23:55",
+  "lugar": "Ciudad de Gatos",
+  "direccion": ""
+ },
+ {
+  "titulo": "Afrocubano al aire libre",
+  "fecha": "2027-01-03",
+  "hora": "18:00",
+  "lugar": "La Plata",
+  "direccion": ""
+ },
+ {
+  "titulo": "Bon Odori",
+  "fecha": "2027-01-09",
+  "hora": "17:00",
+  "lugar": "Colonia Urquiza (Calle 186 y 482)",
+  "direccion": "Calle 186 y 482, Colonia Urquiza, La Plata, La Plata"
+ },
+ {
+  "titulo": "Clase de danza afrocubana en la Timba",
+  "fecha": "2027-01-16",
+  "hora": "18:00",
+  "lugar": "La Plata",
+  "direccion": ""
+ },
+ {
+  "titulo": "Recorrida Masónica Nocturna",
+  "fecha": "2027-01-17",
+  "hora": "19:00",
+  "lugar": "Plaza Moreno",
+  "direccion": ""
+ },
+ {
+  "titulo": "Los Amados Bailables Festejan Carnaval",
+  "fecha": "2027-02-05",
+  "hora": "21:00",
+  "lugar": "Casa Metro",
+  "direccion": "Calle 4 N° 978 entre 51 y 53, La Plata, La Plata"
+ },
+ {
+  "titulo": "Piazzolla Electrónico x NICO Sorin - la Plata - Ciudad de Gatos",
+  "fecha": "2027-02-20",
+  "hora": "20:00",
+  "lugar": "Ciudad de Gatos",
+  "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata"
+ },
+ {
+  "titulo": "Etiqueta negra - Apertura de año",
+  "fecha": "2027-02-20",
+  "hora": "21:00",
+  "lugar": "Comunidad Ferroviaria",
+  "direccion": "Calle 3 y 526, Tolosa, La Plata"
+ },
+ {
+  "titulo": "Canticuentos",
+  "fecha": "2027-02-27",
+  "hora": "19:30",
+  "lugar": "Teatro Metro",
+  "direccion": "Calle 4 entre 51 y 53, La Plata"
+ },
+ {
+  "titulo": "Fiesta 3 ciudades",
+  "fecha": "2027-02-27",
+  "hora": "21:00",
+  "lugar": "Espacio Medusa",
+  "direccion": "Calle 55 N° 780 entre 10 y 11, La Plata, La Plata"
+ },
+ {
+  "titulo": "Guasones - Presentación oficial de Exilio",
+  "fecha": "2027-03-06",
+  "hora": "21:00",
+  "lugar": "Hipódromo de La Plata",
+  "direccion": "Av. 44 y 115, La Plata"
+ },
+ {
+  "titulo": "No te va a gustar",
+  "fecha": "2027-03-13",
+  "hora": "21:00",
+  "lugar": "Hipódromo de La Plata",
+  "direccion": "Av. 44 y 115, La Plata"
+ },
+ {
+  "titulo": "La Plata baila tango - Festival y campeonato",
+  "fecha": "2027-03-24",
+  "hora": "16:00",
+  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+  "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata"
+ },
+ {
+  "titulo": "La Plata baila tango - Festival y campeonato",
+  "fecha": "2027-03-25",
+  "hora": "16:00",
+  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+  "direccion": ""
+ },
+ {
+  "titulo": "La Plata baila tango - Festival y campeonato",
+  "fecha": "2027-03-26",
+  "hora": "16:00",
+  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+  "direccion": ""
+ },
+ {
+  "titulo": "La Plata baila tango - Festival y campeonato",
+  "fecha": "2027-03-27",
+  "hora": "16:00",
+  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+  "direccion": ""
+ },
+ {
+  "titulo": "MARKY RAMONE",
+  "fecha": "2027-05-05",
+  "hora": "20:00",
+  "lugar": "Teatro Ópera La Plata",
+  "direccion": "Calle 58 entre 10 y 11, La Plata"
+ },
+ {
+  "titulo": "Experiencia Dalia Gutmann",
+  "fecha": "2027-05-08",
+  "hora": "21:00",
+  "lugar": "TEATRO MUNICIPAL COLISEO PODESTÁ",
+  "direccion": "Calle 10 Nº 733, e/ 46 y 47, La Plata"
+ },
+ {
+  "titulo": "Tiempo de lección",
+  "fecha": "2027-01-09",
+  "hora": "21:00",
+  "lugar": "ESCENARIO-40",
+  "direccion": "Calle 40 #1180, La Plata"
+ },
+ {
+  "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
+  "fecha": "2027-02-13",
+  "hora": "21:00",
+  "lugar": "Espacio Live La Plata",
+  "direccion": "Calle 56 N° 689 entre 8 y 9, La Plata, La Plata"
+ },
+ {
+  "titulo": "Kat Riggins & her Blues Revival, en Espacio Live",
+  "fecha": "2027-02-14",
+  "hora": "21:00",
+  "lugar": "Espacio Live La Plata",
+  "direccion": "Calle 56 N° 689 entre 8 y 9, La Plata, La Plata"
+ },
+ {
+  "titulo": "Essencia Brasil en vivo - Homenaje a Djavan",
+  "fecha": "2027-02-19",
+  "hora": "21:00",
+  "lugar": "Espacio Live La Plata",
+  "direccion": "Calle 56 N° 689 entre 8 y 9, La Plata, La Plata"
+ },
+ {
+  "titulo": "Darío Jalfin, el Dr Música; Canciones por dentro: Charly",
+  "fecha": "2027-03-19",
+  "hora": "21:00",
+  "lugar": "Espacio Live La Plata",
+  "direccion": "Calle 56 N° 689 entre 8 y 9, La Plata, La Plata"
+ },
+ {
+  "titulo": "Ella es tan cargosa",
+  "fecha": "2027-05-08",
+  "hora": "20:00",
+  "lugar": "Casa Suiza",
+  "direccion": ""
+ },
+ {
+  "titulo": "Cena Show de Año Nuevo: Gastón Obregón",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "lugar": "Ostaria Valtellinese",
+  "direccion": "Calle 47 Nº 987 e/ 14 y 15, La Plata, La Plata"
+ },
+ {
+  "titulo": "Cena de Año Nuevo en Coronillo (City Bell)",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "lugar": "Coronillo",
+  "direccion": "Calle 146 y Arroyo Carnaval, City Bell, La Plata"
+ },
+ {
+  "titulo": "Cena de Año Nuevo en DQ (Don Quijote) - Plaza Paso",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "lugar": "Don Quijote (DQ)",
+  "direccion": "Plaza Paso 146, La Plata, La Plata"
+ },
+ {
+  "titulo": "Cena de Fin de Año con show de Jorge Manarino",
+  "fecha": "2026-12-31",
+  "hora": "22:30",
+  "lugar": "Parrilla Don Clemente",
+  "direccion": "Calle 44 y 151, La Plata"
+ },
+ {
+  "titulo": "Circus Año Nuevo 2027: Magdalena en Chacra El Descanso",
+  "fecha": "2026-12-31",
+  "hora": "23:59",
+  "lugar": "Chacra El Descanso",
+  "direccion": "Calle 167 n.º 2307, Los Hornos, La Plata, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo: Jaguar Hood x Medusa x The Fox",
+  "fecha": "2026-12-31",
+  "hora": "23:59",
+  "lugar": "La Plata Rugby Club",
+  "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco)",
+  "fecha": "2026-12-31",
+  "hora": "23:59",
+  "lugar": "Club Hípico La Plata",
+  "direccion": "Av. 52 N° 755 e/ 119 y 120, Paseo del Bosque, La Plata, La Plata"
+ },
+ {
+  "titulo": "Picheo 808 - Año Nuevo en La Plata",
+  "fecha": "2026-12-31",
+  "hora": "23:59",
+  "lugar": "Club San Luis",
+  "direccion": "Av. 520, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo 2027 - Zafary Producciones",
+  "fecha": "2027-01-01",
+  "hora": "00:00",
+  "lugar": "Class Eventos",
+  "direccion": "Calle 12 entre 157 y 158, Berisso, La Plata"
+ },
+ {
+  "titulo": "Vibra Prod: Año Nuevo",
+  "fecha": "2027-01-01",
+  "hora": "00:30",
+  "lugar": "Vibra Prod (dirección por Instagram)",
+  "direccion": "Casco urbano, La Plata (dirección por mensaje a @vibraa.prod), La Plata"
+ },
+ {
+  "titulo": "Claptone | New Year's Eve 2027",
+  "fecha": "2027-01-01",
+  "hora": "01:00",
+  "lugar": "Vonharv",
+  "direccion": "Av. 19 e/ 511 y 514, Gonnet, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo en Somnus",
+  "fecha": "2027-01-01",
+  "hora": "01:00",
+  "lugar": "Galpón de las Artes",
+  "direccion": "Calle 71 e/ 13 y 14, La Plata, La Plata"
+ },
+ {
+  "titulo": "Maldito Año Nuevo - DJ Diablo Huma",
+  "fecha": "2027-01-01",
+  "hora": "01:30",
+  "lugar": "EL BASILON",
+  "direccion": "Calle 8 esq. 57, La Plata, La Plata"
+ },
+ {
+  "titulo": "UGH! New Year's Party ft. AKIRA",
+  "fecha": "2027-01-01",
+  "hora": "01:30",
+  "lugar": "Brow bar",
+  "direccion": "Calle 61 N° 861 esq. 12, La Plata, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo by B1900 en Grand Hall",
+  "fecha": "2027-01-01",
+  "hora": "01:30",
+  "lugar": "Grand Hall",
+  "direccion": "Av. 13 y calle 47, La Plata, La Plata"
+ },
+ {
+  "titulo": "Juebless Fin de Año",
+  "fecha": "2027-01-01",
+  "hora": "02:00",
+  "lugar": "Casaca",
+  "direccion": "Calle 5 N° 1512, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo Remix - Club RMX",
+  "fecha": "2027-01-01",
+  "hora": "02:00",
+  "lugar": "Hipódromo de La Plata",
+  "direccion": "Av. 44 entre 115 y 116, La Plata, La Plata"
+ },
+ {
+  "titulo": "Perreito de Año Nuevo",
+  "fecha": "2027-01-01",
+  "hora": "02:00",
+  "lugar": "Guajira Bar",
+  "direccion": "Calle 49 N° 484, La Plata, La Plata"
+ },
+ {
+  "titulo": "Peach x Kongo: Año Nuevo",
+  "fecha": "2027-01-01",
+  "hora": "02:00",
+  "lugar": "Ubicación secreta",
+  "direccion": "Ubicación secreta, La Plata, La Plata"
+ },
+ {
+  "titulo": "INTRA - Fin de Año",
+  "fecha": "2027-01-01",
+  "hora": "02:00",
+  "lugar": "Ciudad de Gatos",
+  "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata"
+ },
+ {
+  "titulo": "Neon Party: New Year Pool Party 2027",
+  "fecha": "2027-01-01",
+  "hora": "03:00",
+  "lugar": "Neon Party (dirección por Instagram)",
+  "direccion": "Zona barrio Hipódromo, La Plata (dirección por mensaje a @neonparty.lp), La Plata"
+ },
+ {
+  "titulo": "Cineclub de verano: Taller de análisis y diálogo con el cine",
+  "fecha": "2027-01-01",
+  "hora": "16:00",
+  "lugar": "Estación Provincial",
+  "direccion": "Calle 17 y 71, La Plata, La Plata"
+ },
+ {
+  "titulo": "Festi Pura",
+  "fecha": "2027-01-01",
+  "hora": "21:00",
+  "lugar": "Pura Vida",
+  "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata"
+ },
+ {
+  "titulo": "Apertura Costanera Salsera y Bachatera",
+  "fecha": "2027-01-02",
+  "hora": "19:30",
+  "lugar": "Costanera de Punta Lara",
+  "direccion": "Parador 2, Av. Almirante Brown 550, Punta Lara, La Plata"
+ },
+ {
+  "titulo": "Ciclo de Música Electrónica: BELMONT",
+  "fecha": "2027-01-02",
+  "hora": "20:00",
+  "lugar": "Mercado 55",
+  "direccion": "Calle 1 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Harlem Nocturne",
+  "fecha": "2027-01-02",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
+ },
+ {
+  "titulo": "GHG Trío - Festejamos el Comienzo de Año",
+  "fecha": "2027-01-02",
+  "hora": "21:00",
+  "lugar": "Teatro Bar Cultural La Ferretería",
+  "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata"
+ },
+ {
+  "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
+  "fecha": "2027-01-03",
+  "hora": "00:00",
+  "lugar": "MACLA - Museo de Arte Contemporáneo Latinoamericano (Pasaje Dardo Rocha)",
+  "direccion": "Calle 50 entre 6 y 7, La Plata"
+ },
+ {
+  "titulo": "Café y Tarot - Café con Desconocidos",
+  "fecha": "2027-01-03",
+  "hora": "17:00",
+  "lugar": "Nucha",
+  "direccion": "Calle 5 entre 54 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Salsa desde cero - Fuego Latino",
+  "fecha": "2027-01-04",
+  "hora": "20:00",
+  "lugar": "Club Fuerte Barragán",
+  "direccion": "Brasil e/ Independencia y Eva Perón, La Plata"
+ },
+ {
+  "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
+  "fecha": "2027-01-05",
+  "hora": "18:00",
+  "lugar": "El Conventillo Centro Cultural",
+  "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata"
+ },
+ {
+  "titulo": "Vení a festejar Reyes",
+  "fecha": "2027-01-05",
+  "hora": "18:00",
+  "lugar": "Calle 14 e/ 155 y 156",
+  "direccion": "Calle 14 e/ 155 y 156, La Plata"
+ },
+ {
+  "titulo": "Bachata desde cero - Fuego Latino",
+  "fecha": "2027-01-05",
+  "hora": "19:00",
+  "lugar": "Club Fuerte Barragán",
+  "direccion": "Brasil e/ Independencia y Eva Perón, La Plata"
+ },
+ {
+  "titulo": "Roda Hípica: Hernán y La Champions Liga + Mais Uma Samba",
+  "fecha": "2027-01-05",
+  "hora": "20:00",
+  "lugar": "Club Hípico La Plata",
+  "direccion": "Av. 52 N° 755 e/ 119 y 120, Paseo del Bosque, La Plata, La Plata"
+ },
+ {
+  "titulo": "Sara Hebe junto a carinhosos",
+  "fecha": "2027-01-05",
+  "hora": "20:00",
+  "lugar": "Comunidad Ferroviaria",
+  "direccion": "Calle 3 y 526, Tolosa, La Plata"
+ },
+ {
+  "titulo": "Ensamble Roda de Samba | Taller de Verano",
+  "fecha": "2027-01-06",
+  "hora": "16:00",
+  "lugar": "ESPACIO SUDAKA",
+  "direccion": "Av. 7 entre 68 y 69, La Plata, La Plata"
+ },
+ {
+  "titulo": "Recorrido de Reyes Magos Caboverdeanos",
+  "fecha": "2027-01-06",
+  "hora": "18:00",
+  "lugar": "Asociación Caboverdeana de Ensenada",
+  "direccion": "Perito Moreno N° 118, Ensenada, La Plata"
+ },
+ {
+  "titulo": "La Pentatónica – Abridora de Mundos (Taller intensivo)",
+  "fecha": "2027-01-06",
+  "hora": "19:00",
+  "lugar": "ESPACIO SUDAKA",
+  "direccion": "Av. 7 entre 68 y 69, La Plata, La Plata"
+ },
+ {
+  "titulo": "BEAT: Percusión Latina | Taller de Verano",
+  "fecha": "2027-01-07",
+  "hora": "18:00",
+  "lugar": "ESPACIO SUDAKA",
+  "direccion": "Av. 7 entre 68 y 69, La Plata, La Plata"
+ },
+ {
+  "titulo": "Seminario de Verano: Iniciación a las Puntas",
+  "fecha": "2027-01-07",
+  "hora": "18:30",
+  "lugar": "Ballet Lab",
+  "direccion": "Calle 9 N° 865 esq. 49, 1er piso (Paseo La Panadería), La Plata, La Plata"
+ },
+ {
+  "titulo": "Nómada Tango Queer: Clase de Tango Mostri y Práctica Abierta",
+  "fecha": "2027-01-07",
+  "hora": "20:30",
+  "lugar": "Marimacha",
+  "direccion": "Diagonal 78 e/ 5 y 6, La Plata, La Plata"
+ },
+ {
+  "titulo": "Los Leños + Pájaro Loco + Herida de Tiempo",
+  "fecha": "2027-01-08",
+  "hora": "20:00",
+  "lugar": "Blondie Cultural",
+  "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Ciclo de Música Electrónica: EMI RAMIREZ",
+  "fecha": "2027-01-08",
+  "hora": "20:00",
+  "lugar": "Mercado 55",
+  "direccion": "Calle 1 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Ocean Matinee #2",
+  "fecha": "2027-01-08",
+  "hora": "21:00",
+  "lugar": "Siddharta Club",
+  "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata"
+ },
+ {
+  "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
+  "fecha": "2027-01-08",
+  "hora": "21:00",
+  "lugar": "Zeta Bar Lounge",
+  "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata"
+ },
+ {
+  "titulo": "Intensivo de verano de reparto cubano 2027",
+  "fecha": "2027-01-09",
+  "hora": "10:00",
+  "lugar": "Antártica",
+  "direccion": "Calle 71 N° 1077 e/ 16 y 17, La Plata, La Plata"
+ },
+ {
+  "titulo": "Tour literario: La Plata, ciudad de Rodolfo Walsh",
+  "fecha": "2027-01-09",
+  "hora": "18:00",
+  "lugar": "Casa Curutchet",
+  "direccion": "Blvd. 53 N° 320 e/ 1 y 2, La Plata, La Plata"
+ },
+ {
+  "titulo": "Especial JinTae Day - Noche de Kpop",
+  "fecha": "2027-01-09",
+  "hora": "19:00",
+  "lugar": "Cervecería Amberes Bier Huis",
+  "direccion": "5 entre 54 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Iniciación del VERANO",
+  "fecha": "2027-01-09",
+  "hora": "20:00",
+  "lugar": "Antártica",
+  "direccion": "Calle 71 N° 1077 e/ 16 y 17, La Plata, La Plata"
+ },
+ {
+  "titulo": "LEO García",
+  "fecha": "2027-01-09",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
+ },
+ {
+  "titulo": "Ailen Peralta \"Entre Nosotros\" LA PLATA",
+  "fecha": "2027-01-09",
+  "hora": "20:30",
+  "lugar": "Parrilla Mi Cuñado",
+  "direccion": "Avenida 520 entre 17 y 18, Ringuelet, La Plata, La Plata"
+ },
+ {
+  "titulo": "Mr. Collins - Tributo a Phil Collins + Genesis",
+  "fecha": "2027-01-09",
+  "hora": "21:00",
+  "lugar": "Centro Cultural Los lobos",
+  "direccion": "Avenida 13 entre 527 y 528, La Plata, La Plata"
+ },
+ {
+  "titulo": "Fiesta Retro: Verano 2027 - Standby en vivo",
+  "fecha": "2027-01-09",
+  "hora": "22:30",
+  "lugar": "Siddharta Club",
+  "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata"
+ },
+ {
+  "titulo": "Taller de Verano: Tela y Trapecio - Técnico y poético",
+  "fecha": "2027-01-12",
+  "hora": "19:00",
+  "lugar": "La Gran Siete - Arte y Cultura",
+  "direccion": "Calle 62 Nº 276 (entre 1 y 115), La Plata, La Plata"
+ },
+ {
+  "titulo": "Ciclo de Música Electrónica: BONGIO",
+  "fecha": "2027-01-15",
+  "hora": "20:00",
+  "lugar": "Mercado 55",
+  "direccion": "Calle 1 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Javier Malosetti Trío",
+  "fecha": "2027-01-15",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
+ },
+ {
+  "titulo": "Matinee Crucial: Amparo, Constancia, Fruto, Distante y Prejuicio",
+  "fecha": "2027-01-16",
+  "hora": "18:00",
+  "lugar": "Garage 46",
+  "direccion": "Calle 14 y 171, Berisso, La Plata"
+ },
+ {
+  "titulo": "Katarro por Matt en Blondie Cultural",
+  "fecha": "2027-01-16",
+  "hora": "19:30",
+  "lugar": "Blondie Cultural",
+  "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Júpiter en casa (Dúo Set)",
+  "fecha": "2027-01-16",
+  "hora": "20:00",
+  "lugar": "Marimacha",
+  "direccion": "Diagonal 78 e/ 5 y 6, La Plata, La Plata"
+ },
+ {
+  "titulo": "Juan Palomino",
+  "fecha": "2027-01-16",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
+ },
+ {
+  "titulo": "Tiempo de lección",
+  "fecha": "2027-01-16",
+  "hora": "21:00",
+  "lugar": "Escenario 40",
+  "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata"
+ },
+ {
+  "titulo": "EL ENCUENTRO VOL 3",
+  "fecha": "2027-01-17",
+  "hora": "00:00",
+  "lugar": "Club estrella del sur",
+  "direccion": "135 y 69 ,70, La Plata"
+ },
+ {
+  "titulo": "Recorrida Masónica Nocturna: La Plata oculta",
+  "fecha": "2027-01-17",
+  "hora": "19:00",
+  "lugar": "Punto de salida: 12 e/ 51 y 53",
+  "direccion": "Calle 12 e/ 51 y 53, La Plata, La Plata"
+ },
+ {
+  "titulo": "Lito Vitale Trío - \"Música Instrumental Argentina\"",
+  "fecha": "2027-01-17",
+  "hora": "20:00",
+  "lugar": "Desafinado Club",
+  "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
+ },
+ {
+  "titulo": "Luna llena en el río",
+  "fecha": "2027-01-22",
+  "hora": "20:00",
+  "lugar": "Isla Paulino",
+  "direccion": "Embarque: Génova 4898, Berisso, La Plata"
+ },
+ {
+  "titulo": "ENOE - Seminario Intensivo de Verano: Escuela de Narración Oral Escénica",
+  "fecha": "2027-01-23",
+  "hora": "10:00",
+  "lugar": "La Mercería Teatro",
+  "direccion": "Calle 1 N.º 210 entre 36 y 37, La Plata, La Plata"
+ },
+ {
+  "titulo": "Café con Desconocidos – La Plata",
+  "fecha": "2027-01-24",
+  "hora": "17:00",
+  "lugar": "Nucha",
+  "direccion": "Calle 5 entre 54 y 55, La Plata, La Plata"
+ },
+ {
+  "titulo": "Escenas Breves - Laboratorio de escritura y creación teatral",
+  "fecha": "2027-02-02",
+  "hora": "18:00",
+  "lugar": "Teatro Abierto",
+  "direccion": "Avenida 38 1261, La Plata"
+ },
+ {
+  "titulo": "Seminario Intensivo de Monólogos",
+  "fecha": "2027-02-03",
+  "hora": "18:00",
+  "lugar": "Teatro El Escape",
+  "direccion": "Calle 44 Nº 1443 entre 23 y 24, La Plata, La Plata"
+ },
+ {
+  "titulo": "Taller Intensivo de Teatro - Nivel Inicial (por Gonzalo Alba)",
+  "fecha": "2027-02-03",
+  "hora": "19:00",
+  "lugar": "Pasillo 9",
+  "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
+ },
+ {
+  "titulo": "Seminario Intensivo de Actuación",
+  "fecha": "2027-02-03",
+  "hora": "19:00",
+  "lugar": "Teatro Abierto",
+  "direccion": "Avenida 38 1261, La Plata"
+ },
+ {
+  "titulo": "Taller Intensivo de Teatro - Nivel Avanzado (por Gonzalo Alba)",
+  "fecha": "2027-02-04",
+  "hora": "19:00",
+  "lugar": "Pasillo 9",
+  "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
+ },
+ {
+  "titulo": "Sebastián Otero en La Fonda de Pachín",
+  "fecha": "2027-02-06",
+  "hora": "21:00",
+  "lugar": "La Fonda de Pachín",
+  "direccion": "Ortiz de Rosas N° 78, Ensenada, La Plata"
+ },
+ {
+  "titulo": "PokefanFest La Plata 2027",
+  "fecha": "2027-02-07",
+  "hora": "14:00",
+  "lugar": "Club Ateneo Popular - La unión Bar",
+  "direccion": "Calle 39 entre 115 y 116 N° 215, La Plata, La Plata"
+ },
+ {
+  "titulo": "Carnaval de la Región 2027",
+  "fecha": "2027-02-07",
+  "hora": "20:00",
+  "lugar": "Corsódromo de Ensenada",
+  "direccion": "Av. Horacio Cestino, Ensenada, La Plata"
+ },
+ {
+  "titulo": "Taller de canto coral de verano 2027",
+  "fecha": "2027-02-10",
+  "hora": "18:30",
+  "lugar": "Estación Provincial",
+  "direccion": "Calle 17 y 71, La Plata, La Plata"
+ },
+ {
+  "titulo": "Cuerpo en Acción - Taller de dramaturgia del movimiento",
+  "fecha": "2027-02-11",
+  "hora": "18:00",
+  "lugar": "Teatro Abierto",
+  "direccion": "Avenida 38 1261, La Plata"
+ },
+ {
+  "titulo": "Año Nuevo Chino en La Plata",
+  "fecha": "2027-02-13",
+  "hora": "21:00",
+  "lugar": "Paseo del Bosque",
+  "direccion": "Av. Iraola y Calle 50, La Plata, La Plata"
+ },
+ {
+  "titulo": "Santa SE COPA",
+  "fecha": "2027-02-19",
+  "hora": "20:00",
+  "lugar": "Santa Barbara Hockey Club",
+  "direccion": "Calle 493 y 14, Manuel B. Gonnet, La Plata"
+ },
+ {
+  "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
+  "fecha": "2027-02-20",
+  "hora": "17:00",
+  "lugar": "Isla Paulino",
+  "direccion": "Embarque: Génova 4898, Berisso, La Plata"
+ },
+ {
+  "titulo": "Mucha Guitarrita en El Teatro Favaloro (la plata)",
+  "fecha": "2027-02-27",
+  "hora": "20:00",
+  "lugar": "Teatro René Favaloro",
+  "direccion": "Calle 67 entre 116 y 117, La Plata, La Plata"
+ },
+ {
+  "titulo": "999 en Comunidad Ferroviaria: Milena Adamis, Hello Katy, Valentina Spirito y Dist",
+  "fecha": "2027-02-27",
+  "hora": "23:59",
+  "lugar": "Comunidad Ferroviaria",
+  "direccion": "Calle 3 y 526, Tolosa, La Plata"
+ },
+ {
+  "titulo": "Mike Chouhy: Ruido de mate",
+  "fecha": "2027-03-04",
+  "hora": "21:00",
+  "lugar": "El Teatro Bar",
+  "direccion": "Calle 43 632, entre 7 y 8, La Plata"
+ },
+ {
+  "titulo": "Una Buena Mujer",
+  "fecha": "2027-03-06",
+  "hora": "21:00",
+  "lugar": "Escenario 40",
+  "direccion": "Calle 40 N° 1180 entre 18 y 19, La Plata, La Plata"
+ },
+ {
+  "titulo": "CIRCUS: Øostil + The Element",
+  "fecha": "2027-03-12",
+  "hora": "23:59",
+  "lugar": "Chacra El Descanso",
+  "direccion": "Calle 167 n.º 2307, Los Hornos, La Plata, La Plata"
+ },
+ {
+  "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
+  "fecha": "2027-03-13",
+  "hora": "18:00",
+  "lugar": "Espacio Doble-T",
+  "direccion": "Calle 23 N° 565 entre 43 y 44, La Plata, La Plata"
+ },
+ {
+  "titulo": "After Festival",
+  "fecha": "2027-03-24",
+  "hora": "02:00",
+  "lugar": "Círculo Italiano",
+  "direccion": "Diag. 73 #1555, La Plata"
+ },
+ {
+  "titulo": "INTRA — Fin de Año",
+  "fecha": "2026-12-31",
+  "hora": "21:00",
+  "lugar": "Ciudad de Gatos",
+  "direccion": "Calle 71 entre 17 y 18"
+ },
+ {
+  "titulo": "Azotador",
+  "fecha": "2027-01-09",
+  "hora": "12:00",
+  "lugar": "Club Villa España",
+  "direccion": ""
+ },
+ {
+  "titulo": "Quema de Momos 2027 (entrada libre)",
+  "fecha": "2027-01-01",
+  "hora": "00:01",
+  "lugar": "La Plata",
+  "direccion": ""
+ },
+ {
+  "titulo": "Año Nuevo Chino 2027 (entrada libre)",
+  "fecha": "2027-02-14",
+  "hora": "21:00",
+  "lugar": "Paseo del Bosque",
+  "direccion": ""
+ },
+ {
+  "titulo": "Charly por Cinema Verité",
+  "fecha": "2027-02-12",
+  "hora": "20:30",
+  "lugar": "Espacio Live",
+  "direccion": "Calle 56 N° 685 entre 8 y 9"
+ },
+ {
+  "titulo": "Sociedad Platense de Stand Up",
+  "fecha": "2027-01-08",
+  "hora": "21:30",
+  "lugar": "Tres Empanadas Comedia",
+  "direccion": "Calle 43 N° 1349, esquina 22"
+ }
+]

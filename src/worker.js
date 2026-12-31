@@ -6,6 +6,11 @@
 //   POST /api/m               -> suma 1 a un contador de uso o de visitas (ver medir())
 // Los eventos se guardan en la base D1 "movete-comunidad" (binding DB).
 
+import { buscarRepetido } from "./repetidos.js";
+// Lo que ya está en la agenda; lo escribe movete-scraper en cada pasada y
+// viaja adentro del Worker con cada publicación.
+import agenda from "../data/scraper-cache/_agenda.json";
+
 const CATEGORIAS = new Set([
   "teatro", "musica", "stand-up", "danza", "infantil",
   "humor", "impro", "taller", "a-plasticas", "otros",
@@ -38,7 +43,13 @@ function limpiar(v, max) {
   return String(v ?? "").replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
 }
 
-function volver(request, error) {
+// La página manda el formulario con fetch y espera JSON; sin JavaScript (o si
+// lo manda un programa) se redirige como siempre.
+function volver(request, error, repetido) {
+  if ((request.headers.get("accept") || "").includes("application/json")) {
+    return Response.json(error ? { ok: false, error, repetido } : { ok: true },
+      { status: error ? 409 : 200, headers: { "cache-control": "no-store" } });
+  }
   const destino = new URL(error ? `/sumar/?error=${encodeURIComponent(error)}` : "/sumar/gracias/", request.url);
   return Response.redirect(destino.toString(), 303);
 }
@@ -99,11 +110,24 @@ async function sumar(request, env) {
   ).bind(ipHash).first();
   if (n >= MAX_POR_DIA) return volver(request, "limite");
 
-  // Mismo título, fecha y lugar ya cargado: no se duplica.
+  // Idéntico a uno ya cargado (aunque esté oculto): no se duplica.
   const dup = await env.DB.prepare(
-    "SELECT id FROM eventos WHERE lower(titulo) = lower(?) AND fecha = ? AND lower(lugar) = lower(?)"
-  ).bind(ev.titulo, ev.fecha, ev.lugar).first();
-  if (dup) return volver(request);
+    "SELECT id FROM eventos WHERE lower(titulo) = lower(?) AND fecha = ? AND hora = ? AND lower(lugar) = lower(?)"
+  ).bind(ev.titulo, ev.fecha, ev.hora, ev.lugar).first();
+  if (dup) return volver(request, "ya_cargado");
+
+  // Parecido a uno de la agenda o a otro cargado acá: se le muestra a la
+  // persona, que puede confirmar que es otro.
+  if (limpiar(form.get("es_otro"), 5) !== "si") {
+    const { results } = await env.DB.prepare(
+      "SELECT titulo, fecha, hora, lugar FROM eventos WHERE oculto = 0 AND fecha = ?"
+    ).bind(ev.fecha).all();
+    const r = buscarRepetido(ev, [...agenda, ...results]);
+    if (r) {
+      return volver(request, "repetido",
+        { titulo: r.titulo, fecha: r.fecha, hora: r.hora, lugar: r.lugar });
+    }
+  }
 
   await env.DB.prepare(
     `INSERT INTO eventos (titulo, fecha, hora, lugar, direccion, localidad, categoria, url, contacto, ip_hash)
