@@ -13,8 +13,6 @@
 # --- Herencia de WordPress --------------------------------------------
 # Estas URLs siguen en el indice de Google y hoy devuelven 404. Mandarlas a
 # la seccion equivalente recupera las visitas y las senales de esos enlaces.
-/evento/*    /en-vivo/   301
-/eventos/*   /en-vivo/   301
 
 # 31/12/2026: fichas repetidas, unificadas a mano.
 /en-vivo/obra/ano-nuevo-chino-2027-entrada-libre/ /en-vivo/obra/ano-nuevo-chino-en-la-plata/ 301
@@ -121,3 +119,7 @@
 /en-vivo/obra/walking-tour-especial-calle-12/ /en-vivo/obra/walking-tour-especial/ 301
 /en-vivo/obra/xeito-novo-folk-celta/ /en-vivo/obra/xeito-novo/ 301
 # --- fin alias de obra ---
+
+# --- Reglas con comodín: siempre al final (generado) ---
+/evento/*    /en-vivo/   301
+/eventos/*   /en-vivo/   301
