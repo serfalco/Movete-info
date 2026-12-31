@@ -583,42 +583,42 @@
  {
   "titulo": "Show de Cande Muñoz",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Honorio",
   "direccion": "Calle 17 esquina 63, La Plata, La Plata"
  },
  {
   "titulo": "La San Alberto en vivo",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Hemisferio Disco",
   "direccion": "Av. 7 e/ 42 y 43, La Plata, La Plata"
  },
  {
   "titulo": "Hombres Trabajando en Sauce Espacio Verde",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Sauce espacio verde",
   "direccion": "Calle 9 entre 165 y 166, La Plata"
  },
  {
   "titulo": "Los Chicos de la Rosa en Cortez",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Cortez Bar",
   "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "Maxi 18 Kilates en La Reina LP",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "La Reina",
   "direccion": "Av. 511 y Centenario, La Plata, La Plata"
  },
  {
   "titulo": "La Roca Callejera y El Tecla en La Retro LP",
   "fecha": "2027-01-02",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Disco Retro La Plata",
   "direccion": "Calle 49 entre 6 y 7, La Plata, La Plata"
  },
@@ -681,14 +681,14 @@
  {
   "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
   "fecha": "2027-01-03",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "MACLA - Museo de Arte Contemporáneo Latinoamericano (Pasaje Dardo Rocha)",
   "direccion": "Calle 50 entre 6 y 7, La Plata"
  },
  {
   "titulo": "Sudor y Perreo",
   "fecha": "2027-01-03",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Guajira Bar",
   "direccion": "Calle 49 N° 484, La Plata, La Plata"
  },
@@ -856,7 +856,7 @@
  {
   "titulo": "Rock en el Patio",
   "fecha": "2027-01-09",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "Lovemo Birra y Playa",
   "direccion": "Av. Costanera Almirante Brown 72, La Plata"
  },
@@ -1003,7 +1003,7 @@
  {
   "titulo": "La Repandilla en La Reina",
   "fecha": "2027-01-30",
-  "hora": "00:00",
+  "hora": "",
   "lugar": "La Reina",
   "direccion": "Av. 511 y Centenario, La Plata, La Plata"
  },
