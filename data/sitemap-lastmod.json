@@ -1,11 +1,11 @@
 {
 "/": {
 "fecha": "2026-12-31",
-"huella": "a89bdc88d1ff8341"
+"huella": "a1870887e5d20319"
 },
 "/cine/": {
 "fecha": "2026-12-31",
-"huella": "c0aee62e1134f0a1"
+"huella": "06fc520cf9484663"
 },
 "/cine/2026-12-03/": {
 "fecha": "2026-12-27",
@@ -25,11 +25,11 @@
 },
 "/cine/2026-12-31/": {
 "fecha": "2026-12-31",
-"huella": "19d83cf71c349bd3"
+"huella": "c8c65cc33c732470"
 },
 "/cine/pelis/": {
 "fecha": "2026-12-31",
-"huella": "be242f899b4c1ecf"
+"huella": "ef1ac88693ec7630"
 },
 "/cine/sala/cinema-city/": {
 "fecha": "2026-12-31",
@@ -53,7 +53,7 @@
 },
 "/en-vivo/": {
 "fecha": "2026-12-31",
-"huella": "f5d4746bcc87c67e"
+"huella": "d8fd349915382254"
 },
 "/en-vivo/2026-12-03/": {
 "fecha": "2026-12-27",
@@ -77,7 +77,7 @@
 },
 "/en-vivo/a-plasticas/": {
 "fecha": "2026-12-31",
-"huella": "7b0f58105b13156f"
+"huella": "f29e3c38e6e91a5a"
 },
 "/en-vivo/archivo/": {
 "fecha": "2026-12-31",
@@ -89,7 +89,7 @@
 },
 "/en-vivo/city-bell/": {
 "fecha": "2026-12-31",
-"huella": "fdcafff1c142d0d1"
+"huella": "f77bd97e07ba6a73"
 },
 "/en-vivo/danza/": {
 "fecha": "2026-12-31",
@@ -101,19 +101,19 @@
 },
 "/en-vivo/fiestas/": {
 "fecha": "2026-12-31",
-"huella": "24511b7a4f5400db"
+"huella": "5c194e3e6d833f11"
 },
 "/en-vivo/fin-de-semana/": {
 "fecha": "2026-12-31",
-"huella": "f9705377e7cf6010"
+"huella": "1c7d0fde592d916c"
 },
 "/en-vivo/gratis/": {
 "fecha": "2026-12-31",
-"huella": "7d9ea73bdaa8aa50"
+"huella": "b96e573ce79d85f8"
 },
 "/en-vivo/hoy/": {
 "fecha": "2026-12-31",
-"huella": "a0b14de390ef5a75"
+"huella": "5492caa020e45f62"
 },
 "/en-vivo/humor/": {
 "fecha": "2026-12-31",
@@ -345,7 +345,7 @@
 },
 "/en-vivo/obra/al-unisono-mariano-vilela-y-pablo-morgante/": {
 "fecha": "2026-12-31",
-"huella": "90afa016fea9ec0a"
+"huella": "52f2ffe122251e82"
 },
 "/en-vivo/obra/aladdin-muestra-taller-de-montaje-espacio-planve/": {
 "fecha": "2026-12-23",
@@ -3337,7 +3337,7 @@
 },
 "/en-vivo/obra/homenaje-a-mark-fisher/": {
 "fecha": "2026-12-31",
-"huella": "88dd908dc86484a3"
+"huella": "6df26b2b788658f7"
 },
 "/en-vivo/obra/homenaje-a-mercedes-sosa/": {
 "fecha": "2026-12-23",
@@ -4725,7 +4725,7 @@
 },
 "/en-vivo/obra/mike-chouhy-ruido-de-mate/": {
 "fecha": "2026-12-31",
-"huella": "68914b08735487bc"
+"huella": "c9d2f20ba9a1d6c2"
 },
 "/en-vivo/obra/mike-stern-band/": {
 "fecha": "2026-12-31",
@@ -5657,7 +5657,7 @@
 },
 "/en-vivo/obra/plataforma-la-bienal/": {
 "fecha": "2026-12-31",
-"huella": "c36c65f33e2c8ab9"
+"huella": "8fc3b58923c92ba0"
 },
 "/en-vivo/obra/play-de-samuel-beckett/": {
 "fecha": "2026-12-23",
@@ -6977,7 +6977,7 @@
 },
 "/en-vivo/sala/": {
 "fecha": "2026-12-31",
-"huella": "5c9d9b19ea088d41"
+"huella": "2daba978a95daedb"
 },
 "/en-vivo/sala/area-chica/": {
 "fecha": "2026-12-23",
@@ -7061,7 +7061,7 @@
 },
 "/en-vivo/sala/centro-cultural-pasaje-dardo-rocha/": {
 "fecha": "2026-12-31",
-"huella": "6209ec79033aa792"
+"huella": "d5a84d96533d4e43"
 },
 "/en-vivo/sala/centro-cultural-viejo-almacen-el-obrero/": {
 "fecha": "2026-12-23",
@@ -7413,6 +7413,6 @@
 },
 "/en-vivo/verano/": {
 "fecha": "2026-12-31",
-"huella": "fa110670af3e48fe"
+"huella": "dec04d3226ed167c"
 }
 }
