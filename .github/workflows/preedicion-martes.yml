@@ -94,6 +94,14 @@ jobs:
         working-directory: Movete-mapa
         run: python generar_mapa.py --eventos ../movete-espectaculos/eventos.json --output ../Movete-info/mapa
 
+      - name: Actualizar los posts diarios de redes
+        # Los "Hoy en La Plata" que faltan (Facebook, Instagram y X) con la
+        # agenda de esta pasada. Sin esto quedaban con la lista del jueves.
+        # No toca carrusel, Reel ni lo ya publicado.
+        continue-on-error: true
+        working-directory: movete-espectaculos
+        run: python generar_redes.py --solo-dias --eventos eventos.json --salida ../Movete-info/redes --afiches ../Movete-info/assets/afiches
+
       - name: Generar pre-edicion fechada
         working-directory: movete-espectaculos
         run: |
