@@ -1,14 +1,6 @@
 {
-  "generado": "2026-12-31T03:11:40",
-  "horarios_en_conflicto": [
-    {
-      "dia": "2027-02-20",
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
-      "se_publica": "21:00 (genda)",
-      "otra_fuente": "17:00 (quehay)"
-    }
-  ],
+  "generado": "2026-12-31T03:22:45",
+  "horarios_en_conflicto": [],
   "correcciones_de_rubro": [
     {
       "titulo": "Humorísimas: El Show del Verano",
@@ -35,31 +27,13 @@
       "ahora": "humor"
     },
     {
-      "titulo": "Humorísimas: El Show del Verano",
-      "lugar": "Centro cultural Buena Vista",
-      "antes": "teatro",
-      "ahora": "humor"
-    },
-    {
-      "titulo": "Los Amados Bailables Festejan Carnaval",
-      "lugar": "Casa Metro",
-      "antes": "ferias",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
-      "antes": "musica",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Guasones - Presentación oficial de Exilio",
+      "titulo": "Guasones en el Hipódromo de La Plata",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
     },
     {
-      "titulo": "No te va a gustar",
+      "titulo": "No Te Va Gustar en el Hipódromo de La Plata",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
@@ -95,15 +69,27 @@
       "ahora": "musica"
     },
     {
+      "titulo": "Los Amados Bailables Festejan Carnaval",
+      "lugar": "Auditorio Charly García, Casa Metro",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
       "titulo": "Sebastián Otero en La Fonda de Pachín",
       "lugar": "La Fonda de Pachín",
       "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "antes": "musica",
       "ahora": "musica"
     }
   ],
   "rubros_dudosos": [
     {
-      "titulo": "Quema de muñecos de fin de año",
+      "titulo": "Quema de Momos 2027 (entrada libre)",
       "lugar": "La Plata",
       "fuente": "genda",
       "rubro": "otros",
@@ -122,13 +108,6 @@
       "fuente": "genda",
       "rubro": "otros",
       "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "La Plata baila tango - Festival y campeonato",
-      "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
-      "fuente": "genda",
-      "rubro": "danza",
-      "el_titulo_sugiere": "musica"
     },
     {
       "titulo": "Cena de Fin de Año",
@@ -243,6 +222,13 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Luna llena en el río",
+      "lugar": "Isla Paulino",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Café con Desconocidos – La Plata",
       "lugar": "Nucha",
       "fuente": "quehay",
@@ -288,13 +274,6 @@
       "titulo": "CIRCUS: Øostil + The Element",
       "lugar": "Chacra El Descanso",
       "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Quema de Momos 2027 (entrada libre)",
-      "lugar": "La Plata",
-      "fuente": "planilla",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     }
