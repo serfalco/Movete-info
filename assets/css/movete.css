@@ -557,7 +557,7 @@ p {
 .nl-linea { scroll-margin-top: 140px; }
 /* Entre las tarjetas de la portada ocupa la fila entera. */
 .grid > .nl-linea { grid-column: 1 / -1; min-width: 0; margin: 10px 0 14px; }
-.day-block + .nl-linea, .agenda-siguiente + .nl-linea { margin-bottom: 28px; }
+.day-block + .nl-linea, .planes-block + .nl-linea, .agenda-siguiente + .nl-linea { margin-bottom: 28px; }
 /* Verde lima de la marca (pedido de Tres, 31/12/2026): la pregunta va marcada
    como con resaltador y el botón, relleno. Sigue sin ser un cartel. */
 .nl-linea label { display: inline; font-weight: 650; line-height: 1.75; padding: 2px 6px; border-radius: 4px; background: var(--accent2); color: #161310; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
