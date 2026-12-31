@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T10:33:20",
+  "generado": "2026-12-31T10:46:13",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -27,6 +27,12 @@
       "lugar": "Centro cultural Buena Vista",
       "antes": "teatro",
       "ahora": "humor"
+    },
+    {
+      "titulo": "Karaoke y más, con Alito como artista invitado en Centro cultural Buena Vista",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "musica",
+      "ahora": "musica"
     },
     {
       "titulo": "Humorísimas: El Show del Verano",
@@ -74,7 +80,7 @@
       "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
       "lugar": "Lo del Pipi Resto Bar",
       "antes": "humor",
-      "ahora": "ferias"
+      "ahora": "musica"
     },
     {
       "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
@@ -160,7 +166,7 @@
       "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
       "lugar": "Lo del Pipi Resto Bar",
       "fuente": "quehay",
-      "rubro": "ferias",
+      "rubro": "musica",
       "el_titulo_sugiere": "humor"
     },
     {
