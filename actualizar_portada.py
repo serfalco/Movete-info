@@ -77,10 +77,11 @@ def _inicio(card: str) -> str:
     return m.group(1) if m else "9999"
 
 
-def _al_final(card: str) -> bool:
-    """Tarjeta que se publica sin destacar (sin_destacar.txt de
-    movete-espectaculos): entra si queda lugar y cierra su día."""
-    return ' data-orden="1"' in card
+def _al_final(card: str) -> int:
+    """data-orden de la tarjeta (nivel() en movete-espectaculos): 1 = DJ o tributo, detrás
+    de las bandas; 2 = sin destacar. Entran si queda lugar y cierran su día."""
+    m = re.search(r' data-orden="(\d)"', card)
+    return int(m.group(1)) if m else 0
 
 
 def _puntas(lista: list) -> list:
