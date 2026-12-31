@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T12:10:46",
+  "generado": "2026-12-31T12:23:12",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -104,12 +104,6 @@
       "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
       "lugar": "Estación Provincial",
       "antes": "musica",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
-      "lugar": "Nempla",
-      "antes": "otros",
       "ahora": "musica"
     },
     {
@@ -371,5 +365,68 @@
       "queda": "02:00 Peach x kongo (La Plata, genda)",
       "sale": "02:00 Peach x Kongo: Año Nuevo (32 y 151, quehay)"
     }
-  ]
+  ],
+  "localidades_corregidas": [
+    {
+      "titulo": "Hombres Trabajando en Sauce Espacio Verde",
+      "lugar": "Sauce espacio verde",
+      "antes": "Calle 9 entre 165 y 166, La Plata",
+      "ahora": "Calle 9 entre 165 y 166, Berisso"
+    },
+    {
+      "titulo": "Apertura Costanera Salsera y Bachatera",
+      "lugar": "Costanera de Punta Lara",
+      "antes": "Parador 2, Av. Almirante Brown 550, Punta Lara, La Plata",
+      "ahora": "Parador 2, Av. Almirante Brown 550, Punta Lara, Ensenada"
+    },
+    {
+      "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
+      "lugar": "Nempla",
+      "antes": "Guevara 402, La Plata",
+      "ahora": "excluir"
+    },
+    {
+      "titulo": "Salsa desde cero - Fuego Latino",
+      "lugar": "Club Fuerte Barragán",
+      "antes": "Brasil e/ Independencia y Eva Perón, La Plata",
+      "ahora": "Brasil e/ Independencia y Eva Perón, Ensenada"
+    },
+    {
+      "titulo": "Vení a festejar Reyes",
+      "lugar": "Calle 14 e/ 155 y 156",
+      "antes": "Calle 14 e/ 155 y 156, La Plata",
+      "ahora": "Calle 14 e/ 155 y 156, Berisso"
+    },
+    {
+      "titulo": "Bachata desde cero - Fuego Latino",
+      "lugar": "Club Fuerte Barragán",
+      "antes": "Brasil e/ Independencia y Eva Perón, La Plata",
+      "ahora": "Brasil e/ Independencia y Eva Perón, Ensenada"
+    },
+    {
+      "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
+      "lugar": "Zeta Bar Lounge",
+      "antes": "Almirante Brown y Diagonal 74, Punta Lara, La Plata",
+      "ahora": "Almirante Brown y Diagonal 74, Punta Lara, Ensenada"
+    },
+    {
+      "titulo": "Rock en el Patio",
+      "lugar": "Lovemo Birra y Playa",
+      "antes": "Av. Costanera Almirante Brown 72, La Plata",
+      "ahora": "Av. Costanera Almirante Brown 72, Punta Lara, Ensenada"
+    },
+    {
+      "titulo": "Gran Feria de Emprendedores",
+      "lugar": "Club Defensores de Punta Lara",
+      "antes": "Calle 13 e/ 102 y 104, La Plata",
+      "ahora": "Calle 13 e/ 102 y 104, Punta Lara, Ensenada"
+    },
+    {
+      "titulo": "Azotador",
+      "lugar": "Club Villa España",
+      "antes": "",
+      "ahora": "Club Villa España, Berisso"
+    }
+  ],
+  "direcciones_dudosas": []
 }

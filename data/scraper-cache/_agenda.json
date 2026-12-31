@@ -592,7 +592,7 @@
   "fecha": "2027-01-02",
   "hora": "",
   "lugar": "Sauce espacio verde",
-  "direccion": "Calle 9 entre 165 y 166, La Plata"
+  "direccion": "Calle 9 entre 165 y 166, Berisso"
  },
  {
   "titulo": "Los Chicos de la Rosa en Cortez",
@@ -620,7 +620,7 @@
   "fecha": "2027-01-02",
   "hora": "19:30",
   "lugar": "Costanera de Punta Lara",
-  "direccion": "Parador 2, Av. Almirante Brown 550, Punta Lara, La Plata"
+  "direccion": "Parador 2, Av. Almirante Brown 550, Punta Lara, Ensenada"
  },
  {
   "titulo": "Milonga de la Plaza",
@@ -649,13 +649,6 @@
   "hora": "21:00",
   "lugar": "Lo del Pipi Resto Bar",
   "direccion": "Calle 60 esquina 26, La Plata"
- },
- {
-  "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
-  "fecha": "2027-01-02",
-  "hora": "21:00",
-  "lugar": "Nempla",
-  "direccion": "Guevara 402, La Plata"
  },
  {
   "titulo": "GHG Trío - Festejamos el Comienzo de Año",
@@ -718,7 +711,7 @@
   "fecha": "2027-01-04",
   "hora": "20:00",
   "lugar": "Club Fuerte Barragán",
-  "direccion": "Brasil e/ Independencia y Eva Perón, La Plata"
+  "direccion": "Brasil e/ Independencia y Eva Perón, Ensenada"
  },
  {
   "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
@@ -732,7 +725,7 @@
   "fecha": "2027-01-05",
   "hora": "18:00",
   "lugar": "Calle 14 e/ 155 y 156",
-  "direccion": "Calle 14 e/ 155 y 156, La Plata"
+  "direccion": "Calle 14 e/ 155 y 156, Berisso"
  },
  {
   "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
@@ -746,7 +739,7 @@
   "fecha": "2027-01-05",
   "hora": "19:00",
   "lugar": "Club Fuerte Barragán",
-  "direccion": "Brasil e/ Independencia y Eva Perón, La Plata"
+  "direccion": "Brasil e/ Independencia y Eva Perón, Ensenada"
  },
  {
   "titulo": "Roda Hípica: Hernán y La Champions Liga + Mais Uma Samba",
@@ -830,7 +823,7 @@
   "fecha": "2027-01-08",
   "hora": "21:00",
   "lugar": "Zeta Bar Lounge",
-  "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata"
+  "direccion": "Almirante Brown y Diagonal 74, Punta Lara, Ensenada"
  },
  {
   "titulo": "Música de películas: Alicia Artusi y Agustín Rodríguez",
@@ -851,7 +844,7 @@
   "fecha": "2027-01-09",
   "hora": "",
   "lugar": "Lovemo Birra y Playa",
-  "direccion": "Av. Costanera Almirante Brown 72, La Plata"
+  "direccion": "Av. Costanera Almirante Brown 72, Punta Lara, Ensenada"
  },
  {
   "titulo": "Intensivo de verano de reparto cubano 2027",
@@ -1173,7 +1166,7 @@
   "fecha": "2027-01-09",
   "hora": "12:00",
   "lugar": "Club Villa España",
-  "direccion": ""
+  "direccion": "Club Villa España, Berisso"
  },
  {
   "titulo": "Año Nuevo Chino en La Plata",
