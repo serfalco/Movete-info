@@ -77,6 +77,12 @@ def _inicio(card: str) -> str:
     return m.group(1) if m else "9999"
 
 
+def _al_final(card: str) -> bool:
+    """Tarjeta que se publica sin destacar (sin_destacar.txt de
+    movete-espectaculos): entra si queda lugar y cierra su día."""
+    return ' data-orden="1"' in card
+
+
 def _puntas(lista: list) -> list:
     """[a, b, c, d, e] -> [a, e, b, d, c]."""
     n = len(lista)
@@ -108,6 +114,7 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     # fiestas de la trasnoche, que cierran la lista.
     por_dia = {d: _puntas(lista) for d, lista in por_dia.items()}
     candidatas = [c for fila in zip_longest(*por_dia.values()) for c in fila if c]
+    candidatas.sort(key=lambda c: _al_final(c[2]))
     vistos, por_rubro, elegidas = set(), {}, []
     # Primero lo esencial, con o sin afiche; lo demás llena los lugares que quedan.
     for escena, tiene_img in ((True, True), (True, False), (False, True), (False, False)):
@@ -126,7 +133,7 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     elegidas = elegidas[:MAX_SEMANA]
     # Orden cronologico: fecha y despues hora (data-inicio="AAAA-MM-DDTHH:MM").
     # Sin hora va al final del dia.
-    elegidas.sort(key=lambda x: (x[0], _inicio(x[2])))
+    elegidas.sort(key=lambda x: (x[0], _al_final(x[2]), _inicio(x[2])))
     out = []
     for iso, cat, card in elegidas:
         card = card.replace('<article class="event-card', f'<article data-fecha="{iso}"{"" if cat in ESCENA else " hidden"} class="event-card', 1)

@@ -2258,7 +2258,7 @@
       // Orden cronologico: fecha y despues hora. Sin hora, al final del dia.
       var clave = function (c) {
         var ini = c.dataset.inicio || '';
-        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + (/T\d\d:\d\d/.test(ini) ? ini : '9999');
+        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + (c.dataset.orden || '0') + (/T\d\d:\d\d/.test(ini) ? ini : '9999');
       };
       cards = cards.map(function (c, i) { return { c: c, k: clave(c), i: i }; })
         .sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : a.i - b.i; })
@@ -2293,7 +2293,7 @@
       // Los 12 de entrada: hasta 6 lugares para lo que no es música, que si no
       // llena todo por cantidad. Se muestran igual en orden de fecha y hora.
       var deEntrada = (function () {
-        var ver = cards.filter(esEscena);
+        var ver = cards.filter(function (c) { return esEscena(c) && !c.dataset.orden; });
         var otras = ver.filter(function (c) { return c.dataset.category !== 'musica'; });
         var musica = ver.filter(function (c) { return c.dataset.category === 'musica'; });
         var n = Math.max(6, 12 - musica.length);
