@@ -357,95 +357,18 @@
   "direccion": "Diagonal 93 N° 52, City Bell, La Plata"
  },
  {
-  "titulo": "Luna llena en el río",
-  "fecha": "2027-01-22",
-  "hora": "20:00",
-  "lugar": "La Plata",
-  "direccion": "Embarque: Génova 4898, Berisso, La Plata"
- },
- {
-  "titulo": "Humorísimas: El Show del Verano",
-  "fecha": "2027-01-23",
-  "hora": "22:30",
-  "lugar": "Centro cultural Buena Vista",
-  "direccion": ""
- },
- {
-  "titulo": "Los Amados Bailables Festejan Carnaval",
-  "fecha": "2027-02-05",
-  "hora": "21:00",
-  "lugar": "Casa Metro",
-  "direccion": "Calle 4 N° 978 entre 51 y 53, La Plata, La Plata"
- },
- {
-  "titulo": "Piazzolla Electrónico x NICO Sorin - la Plata - Ciudad de Gatos",
-  "fecha": "2027-02-20",
-  "hora": "20:00",
-  "lugar": "Ciudad de Gatos",
-  "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata"
- },
- {
-  "titulo": "Etiqueta negra - Apertura de año",
-  "fecha": "2027-02-20",
-  "hora": "21:00",
-  "lugar": "Comunidad Ferroviaria",
-  "direccion": "Calle 3 y 526, Tolosa, La Plata"
- },
- {
-  "titulo": "Canticuentos",
-  "fecha": "2027-02-27",
-  "hora": "19:30",
-  "lugar": "Teatro Metro",
-  "direccion": "Calle 4 entre 51 y 53, La Plata"
- },
- {
-  "titulo": "Fiesta 3 ciudades",
-  "fecha": "2027-02-27",
-  "hora": "21:00",
-  "lugar": "Espacio Medusa",
-  "direccion": "Calle 55 N° 780 entre 10 y 11, La Plata, La Plata"
- },
- {
-  "titulo": "Guasones - Presentación oficial de Exilio",
+  "titulo": "Guasones en el Hipódromo de La Plata",
   "fecha": "2027-03-06",
   "hora": "21:00",
   "lugar": "Hipódromo de La Plata",
   "direccion": "Av. 44 y 115, La Plata"
  },
  {
-  "titulo": "No te va a gustar",
+  "titulo": "No Te Va Gustar en el Hipódromo de La Plata",
   "fecha": "2027-03-13",
   "hora": "21:00",
   "lugar": "Hipódromo de La Plata",
   "direccion": "Av. 44 y 115, La Plata"
- },
- {
-  "titulo": "La Plata baila tango - Festival y campeonato",
-  "fecha": "2027-03-24",
-  "hora": "16:00",
-  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
-  "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata"
- },
- {
-  "titulo": "La Plata baila tango - Festival y campeonato",
-  "fecha": "2027-03-25",
-  "hora": "16:00",
-  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
-  "direccion": ""
- },
- {
-  "titulo": "La Plata baila tango - Festival y campeonato",
-  "fecha": "2027-03-26",
-  "hora": "16:00",
-  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
-  "direccion": ""
- },
- {
-  "titulo": "La Plata baila tango - Festival y campeonato",
-  "fecha": "2027-03-27",
-  "hora": "16:00",
-  "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
-  "direccion": ""
  },
  {
   "titulo": "MARKY RAMONE",
@@ -467,6 +390,13 @@
   "hora": "21:00",
   "lugar": "ESCENARIO-40",
   "direccion": "Calle 40 #1180, La Plata"
+ },
+ {
+  "titulo": "Canticuenticos - 20 años",
+  "fecha": "2027-02-27",
+  "hora": "19:30",
+  "lugar": "Teatro Metro La Plata",
+  "direccion": "Calle 4 entre 51 y 53, La Plata"
  },
  {
   "titulo": "Martín Babenco presenta, Queen y Elton John, especial San Valentín",
@@ -980,6 +910,13 @@
   "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
  },
  {
+  "titulo": "Luna llena en el río",
+  "fecha": "2027-01-22",
+  "hora": "20:00",
+  "lugar": "Isla Paulino",
+  "direccion": "Embarque: Génova 4898, Berisso, La Plata"
+ },
+ {
   "titulo": "ENOE - Seminario Intensivo de Verano: Escuela de Narración Oral Escénica",
   "fecha": "2027-01-23",
   "hora": "10:00",
@@ -1043,6 +980,13 @@
   "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
  },
  {
+  "titulo": "Los Amados Bailables Festejan Carnaval",
+  "fecha": "2027-02-05",
+  "hora": "21:00",
+  "lugar": "Auditorio Charly García, Casa Metro",
+  "direccion": "Calle 4 N° 978 entre 51 y 53, La Plata, La Plata"
+ },
+ {
   "titulo": "Sebastián Otero en La Fonda de Pachín",
   "fecha": "2027-02-06",
   "hora": "21:00",
@@ -1099,6 +1043,13 @@
   "direccion": "Calle 493 y 14, Manuel B. Gonnet, La Plata"
  },
  {
+  "titulo": "Etiqueta negra - Apertura de año",
+  "fecha": "2027-02-20",
+  "hora": "17:00",
+  "lugar": "Comunidad Ferroviaria",
+  "direccion": "Calle 3 y 526, Tolosa, La Plata"
+ },
+ {
   "titulo": "Luna Llena en el Río: Edición especial eclipse de luna",
   "fecha": "2027-02-20",
   "hora": "17:00",
@@ -1106,11 +1057,25 @@
   "direccion": "Embarque: Génova 4898, Berisso, La Plata"
  },
  {
+  "titulo": "Piazzolla Electrónico x NICO Sorin - la Plata - Ciudad de Gatos",
+  "fecha": "2027-02-20",
+  "hora": "20:00",
+  "lugar": "Ciudad de Gatos",
+  "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata"
+ },
+ {
   "titulo": "Mucha Guitarrita en El Teatro Favaloro (la plata)",
   "fecha": "2027-02-27",
   "hora": "20:00",
   "lugar": "Teatro René Favaloro",
   "direccion": "Calle 67 entre 116 y 117, La Plata, La Plata"
+ },
+ {
+  "titulo": "Fiesta 3 ciudades",
+  "fecha": "2027-02-27",
+  "hora": "21:00",
+  "lugar": "Medusa",
+  "direccion": "Calle 55 N° 780 entre 10 y 11, La Plata, La Plata"
  },
  {
   "titulo": "999 en Comunidad Ferroviaria: Milena Adamis, Hello Katy, Valentina Spirito y Dist",
@@ -1167,6 +1132,13 @@
   "hora": "02:00",
   "lugar": "Círculo Italiano",
   "direccion": "Diag. 73 #1555, La Plata"
+ },
+ {
+  "titulo": "La Plata baila tango - Festival y campeonato",
+  "fecha": "2027-03-24",
+  "hora": "16:00",
+  "lugar": "Pasaje Dardo Rocha",
+  "direccion": "Calle 50 entre 6 y 7, La Plata, La Plata"
  },
  {
   "titulo": "INTRA — Fin de Año",
