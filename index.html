@@ -435,6 +435,7 @@
       <a href="/en-vivo/">En vivo</a>
       <a href="/mapa/">Mapa</a>
       <a href="/cine/">Cine</a>
+      <a href="#newsletter">Newsletter</a>
     </nav>
   </header>
 
@@ -1917,6 +1918,17 @@
       </a>
     </article>
 <!-- /PORTADA:SEMANA -->
+    <aside id="newsletter" class="nl-linea" aria-label="Newsletter">
+      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
+        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
+        <span class="nl-campo">
+          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
+          <button type="submit">Sumarme</button>
+        </span>
+        <input type="hidden" name="embed" value="1">
+      </form>
+      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
+    </aside>
       </div>
       <p class="mv-empty" id="mv-empty" hidden>Nada para esa combinación en lo destacado. <button type="button" class="mv-limpiar" data-mv-limpiar>Limpiar filtros</button> o <a href="/en-vivo/" data-mv-todo>buscalo en toda la agenda →</a></p>
       <p class="mv-ademas" data-mv-ademas hidden><span></span> <button type="button" class="mv-limpiar">Ver</button></p>
@@ -2073,18 +2085,6 @@
       </article>
     </section>
 
-    <aside class="nl-linea" aria-label="Newsletter">
-      <form action="https://buttondown.com/api/emails/embed-subscribe/MoVeTe" method="post" target="_blank">
-        <label for="nl-email">¿Te contamos por mail qué hay para hacer cada semana?</label>
-        <span class="nl-campo">
-          <input id="nl-email" type="email" name="email" required placeholder="tu@mail.com" autocomplete="email">
-          <button type="submit">Sumarme</button>
-        </span>
-        <input type="hidden" name="embed" value="1">
-      </form>
-      <p>Te llega uno para confirmar y después uno solo por semana, los jueves. También podés <a href="https://www.google.com/preferences/favorites?q=movete.info" target="_blank" rel="noopener" data-favoritos>agregarnos a tus favoritos de Google</a>.</p>
-    </aside>
-
     <p class="site-notice">La info puede cambiar. Confirmá horarios y disponibilidad con cada sala o espacio; reservá o sacá entradas según corresponda.</p>
   </main>
 
@@ -2202,6 +2202,16 @@
           x.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
       };
+      // Invitación al newsletter: después de las primeras tarjetas a la vista
+      // (cuatro en el celular, dos filas enteras en pantallas más anchas).
+      var invitacion = grid.querySelector('.nl-linea');
+      var ubicarInvitacion = function (vistas) {
+        if (!invitacion) return;
+        var columnas = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+        var visual = vistas.filter(function (c) { return c.style.order; })
+          .concat(vistas.filter(function (c) { return !c.style.order; }));
+        grid.insertBefore(invitacion, visual[columnas === 1 ? 4 : columnas * 2] || null);
+      };
       var aplicar = function () {
         var palabras = sinAcentos(q).split(/\s+/).filter(Boolean);
         var n = 0, aparte = 0;
@@ -2221,6 +2231,7 @@
           var primera = vistas.filter(function (c) { return !c.dataset.orden; })[0];
           if (primera) primera.style.order = '-1';
         }
+        ubicarInvitacion(vistas);
         if (ademas) {
           ademas.hidden = rubro !== 'todas' || palabras.length > 0 || !aparte;
           ademas.firstElementChild.textContent = 'También hay ferias, fiestas, talleres y muestras (' + aparte + ').';

@@ -533,9 +533,28 @@ p {
   padding-top: 18px;
 }
 
+/* Menú en el celular: con "Newsletter" no entra todo en un renglón. Sale
+   "Inicio" (el logo ya lleva ahí) y, en Cine y Pelis, que tienen un enlace
+   más, el de la sección en la que ya se está. */
+@media (max-width: 480px) {
+  .site-nav { gap: 3px; }
+  .site-nav a { padding: 3px 4px; white-space: nowrap; }
+  .site-nav a[href="/"],
+  .site-nav:has(a[href="/cine/pelis/"]) a[aria-current="page"] { display: none; }
+}
+@media (max-width: 350px) {
+  .site-header { padding: 0 10px; gap: 4px; }
+  .site-nav { gap: 0; }
+  .site-nav a { padding: 3px; font-size: .76rem; }
+}
+
 /* Invitación al newsletter: letra chica, sin cartel. El campo queda en 16px:
    con menos, el iPhone agranda la página al tocarlo. */
 .nl-linea { margin: 28px 0 0; max-width: 34rem; font-size: .88rem; line-height: 1.45; color: var(--muted); }
+.nl-linea { scroll-margin-top: 140px; }
+/* Entre las tarjetas de la portada ocupa la fila entera. */
+.grid > .nl-linea { grid-column: 1 / -1; min-width: 0; margin: 10px 0 14px; }
+.day-block + .nl-linea, .agenda-siguiente + .nl-linea { margin-bottom: 28px; }
 .nl-linea label { display: block; color: var(--ink); }
 .nl-linea .nl-campo { display: flex; align-items: baseline; gap: 14px; max-width: 21rem; margin: 2px 0 6px; }
 .nl-linea input[type="email"] { flex: 1 1 auto; min-width: 0; padding: 8px 0; border: 0; border-bottom: 1px solid var(--line-strong); border-radius: 0; background: none; color: var(--ink); font: inherit; font-size: 16px; }
