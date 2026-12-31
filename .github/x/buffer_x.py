@@ -12,6 +12,7 @@ import os
 import re
 import sys
 import unicodedata
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -135,6 +136,50 @@ def publicar(canal, texto, cuando=None):
         return True
     print(f"::warning::Buffer rechazo el post: {datos.get('message') or resp.get('errors')}")
     return False
+
+
+def _consulta(consulta, variables=None):
+    """Lectura a la API de Buffer; devuelve el JSON completo (con errors si hay)."""
+    pedido = urllib.request.Request(
+        API,
+        data=json.dumps({"query": consulta, "variables": variables or {}}).encode(),
+        headers={"Content-Type": "application/json", "User-Agent": "movete-redes/1.0",
+                 "Authorization": f"Bearer {os.environ.get('BUFFER_API_KEY', '').strip()}"},
+    )
+    try:
+        with urllib.request.urlopen(pedido, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        return {"errors": f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:600]}"}
+
+
+LISTA = """
+query Lista($input: PostsInput!) {
+  posts(input: $input, first: 40) {
+    edges { node { id status dueAt sentAt text } }
+  }
+}
+"""
+
+
+def listar(canal):
+    """Muestra lo último que salió y lo que queda en cola en Buffer (solo lee)."""
+    orgs = (((_consulta("query { account { organizations { id } } }").get("data") or {})
+             .get("account") or {}).get("organizations") or [])
+    for org in orgs:
+        for estado in ("scheduled", "sent", "error"):
+            r = _consulta(LISTA, {"input": {
+                "organizationId": org["id"],
+                "filter": {"channelIds": [canal], "status": [estado]},
+                "sort": [{"field": "dueAt", "direction": "desc"}]}})
+            if r.get("errors"):
+                print(f"::warning::Buffer ({estado}): {r['errors']}")
+                continue
+            nodos = [e["node"] for e in r["data"]["posts"]["edges"]]
+            print(f"=== Buffer {estado}: {len(nodos)}")
+            for n in nodos:
+                texto = " / ".join((n.get("text") or "").split("\n"))
+                print(f"{n.get('dueAt')} | salio {n.get('sentAt')} | {texto[:200]}")
 
 
 def verificar(canal):

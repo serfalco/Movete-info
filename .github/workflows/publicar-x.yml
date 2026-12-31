@@ -58,6 +58,7 @@ jobs:
         run: |
           if [ -n "$DRY_RUN" ]; then
             python3 -c "import buffer_x,sys; sys.exit(0 if buffer_x.verificar('6af9df56ece6dfde5fd48569') else 1)" || true
+            python3 -c "import buffer_x; buffer_x.listar('6af9df56ece6dfde5fd48569')" || true
           fi
           python3 movete_x.py --redes ../../redes ${{ inputs.fecha && format('--fecha {0}', inputs.fecha) || '' }}
       - name: Guardar estado
