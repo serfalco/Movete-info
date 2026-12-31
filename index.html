@@ -2289,7 +2289,8 @@
       // Los 12 de entrada: hasta 6 lugares para lo que no es música, que si no
       // llena todo por cantidad. Se muestran igual en orden de fecha y hora.
       var deEntrada = (function () {
-        var ver = cards.filter(function (c) { return esEscena(c) && !c.dataset.orden; });
+        var ver = cards.filter(function (c) { return esEscena(c) && c.dataset.orden !== '2'; })
+          .sort(function (a, b) { return (a.dataset.orden || 0) - (b.dataset.orden || 0); });
         var otras = ver.filter(function (c) { return c.dataset.category !== 'musica'; });
         var musica = ver.filter(function (c) { return c.dataset.category === 'musica'; });
         var n = Math.max(6, 12 - musica.length);
