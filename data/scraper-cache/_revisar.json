@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T04:09:26",
+  "generado": "2026-12-31T00:39:05",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -11,10 +11,34 @@
   ],
   "correcciones_de_rubro": [
     {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026",
-      "lugar": "La Plata",
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Leo García",
+      "lugar": "Desafinado Club",
       "antes": "musica",
       "ahora": "musica"
+    },
+    {
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
     },
     {
       "titulo": "Los Amados Bailables Festejan Carnaval",
@@ -47,20 +71,8 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Los Auténticos Inoxidables en Muñe del Tanque",
-      "lugar": "Muñe del Tanque",
-      "antes": "musica",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "En Bajada en la Plata",
-      "lugar": "Pura Vida",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Ropa Sucia - Muñecos Fin de Año 2026 (Calle 13 y 72)",
-      "lugar": "Calle 13 y 72",
+      "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
+      "lugar": "Estación Provincial",
       "antes": "musica",
       "ahora": "musica"
     },
@@ -68,12 +80,6 @@
       "titulo": "Roda Hípica: Hernán y La Champions Liga + Mais Uma Samba",
       "lugar": "Club Hípico La Plata",
       "antes": "musica",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "LEO García",
-      "lugar": "Desafinado Club",
-      "antes": "otros",
       "ahora": "musica"
     },
     {
@@ -97,6 +103,20 @@
   ],
   "rubros_dudosos": [
     {
+      "titulo": "Quema de muñecos de fin de año",
+      "lugar": "La Plata",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "El Bingo de la Prada",
+      "lugar": "Centro cultural Buena Vista",
+      "fuente": "genda",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Recorrida Masónica Nocturna",
       "lugar": "Plaza Moreno",
       "fuente": "genda",
@@ -111,22 +131,8 @@
       "el_titulo_sugiere": "musica"
     },
     {
-      "titulo": "Cata de Fin de Año Lagg",
-      "lugar": "Whisky Club La Plata",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Nocturna de los Muñecos + Birrenbrindis",
-      "lugar": "Plaza Moreno",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Última del año en Wild Hops City Bell",
-      "lugar": "Wild Hops City Bell",
+      "titulo": "Cena de Fin de Año",
+      "lugar": "1880 Bodegón Bar",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -146,8 +152,36 @@
       "el_titulo_sugiere": ""
     },
     {
+      "titulo": "Los Chicos de la Rosa en Cortez",
+      "lugar": "Cortez Bar",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Maxi 18 Kilates en La Reina LP",
+      "lugar": "La Reina",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "La Roca Callejera y El Tecla en La Retro LP",
+      "lugar": "Disco Retro La Plata",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Apertura Costanera Salsera y Bachatera",
       "lugar": "Costanera de Punta Lara",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
+      "lugar": "Nempla",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -162,6 +196,13 @@
     {
       "titulo": "Salsa desde cero - Fuego Latino",
       "lugar": "Club Fuerte Barragán",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
+      "lugar": "Espacio [ f ] Casa de Fotografía",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -195,15 +236,8 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "EL ENCUENTRO VOL 3",
-      "lugar": "Club estrella del sur",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Luna llena en el río",
-      "lugar": "Isla Paulino",
+      "titulo": "Módulo Entrenamiento Fotográfico: Urbano & Callejero",
+      "lugar": "Espacio [ f ] Casa de Fotografía",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -267,6 +301,20 @@
   ],
   "ferias_descartadas": [
     {
+      "titulo": "Feria de Moda Circular en Club Chacarita",
+      "lugar": "Club Chacarita",
+      "fecha": "2026-12-31 10:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/feria-de-moda-circular-en-club-chacarita-2026-12-31"
+    },
+    {
+      "titulo": "Última Feria de Enero: Esperando a los Reyes Magos",
+      "lugar": "Expo Cosas de Minas (@expocosademinas)",
+      "fecha": "2027-01-03 16:30:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/ultima-feria-de-enero-esperando-a-los-reyes-magos-2027-01-03"
+    },
+    {
       "titulo": "Nocturnas de Cicloturismo La Plata",
       "lugar": "Plaza Moreno",
       "fecha": "2027-01-07 20:00:00",
@@ -279,6 +327,21 @@
       "fecha": "2027-01-08 20:00:00",
       "fuente": "quehay",
       "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08"
+    },
+    {
+      "titulo": "Fiesta de San Baltasar",
+      "lugar": "Centro de Residentes Correntinos",
+      "fecha": "2027-01-10 12:30:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/fiesta-de-san-baltasar-2027-01-10"
+    },
+    {
+      "titulo": "Gran Feria de Emprendedores",
+      "lugar": "Club Defensores de Punta Lara",
+      "fecha": "2027-01-16 16:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/gran-feria-de-emprendedores-2027-01-16"
     }
-  ]
+  ],
+  "repetidos_juntados": []
 }

@@ -1,136 +1,6 @@
 [
   {
     "titulo": "Plataforma La Bienal",
-    "fecha": "2026-12-29 12:00:00",
-    "lugar": "Pasaje Dardo Rocha",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/plataforma-la-bienal-en-pasaje-dardo-rocha-20261228110335",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261228110336.jpg"
-  },
-  {
-    "titulo": "La Plata 1980 - Expo",
-    "fecha": "2026-12-29 18:00:00",
-    "lugar": "La Peña de las Bellas Artes",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/la-plata-1980-expo-en-la-pena-de-las-bellas-artes-20261226120041",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226120042.jpg"
-  },
-  {
-    "titulo": "El barrio está de festejo",
-    "fecha": "2026-12-29 19:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
-  },
-  {
-    "titulo": "Bärfuss Bar de Fábrica — Cerveza & Street Food",
-    "fecha": "2026-12-29 19:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/barfuss-bar-de-fabrica-cerveza-street-food-en-barfuss-20261228111015",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261228111016.jpg"
-  },
-  {
-    "titulo": "Sueño Stereo - Tributo a Soda Stereo",
-    "fecha": "2026-12-29 22:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/sueno-stereo-tributo-a-soda-stereo-en-mune-del-tanque-20261227120124",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261227120125.jpg"
-  },
-  {
-    "titulo": "Plataforma La Bienal",
-    "fecha": "2026-12-30 12:00:00",
-    "lugar": "Pasaje Dardo Rocha",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/plataforma-la-bienal-en-pasaje-dardo-rocha-20261228110335",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261228110336.jpg"
-  },
-  {
-    "titulo": "Acrobacia en pareja",
-    "fecha": "2026-12-30 14:30:00",
-    "lugar": "Meridiano V",
-    "direccion": "",
-    "categoria": "taller",
-    "url": "https://agendalaplata.ar/evento/acrobacia-en-pareja-meridiano-v-20261201165007",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261201165008.jpg"
-  },
-  {
-    "titulo": "La Plata 1980 - Expo",
-    "fecha": "2026-12-30 18:00:00",
-    "lugar": "La Peña de las Bellas Artes",
-    "direccion": "",
-    "categoria": "a-plasticas",
-    "url": "https://agendalaplata.ar/evento/la-plata-1980-expo-en-la-pena-de-las-bellas-artes-20261226120041",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226120042.jpg"
-  },
-  {
-    "titulo": "El barrio está de festejo",
-    "fecha": "2026-12-30 19:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/el-barrio-esta-de-festejo-en-barrio-norte-20261226112953",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261226112954.jpg"
-  },
-  {
-    "titulo": "Bärfuss Bar de Fábrica — Cerveza & Street Food",
-    "fecha": "2026-12-30 19:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "ferias",
-    "url": "https://agendalaplata.ar/evento/barfuss-bar-de-fabrica-cerveza-street-food-en-barfuss-20261228111015",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261228111016.jpg"
-  },
-  {
-    "titulo": "Hiela Sangre",
-    "fecha": "2026-12-30 20:00:00",
-    "lugar": "Teatro René Favaloro",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/hiela-sangre-en-teatro-rene-favaloro-20261225153544",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261225153545.jpg"
-  },
-  {
-    "titulo": "Mini Recital Maru",
-    "fecha": "2026-12-30 21:00:00",
-    "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/mini-recital-maru-en-teatro-bar-cultural-la-ferreteria-salon-jodorowsky-20261222194449",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261222194450.jpg"
-  },
-  {
-    "titulo": "Ropa Sucia - Muñecos Fin de Año 2026",
-    "fecha": "2026-12-30 22:00:00",
-    "lugar": "La Plata",
-    "direccion": "",
-    "categoria": "musica",
-    "url": "https://agendalaplata.ar/evento/ropa-sucia-munecos-fin-de-ano-2026-en-13-y-72-20261228111741",
-    "fuente": "genda",
-    "imagen": "https://agendalaplata.ar/_fotos/20261228111742.jpg"
-  },
-  {
-    "titulo": "Plataforma La Bienal",
     "fecha": "2026-12-31 12:00:00",
     "lugar": "Pasaje Dardo Rocha",
     "direccion": "",
@@ -160,6 +30,66 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261203094724.jpg"
   },
   {
+    "titulo": "Quema de muñecos de fin de año",
+    "fecha": "2026-12-31 23:55:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/quema-de-munecos-de-fin-de-ano-20261229111745",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229112023.jpg"
+  },
+  {
+    "titulo": "Festi Pura",
+    "fecha": "2027-01-01 21:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/festi-pura-en-pura-vida-20261230005208",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230005209.jpg"
+  },
+  {
+    "titulo": "Harlem Nocturne - Valentino Jazz Bazar & Carrie Dianne Ward",
+    "fecha": "2027-01-02 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/harlem-nocturne-valentino-jazz-bazar-carrie-dianne-ward-en-desafinado-club-20261230000500",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230000501.jpg"
+  },
+  {
+    "titulo": "Festi Pura",
+    "fecha": "2027-01-02 21:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/festi-pura-en-pura-vida-20261230004949",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230004950.jpg"
+  },
+  {
+    "titulo": "Humorísimas: El Show del Verano",
+    "fecha": "2027-01-02 22:45:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/humorisimas-el-show-del-verano-en-centro-cultural-buena-vista-20261229230540",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229230541.jpg"
+  },
+  {
+    "titulo": "Sudor y Perreo",
+    "fecha": "2027-01-02 23:55:00",
+    "lugar": "Guajira Bar",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/sudor-y-perreo-en-guajira-bar-20261230003353",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230003354.jpg"
+  },
+  {
     "titulo": "Afrocubano al aire libre",
     "fecha": "2027-01-03 18:00:00",
     "lugar": "La Plata",
@@ -168,6 +98,66 @@
     "url": "https://agendalaplata.ar/evento/afrocubano-al-aire-libre-en-parque-san-martin-20261227113906",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261227113907.jpg"
+  },
+  {
+    "titulo": "De Fuego: baile flamenco",
+    "fecha": "2027-01-03 21:00:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://agendalaplata.ar/evento/de-fuego-baile-flamenco-en-centro-cultural-buena-vista-20261229231016",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229231017.jpg"
+  },
+  {
+    "titulo": "Fargo - Dir. Joel CoenEthan Coen",
+    "fecha": "2027-01-04 20:30:00",
+    "lugar": "La Culturosa",
+    "direccion": "",
+    "categoria": "cine",
+    "url": "https://agendalaplata.ar/evento/fargo-dir-joel-coenethan-coen-en-la-culturosa-20261230115538",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230115539.jpg"
+  },
+  {
+    "titulo": "Sara Hebe",
+    "fecha": "2027-01-05 20:00:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/sara-hebe-en-comunidad-ferroviaria-20261229235749",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229235750.jpg"
+  },
+  {
+    "titulo": "Vumia",
+    "fecha": "2027-01-07 21:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/vumia-en-blondie-cultural-20261229234949",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229234950.jpg"
+  },
+  {
+    "titulo": "Los leños + Pajaro loco + Herida de tiempo",
+    "fecha": "2027-01-08 20:00:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/los-lenos-pajaro-loco-herida-de-tiempo-en-blondie-cultural-20261230001906",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230001907.jpg"
+  },
+  {
+    "titulo": "Alejandra Luna: micrófono abierto y baile",
+    "fecha": "2027-01-08 21:00:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "danza",
+    "url": "https://agendalaplata.ar/evento/alejandra-luna-microfono-abierto-y-baile-en-centro-cultural-buena-vista-20261229231522",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229231523.jpg"
   },
   {
     "titulo": "Bon Odori",
@@ -180,6 +170,66 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261227115155.jpg"
   },
   {
+    "titulo": "Leo García",
+    "fecha": "2027-01-09 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/leo-garcia-en-desafinado-club-20261230000004",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230000005.jpg"
+  },
+  {
+    "titulo": "Humorísimas: El Show del Verano",
+    "fecha": "2027-01-09 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/humorisimas-el-show-del-verano-en-centro-cultural-buena-vista-20261229232108",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229232109.jpg"
+  },
+  {
+    "titulo": "Homenaje a Mark Fisher",
+    "fecha": "2027-01-13 20:00:00",
+    "lugar": "Cine Club Proyecciones Terrestres",
+    "direccion": "",
+    "categoria": "a-plasticas",
+    "url": "https://agendalaplata.ar/evento/homenaje-a-mark-fisher-en-cine-club-proyecciones-terrestres-20261230003925",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230003926.jpg"
+  },
+  {
+    "titulo": "Karaoke y más, con Alito como artista invitado",
+    "fecha": "2027-01-14 21:00:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/karaoke-y-mas-con-alito-como-artista-invitado-en-centro-cultural-buena-vista-20261229231656",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229231657.jpg"
+  },
+  {
+    "titulo": "Javier Malosetti Trío",
+    "fecha": "2027-01-15 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/javier-malosetti-trio-en-desafinado-club-20261230000324",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261230000325.jpg"
+  },
+  {
+    "titulo": "El Bingo de la Prada",
+    "fecha": "2027-01-15 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "otros",
+    "url": "https://agendalaplata.ar/evento/el-bingo-de-la-prada-en-centro-cultural-buena-vista-20261229231924",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229231925.jpg"
+  },
+  {
     "titulo": "Clase de danza afrocubana en la Timba",
     "fecha": "2027-01-16 18:00:00",
     "lugar": "La Plata",
@@ -190,6 +240,36 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261227155554.jpg"
   },
   {
+    "titulo": "Katarro por Matt + Infancia unisex + Coyote Blanco + Cremación de cinéfilos",
+    "fecha": "2027-01-16 19:30:00",
+    "lugar": "Blondie Cultural",
+    "direccion": "",
+    "categoria": "infantil",
+    "url": "https://agendalaplata.ar/evento/katarro-por-matt-infancia-unisex-coyote-blanco-cremacion-de-cinefilos-en-blondie-cultural-20261229123730",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229123731.jpg"
+  },
+  {
+    "titulo": "Negros de miércoles - Juan Palomino",
+    "fecha": "2027-01-16 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/negros-de-miercoles-juan-palomino-en-desafinado-club-20261229124106",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229124107.jpg"
+  },
+  {
+    "titulo": "Humorísimas: El Show del Verano",
+    "fecha": "2027-01-16 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/humorisimas-el-show-del-verano-en-centro-cultural-buena-vista-20261229232108",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229232109.jpg"
+  },
+  {
     "titulo": "Recorrida Masónica Nocturna",
     "fecha": "2027-01-17 19:00:00",
     "lugar": "Plaza Moreno",
@@ -198,6 +278,36 @@
     "url": "https://agendalaplata.ar/evento/recorrida-masonica-nocturna-en-plaza-moreno-20261227115758",
     "fuente": "genda",
     "imagen": "https://agendalaplata.ar/_fotos/20261227115759.jpg"
+  },
+  {
+    "titulo": "Lito Vitale trío",
+    "fecha": "2027-01-17 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/lito-vitale-trio-en-desafinado-club-20261229110935",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229110936.jpg"
+  },
+  {
+    "titulo": "Luna llena en el río",
+    "fecha": "2027-01-22 20:00:00",
+    "lugar": "La Plata",
+    "direccion": "",
+    "categoria": "musica",
+    "url": "https://agendalaplata.ar/evento/luna-llena-en-el-rio-en-isla-paulino-20261229223645",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229223646.jpg"
+  },
+  {
+    "titulo": "Humorísimas: El Show del Verano",
+    "fecha": "2027-01-23 22:30:00",
+    "lugar": "Centro cultural Buena Vista",
+    "direccion": "",
+    "categoria": "teatro",
+    "url": "https://agendalaplata.ar/evento/humorisimas-el-show-del-verano-en-centro-cultural-buena-vista-20261229232108",
+    "fuente": "genda",
+    "imagen": "https://agendalaplata.ar/_fotos/20261229232109.jpg"
   },
   {
     "titulo": "Los Amados Bailables",

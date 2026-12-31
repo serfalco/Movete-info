@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cartelera de teatro en La Plata · Obras de esta semana · MoVeTe</title>
-  <meta name="description" content="Cartelera de teatro en La Plata para la semana del 29/12 al 4/1: obras, salas independientes, unipersonales y funciones.">
+  <meta name="description" content="Cartelera de teatro en La Plata para la semana del 31/12 al 6/1: obras, salas independientes, unipersonales y funciones.">
   <link rel="canonical" href="https://movete.info/en-vivo/teatro/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MoVeTe">
   <meta property="og:title" content="Cartelera de teatro en La Plata · Obras de esta semana · MoVeTe">
-  <meta property="og:description" content="Cartelera de teatro en La Plata para la semana del 29/12 al 4/1: obras, salas independientes, unipersonales y funciones.">
+  <meta property="og:description" content="Cartelera de teatro en La Plata para la semana del 31/12 al 6/1: obras, salas independientes, unipersonales y funciones.">
   <meta property="og:url" content="https://movete.info/en-vivo/teatro/">
   <meta property="og:image" content="https://movete.info/assets/images/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -37,15 +37,15 @@
     <a class="filter-button" href="/en-vivo/">Todas</a>
 <a class="filter-button" href="/en-vivo/hoy/">Hoy</a>
 <a class="filter-button" href="/en-vivo/fin-de-semana/">Este finde</a>
-<a class="filter-button is-active" href="/en-vivo/teatro/" aria-current="page">Teatro</a>
 <a class="filter-button" href="/en-vivo/musica/">Música</a>
 <a class="filter-button" href="/en-vivo/danza/">Danza</a>
-<details class="category-more"><summary class="filter-button">Más</summary><div class="category-more-menu"><a class="filter-button" href="/en-vivo/infantil/">Infantil</a><a class="filter-button" href="/en-vivo/taller/">Taller</a><a class="filter-button" href="/en-vivo/a-plasticas/">Artes plásticas</a><a class="filter-button" href="/en-vivo/ferias/">Ferias y fiestas</a><a class="filter-button" href="/en-vivo/otros/">Otros</a></div></details>
+<a class="filter-button" href="/en-vivo/infantil/">Infantil</a>
+<details class="category-more"><summary class="filter-button is-active">Más</summary><div class="category-more-menu"><a class="filter-button is-active" href="/en-vivo/teatro/" aria-current="page">Teatro</a><a class="filter-button" href="/en-vivo/humor/">Humor</a><a class="filter-button" href="/en-vivo/taller/">Taller</a><a class="filter-button" href="/en-vivo/a-plasticas/">Artes plásticas</a><a class="filter-button" href="/en-vivo/ferias/">Ferias y fiestas</a><a class="filter-button" href="/en-vivo/otros/">Otros</a></div></details>
   </nav>
 
   <main>
     <section class="hero compact">
-      <p class="eyebrow">Teatro · Actualizado el 29/12</p>
+      <p class="eyebrow">Teatro · Actualizado el 31/12</p>
       <h1>Cartelera de teatro en La Plata</h1>
       <p class="lead">Teatro en La Plata esta semana: obras, unipersonales, salas independientes y funciones para agendar.</p>
     </section>
@@ -69,7 +69,7 @@
     </div>
 
     <section id="esta-semana" class="section">
-      <p class="eyebrow">Próximos 7 días · del 29/12 al 4/1</p>
+      <p class="eyebrow">Próximos 7 días · del 31/12 al 6/1</p>
       <h2>Qué hay esta semana en La Plata</h2>
       
 <style>
@@ -169,11 +169,13 @@
   }
   function nodo(tipo, texto) { var e = document.createElement(tipo); if (texto) e.textContent = texto; return e; }
   function fechaCorta(f) {
+    var sinHora = false;
+    if (f.length <= 10) f += "T12:00", sinHora = true;
     // Hasta las 6 de la mañana es la noche del día anterior, como en las tarjetas.
     var d = new Date(f + ":00"), trasnoche = d.getHours() < 6;
     if (trasnoche) d.setDate(d.getDate() - 1);
     var dia = d.toLocaleDateString("es-AR", { weekday: "short" }) + " " + d.getDate() + "/" + (d.getMonth() + 1);
-    return trasnoche ? "Noche del " + dia : dia + ", " + f.slice(11) + " hs";
+    return trasnoche ? "Noche del " + dia : dia + (sinHora ? "" : ", " + f.slice(11) + " hs");
   }
   function bloque(titulo, filas) {
     if (!filas.length) return;
@@ -198,7 +200,7 @@
       tarjetas.forEach(function (t) { enPagina[(t.getAttribute("data-link") || "").replace(/^https?:\/\/[^/]+/, "") + t.getAttribute("data-inicio")] = 1; });
       var ahora = new Date(Date.now() - 6 * 36e5).toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 16).replace(" ", "T");
       var funciones = datos.eventos.filter(function (e) {
-        return e.f >= ahora && !enPagina[e.u + e.f] && (!estado.cat || e.c === estado.cat) && coincide(e.t + " " + e.s);
+        return (e.f.length > 10 ? e.f : e.f + "T23:59") >= ahora && !enPagina[e.u + e.f] && (!estado.cat || e.c === estado.cat) && coincide(e.t + " " + e.s);
       });
       var salas = estado.cat ? [] : (datos.directorio || datos.salas || []).filter(function (s) { return coincide(s.nombre); });
       mas.textContent = "";

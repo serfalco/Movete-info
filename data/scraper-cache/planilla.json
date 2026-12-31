@@ -1,15 +1,5 @@
 [
   {
-    "titulo": "En Bajada",
-    "fecha": "2026-12-30 21:00:00",
-    "lugar": "Pura Vida Bar",
-    "direccion": "Diagonal 78",
-    "categoria": "musica",
-    "url": "https://dondetoca.app/en-bajada/2026-12-30-pura-vida-bar-la-plata",
-    "fuente": "planilla",
-    "imagen": ""
-  },
-  {
     "titulo": "INTRA — Fin de Año",
     "fecha": "2026-12-31 21:00:00",
     "lugar": "Ciudad de Gatos",
@@ -106,6 +96,96 @@
     "direccion": "Calle 43 N° 1349, esquina 22",
     "categoria": "stand-up",
     "url": "https://tresempanadas.com.ar/reservas/2027-01-08-sociedad-platense-de-stand-up/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "The Jazz Room: Tributo a Frank Sinatra y Louis Armstrong",
+    "fecha": "2027-03-13 21:00:00",
+    "lugar": "Doble-T",
+    "direccion": "Calle 23 N° 565 entre 43 y 44",
+    "categoria": "musica",
+    "url": "https://feverup.com/m/753030",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Fabiana Cantilo",
+    "fecha": "2027-05-15 21:00:00",
+    "lugar": "Auditorio Charly García - Casa Metro",
+    "direccion": "Calle 4 entre 51 y 53",
+    "categoria": "musica",
+    "url": "https://casametro.com.ar/evento/fabiana-cantilo/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Lörihen",
+    "fecha": "2027-04-17 21:00:00",
+    "lugar": "Teatro René Favaloro",
+    "direccion": "Calle 67 N° 139 entre 116 y 117",
+    "categoria": "musica",
+    "url": "https://teatrina.com/obras/lorihen-en-la-plata",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Carnaval de la Región 2027 (entrada libre)",
+    "fecha": "2027-02-08 20:00:00",
+    "lugar": "Corsódromo de Ensenada",
+    "direccion": "Avenida Horacio Cestino",
+    "categoria": "ferias",
+    "url": "https://www.0221.com.ar/ensenada/la-municipalidad-ensenada-confirmo-cuando-se-realizaran-los-festejos-del-carnaval-la-region-2027-n139679",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Rejunte de candombe por las calles de Tolosa",
+    "fecha": "2027-01-01 18:00:00",
+    "lugar": "Esquina de 3 y 528",
+    "direccion": "Calle 3 y 528",
+    "categoria": "musica",
+    "url": "https://www.0221.com.ar/que-hago/habra-rejunte-candombe-las-calles-tolosa-recibir-el-nuevo-ano-n139691",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Feria del Playón",
+    "fecha": "2027-01-03 18:00:00",
+    "lugar": "Playón de la Estación Provincial",
+    "direccion": "Calle 17 y 71",
+    "categoria": "ferias",
+    "url": "https://estacionprovincial.com.ar/events/domingo/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Jazz de Verano: Carlos Scheffer y Julio Rígoli, con Adriana Camacho (a la gorra)",
+    "fecha": "2027-01-03 18:30:00",
+    "lugar": "Playón de la Estación Provincial",
+    "direccion": "Calle 17 y 71",
+    "categoria": "musica",
+    "url": "https://estacionprovincial.com.ar/events/domingo/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "Marcianitos Verdes (a la gorra)",
+    "fecha": "2027-01-03 20:30:00",
+    "lugar": "Playón de la Estación Provincial",
+    "direccion": "Calle 17 y 71",
+    "categoria": "musica",
+    "url": "https://estacionprovincial.com.ar/events/domingo/",
+    "fuente": "planilla",
+    "imagen": ""
+  },
+  {
+    "titulo": "LANOTANROCK (entrada gratis)",
+    "fecha": "2027-01-28 21:00:00",
+    "lugar": "Pura Vida Bar",
+    "direccion": "Diagonal 78 entre 8 y 61",
+    "categoria": "musica",
+    "url": "https://comunidadfusa.com/fechas/1363-lanotanrock-en-pura-vida-bar",
     "fuente": "planilla",
     "imagen": ""
   }
