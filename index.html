@@ -2254,7 +2254,7 @@
       // Orden cronologico: fecha y despues hora. Sin hora, al final del dia.
       var clave = function (c) {
         var ini = c.dataset.inicio || '';
-        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + (c.dataset.orden || '0') + (/T\d\d:\d\d/.test(ini) ? ini : '9999');
+        return (c.dataset.fecha || c.dataset.dia || '') + ' ' + (/T\d\d:\d\d/.test(ini) ? ini : '9999');
       };
       cards = cards.map(function (c, i) { return { c: c, k: clave(c), i: i }; })
         .sort(function (a, b) { return a.k < b.k ? -1 : a.k > b.k ? 1 : a.i - b.i; })
@@ -2289,8 +2289,7 @@
       // Los 12 de entrada: hasta 6 lugares para lo que no es música, que si no
       // llena todo por cantidad. Se muestran igual en orden de fecha y hora.
       var deEntrada = (function () {
-        var ver = cards.filter(function (c) { return esEscena(c) && c.dataset.orden !== '2'; })
-          .sort(function (a, b) { return (a.dataset.orden || 0) - (b.dataset.orden || 0); });
+        var ver = cards.filter(function (c) { return esEscena(c) && !c.dataset.orden; });
         var otras = ver.filter(function (c) { return c.dataset.category !== 'musica'; });
         var musica = ver.filter(function (c) { return c.dataset.category === 'musica'; });
         var n = Math.max(6, 12 - musica.length);
@@ -2327,7 +2326,15 @@
           if (s) n++;
           if (okCuando(c) && !esEscena(c)) aparte++;
           c.hidden = !s || (libre && deEntrada.indexOf(c) === -1);
+          c.style.order = '';
         });
+        // Lo que se lista sin difundir (data-orden) no encabeza: pasa adelante
+        // el primero que si. Buscando por texto, el orden queda tal cual.
+        var vistas = cards.filter(function (c) { return !c.hidden; });
+        if (!palabras.length && vistas.length && vistas[0].dataset.orden) {
+          var primera = vistas.filter(function (c) { return !c.dataset.orden; })[0];
+          if (primera) primera.style.order = '-1';
+        }
         if (ademas) {
           ademas.hidden = rubro !== 'todas' || palabras.length > 0 || !aparte;
           ademas.firstElementChild.textContent = 'También hay ferias, fiestas, talleres y muestras (' + aparte + ').';
