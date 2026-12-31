@@ -220,6 +220,8 @@
     rotulo.textContent = rotulos[tipo || ""];
     if (tipo) item.dataset.lugar = tipo;
     item.appendChild(rotulo);
+    // La invitación al newsletter ya está en la primera ficha: no se repite.
+    m.querySelectorAll(".nl-linea").forEach(function (n) { n.remove(); });
     var cuerpo = m.querySelector(".section");
     [hero, cuerpo].forEach(function (s) {
       if (!s || s.querySelector("form")) return;
