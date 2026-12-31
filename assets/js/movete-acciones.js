@@ -28,9 +28,11 @@
   function ahoraLocal() {
     return new Date().toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 16).replace(" ", "T");
   }
+  // Sin hora anunciada, data-inicio trae solo el día (2027-02-13).
+  function sinHora(e) { return e.inicio.length === 10; }
   // Lo que ya pasó (más de 4 horas atrás) se limpia solo.
   var corte = new Date(Date.now() - 4 * 3600e3).toLocaleString("sv-SE", { timeZone: "America/Argentina/Buenos_Aires" }).slice(0, 16).replace(" ", "T");
-  var plan = leer().filter(function (e) { return e.inicio >= corte; });
+  var plan = leer().filter(function (e) { return (sinHora(e) ? e.inicio + "T23:59" : e.inicio) >= corte; });
   guardar(plan);
 
   function datos(t) {
@@ -40,6 +42,7 @@
   function clave(e) { return e.titulo + "|" + e.inicio + "|" + e.lugar; }
   function enPlan(e) { return plan.some(function (p) { return clave(p) === clave(e); }); }
   function cuando(e) {
+    if (sinHora(e)) return new Date(e.inicio + "T12:00:00").toLocaleDateString("es-AR", { weekday: "short", day: "numeric", month: "numeric" }) + ", horario a confirmar";
     var d = new Date(e.inicio + ":00");
     // De 0 a 6 es la noche del día anterior, igual que en las tarjetas.
     var trasnoche = d.getHours() < 6;
@@ -55,7 +58,10 @@
     return d.getFullYear() + z(d.getMonth() + 1) + z(d.getDate()) + "T" + z(d.getHours()) + z(d.getMinutes()) + "00";
   }
   function agendar(e) {
-    var ini = e.inicio.replace(/[-:]/g, "") + "00", fin = sumarHoras(e.inicio, 2);
+    var ini = e.inicio.replace(/[-:]/g, "") + "00", fin, zona = ";TZID=America/Argentina/Buenos_Aires:";
+    if (sinHora(e)) { // todo el día
+      ini = e.inicio.replace(/-/g, ""); fin = sumarHoras(e.inicio + "T00:00", 24).slice(0, 8); zona = ";VALUE=DATE:";
+    } else fin = sumarHoras(e.inicio, 2);
     var donde = e.lugar + (e.direccion ? ", " + e.direccion : "");
     if (esAndroid) {
       window.open("https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(e.titulo) +
@@ -66,7 +72,7 @@
     var esc = function (s) { return String(s).replace(/([,;\\])/g, "\\$1").replace(/\n/g, "\\n"); };
     var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//MoVeTe//movete.info//ES", "BEGIN:VEVENT",
       "UID:" + Date.now() + "@movete.info", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
-      "DTSTART;TZID=America/Argentina/Buenos_Aires:" + ini, "DTEND;TZID=America/Argentina/Buenos_Aires:" + fin,
+      "DTSTART" + zona + ini, "DTEND" + zona + fin,
       "SUMMARY:" + esc(e.titulo), "LOCATION:" + esc(donde), "DESCRIPTION:" + esc(e.link + "\nvía movete.info"),
       "URL:" + e.link, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     var a = document.createElement("a");
