@@ -77,11 +77,10 @@ def _inicio(card: str) -> str:
     return m.group(1) if m else "9999"
 
 
-def _al_final(card: str) -> int:
-    """data-orden de la tarjeta (nivel() en movete-espectaculos): 1 = DJ o tributo, detrás
-    de las bandas; 2 = sin destacar. Entran si queda lugar y cierran su día."""
-    m = re.search(r' data-orden="(\d)"', card)
-    return int(m.group(1)) if m else 0
+def _se_lista(card: str) -> bool:
+    """Se lista pero no se difunde (data-orden="1", ver difusion.py en
+    movete-espectaculos): entra si queda lugar y no encabeza."""
+    return ' data-orden="1"' in card
 
 
 def _puntas(lista: list) -> list:
@@ -115,7 +114,7 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     # fiestas de la trasnoche, que cierran la lista.
     por_dia = {d: _puntas(lista) for d, lista in por_dia.items()}
     candidatas = [c for fila in zip_longest(*por_dia.values()) for c in fila if c]
-    candidatas.sort(key=lambda c: _al_final(c[2]))
+    candidatas.sort(key=lambda c: _se_lista(c[2]))
     vistos, por_rubro, elegidas = set(), {}, []
     # Primero lo esencial, con o sin afiche; lo demás llena los lugares que quedan.
     for escena, tiene_img in ((True, True), (True, False), (False, True), (False, False)):
@@ -134,7 +133,7 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     elegidas = elegidas[:MAX_SEMANA]
     # Orden cronologico: fecha y despues hora (data-inicio="AAAA-MM-DDTHH:MM").
     # Sin hora va al final del dia.
-    elegidas.sort(key=lambda x: (x[0], _al_final(x[2]), _inicio(x[2])))
+    elegidas.sort(key=lambda x: (x[0], _inicio(x[2])))
     out = []
     for iso, cat, card in elegidas:
         card = card.replace('<article class="event-card', f'<article data-fecha="{iso}"{"" if cat in ESCENA else " hidden"} class="event-card', 1)
@@ -151,7 +150,7 @@ def actualizar_bloques(index_path: Path, envivo_path: Path, jueves: date) -> tup
     viene = []
     m = re.search(r'<section id="lo-que-se-viene".*?</section>', envivo, re.S)
     if m:
-        viene = FUTURE_RE.findall(m.group(0))[:MAX_VIENE]
+        viene = [c for c in FUTURE_RE.findall(m.group(0)) if not _se_lista(c)][:MAX_VIENE]
     contenido = index_path.read_text(encoding="utf-8")
     if semana and MARCA_SEMANA.search(contenido):
         bloque = "\n" + "\n".join(c for _, c in semana) + "\n"
