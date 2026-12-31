@@ -1,6 +1,14 @@
 {
-  "generado": "2026-12-31T03:22:45",
-  "horarios_en_conflicto": [],
+  "generado": "2026-12-31T08:37:49",
+  "horarios_en_conflicto": [
+    {
+      "dia": "2027-02-20",
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "se_publica": "21:00 (genda)",
+      "otra_fuente": "17:00 (quehay)"
+    }
+  ],
   "correcciones_de_rubro": [
     {
       "titulo": "Humorísimas: El Show del Verano",
@@ -27,13 +35,31 @@
       "ahora": "humor"
     },
     {
-      "titulo": "Guasones en el Hipódromo de La Plata",
+      "titulo": "Humorísimas: El Show del Verano",
+      "lugar": "Centro cultural Buena Vista",
+      "antes": "teatro",
+      "ahora": "humor"
+    },
+    {
+      "titulo": "Los Amados Bailables Festejan Carnaval",
+      "lugar": "Casa Metro",
+      "antes": "ferias",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Etiqueta negra - Apertura de año",
+      "lugar": "Comunidad Ferroviaria",
+      "antes": "musica",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Guasones - Presentación oficial de Exilio",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
     },
     {
-      "titulo": "No Te Va Gustar en el Hipódromo de La Plata",
+      "titulo": "No te va a gustar",
       "lugar": "Hipódromo de La Plata",
       "antes": "musica",
       "ahora": "musica"
@@ -69,21 +95,9 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Los Amados Bailables Festejan Carnaval",
-      "lugar": "Auditorio Charly García, Casa Metro",
-      "antes": "musica",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Sebastián Otero en La Fonda de Pachín",
       "lugar": "La Fonda de Pachín",
       "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Etiqueta negra - Apertura de año",
-      "lugar": "Comunidad Ferroviaria",
-      "antes": "musica",
       "ahora": "musica"
     }
   ],
@@ -110,11 +124,11 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Cena de Fin de Año",
-      "lugar": "1880 Bodegón Bar",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
+      "titulo": "La Plata baila tango - Festival y campeonato",
+      "lugar": "Casa del Tango y Biblioteca Popular \"Carlos Gardel\"",
+      "fuente": "genda",
+      "rubro": "danza",
+      "el_titulo_sugiere": "musica"
     },
     {
       "titulo": "Juebless Fin de Año",
@@ -222,13 +236,6 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Luna llena en el río",
-      "lugar": "Isla Paulino",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "Café con Desconocidos – La Plata",
       "lugar": "Nucha",
       "fuente": "quehay",
@@ -322,5 +329,26 @@
       "url": "https://www.quehaylp.com/evento/gran-feria-de-emprendedores-2027-01-16"
     }
   ],
-  "repetidos_juntados": []
+  "repetidos_juntados": [
+    {
+      "dia": "2026-12-31",
+      "queda": "21:00 Cena Show - Gastón Obregón (La Plata, genda)",
+      "sale": "21:00 Cena Show de Año Nuevo: Gastón Obregón (Ostaria Valtellinese, quehay)"
+    },
+    {
+      "dia": "2027-01-01",
+      "queda": "02:30 Fiesta de año nuevo (Hipico Music Bar, genda)",
+      "sale": "02:30 Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco) (Club Hípico La Plata, quehay)"
+    },
+    {
+      "dia": "2027-01-01",
+      "queda": "00:30 Vibra prod (La Plata, genda)",
+      "sale": "00:30 Vibra Prod: Año Nuevo (Casco urbano (dirección por mensaje), quehay)"
+    },
+    {
+      "dia": "2027-01-01",
+      "queda": "02:00 Peach x kongo (La Plata, genda)",
+      "sale": "02:00 Peach x Kongo: Año Nuevo (32 y 151, quehay)"
+    }
+  ]
 }
