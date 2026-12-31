@@ -9,7 +9,8 @@ name: Pasada domingo
 #  - No reescribe la edicion fechada vigente (/en-vivo/<jueves>/): queda como
 #    la publico el jueves. Si la reescribiera, perderia los dias que ya
 #    pasaron, porque el scraper descarta lo pasado.
-#  - No toca cine, redes ni newsletter: eso es del jueves.
+#  - No toca cine ni newsletter: eso es del jueves. De redes, solo rehace los
+#    posts diarios que faltan salir.
 #  - No scrapea passline: sale de su respaldo, para no pegarle mas que antes.
 #  - No pone la corrida en rojo si una fuente se cae: el aviso queda en el
 #    log y, si sigue caida, la pasada del martes manda el mail (el domingo
@@ -92,6 +93,14 @@ jobs:
         continue-on-error: true
         working-directory: Movete-mapa
         run: python generar_mapa.py --eventos ../movete-espectaculos/eventos.json --output ../Movete-info/mapa
+
+      - name: Actualizar los posts diarios de redes
+        # Los "Hoy en La Plata" que faltan (Facebook, Instagram y X) con la
+        # agenda de esta pasada. Sin esto quedaban con la lista del jueves.
+        # No toca carrusel, Reel ni lo ya publicado.
+        continue-on-error: true
+        working-directory: movete-espectaculos
+        run: python generar_redes.py --solo-dias --eventos eventos.json --salida ../Movete-info/redes --afiches ../Movete-info/assets/afiches
 
       - name: Actualizar portada
         working-directory: Movete-info
