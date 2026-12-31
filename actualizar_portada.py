@@ -114,7 +114,8 @@ def _cards_semana(envivo: str, jueves: date) -> list[tuple[str, str]]:
     # fiestas de la trasnoche, que cierran la lista.
     por_dia = {d: _puntas(lista) for d, lista in por_dia.items()}
     candidatas = [c for fila in zip_longest(*por_dia.values()) for c in fila if c]
-    candidatas.sort(key=lambda c: _se_lista(c[2]))
+    # data-mano="1" (dar_una_mano.txt) entra primero; el orden final es por fecha.
+    candidatas.sort(key=lambda c: (' data-mano="1"' not in c[2], _se_lista(c[2])))
     vistos, por_rubro, elegidas = set(), {}, []
     # Primero lo esencial, con o sin afiche; lo demás llena los lugares que quedan.
     for escena, tiene_img in ((True, True), (True, False), (False, True), (False, False)):
