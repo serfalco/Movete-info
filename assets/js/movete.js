@@ -229,9 +229,24 @@
     }
   } catch (e) {}
 
+  // Lista corta de Finde (a prueba desde el 31/12/2026): cuenta a qué show
+  // entran desde ahí y, si es de los independientes, si después van a entradas.
+  const CLAVE_FINDE = "mv-finde";
+  const desdeFinde = () => {
+    try { return (sessionStorage.getItem(CLAVE_FINDE) || "").split(" ").includes(pagina); } catch (e) { return false; }
+  };
+
   document.addEventListener("click", (ev) => {
     const el = ev.target.closest("a, button");
     if (!el) return;
+    if (el.matches("[data-finde]")) {
+      const destino = new URL(el.href).pathname;
+      medir("finde", el.dataset.finde + ":" + destino.replace("/en-vivo/obra/", "").replace(/\/$/, ""));
+      if (el.dataset.finde === "escena") {
+        try { sessionStorage.setItem(CLAVE_FINDE, ((sessionStorage.getItem(CLAVE_FINDE) || "") + " " + destino).trim()); } catch (e) {}
+      }
+      return;
+    }
     if (el.matches("[data-acc]")) {
       const acc = el.dataset.acc;
       medir(acc === "wa" ? "whatsapp" : acc, pagina);
@@ -240,7 +255,10 @@
     } else if (el.matches("[data-favoritos]")) {
       medir("favoritos", pagina);
     } else if (el.closest(".event-ticket") || el.matches("a.button[target=_blank]:not([data-share])")) {
-      if (!/wa\.me/.test(el.getAttribute("href") || "")) medir("entradas", pagina);
+      if (!/wa\.me/.test(el.getAttribute("href") || "")) {
+        medir("entradas", pagina);
+        if (desdeFinde()) medir("finde", "entradas:" + pagina.replace("/en-vivo/obra/", "").replace(/\/$/, ""));
+      }
     } else if (el.closest("[data-grupo], .mapa-chip") && el.dataset.v !== "") {
       medir("filtro", (el.closest("[data-grupo]") ? el.closest("[data-grupo]").dataset.grupo + ":" : "") + (el.dataset.v || el.textContent.trim()));
     }
