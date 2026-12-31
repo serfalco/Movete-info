@@ -175,9 +175,17 @@
       '<span class="mv-banner-pie__cta">Más info</span></a>' +
       '<button type="button" class="mv-banner-pie__x" aria-label="Cerrar publicidad">&times;</button>' +
       '<span class="mv-banner-pie__ad">Publicidad</span>';
-    document.body.appendChild(b);
-    document.body.classList.add("con-banner-pie");
-    medir("banner", "vista");
+    // Aparece recién al bajar media pantalla: al abrir una ficha tapaba el
+    // afiche (532 vistas y 3 clics del 23 al 30/12/2026).
+    const mostrar = () => {
+      if (window.scrollY < window.innerHeight / 2) return;
+      window.removeEventListener("scroll", mostrar);
+      document.body.appendChild(b);
+      document.body.classList.add("con-banner-pie");
+      medir("banner", "vista");
+    };
+    window.addEventListener("scroll", mostrar, { passive: true });
+    mostrar();
     b.querySelector("a").addEventListener("click", () => medir("banner", "clic"));
     b.querySelector("button").addEventListener("click", () => {
       try { sessionStorage.setItem(clave, "1"); } catch (e) {}
