@@ -549,6 +549,14 @@ p {
 .recitales-guia ul { margin: 0; padding-left: 1.1em; line-height: 1.5; }
 .recitales-guia li { margin: 0 0 6px; }
 
+/* Lista corta de Finde: letra chica, sin cartel. */
+.finde-lista { margin: 14px 0 0; max-width: 62ch; font-size: .88rem; line-height: 1.45; }
+.finde-lista p { margin: 0 0 4px; font-size: inherit !important; line-height: inherit; }
+.finde-lista ul { margin: 0; padding-left: 1.1em; }
+.finde-lista li { margin: 0 0 4px; }
+.finde-lista a { text-decoration: underline; }
+.finde-lista span { color: var(--muted); }
+
 .nl-nota { margin: 10px 0 0; font-size: .88rem; color: var(--muted); }
 
 .home-page .site-notice {
