@@ -1,7 +1,7 @@
 {
 "/": {
-"fecha": "2026-12-31",
-"huella": "a6efa2e45bc38608"
+"fecha": "2027-01-01",
+"huella": "cbb21aab94729621"
 },
 "/cine/": {
 "fecha": "2026-12-31",
@@ -52,8 +52,8 @@
 "huella": "862bcbf1883fea10"
 },
 "/en-vivo/": {
-"fecha": "2026-12-31",
-"huella": "62e6abe0b65b01f8"
+"fecha": "2027-01-01",
+"huella": "841f9c5491941c27"
 },
 "/en-vivo/2026-12-03/": {
 "fecha": "2026-12-27",
@@ -72,16 +72,16 @@
 "huella": "dd6ccef190b33534"
 },
 "/en-vivo/2026-12-31/": {
-"fecha": "2026-12-31",
-"huella": "e8401ecaab2f3df5"
+"fecha": "2027-01-01",
+"huella": "e94c1fc588e9476c"
 },
 "/en-vivo/a-plasticas/": {
 "fecha": "2026-12-31",
 "huella": "f29e3c38e6e91a5a"
 },
 "/en-vivo/archivo/": {
-"fecha": "2026-12-31",
-"huella": "a87697c52cf817e9"
+"fecha": "2027-01-01",
+"huella": "af28b797f81419bf"
 },
 "/en-vivo/carnaval/": {
 "fecha": "2026-12-31",
@@ -100,20 +100,20 @@
 "huella": "996c78f2442fd4e3"
 },
 "/en-vivo/fiestas/": {
-"fecha": "2026-12-31",
-"huella": "3f47e812425fce1c"
+"fecha": "2027-01-01",
+"huella": "68e50459f6dbad5f"
 },
 "/en-vivo/fin-de-semana/": {
-"fecha": "2026-12-31",
-"huella": "d3a292ac6d786012"
+"fecha": "2027-01-01",
+"huella": "079bed820e669c59"
 },
 "/en-vivo/gratis/": {
 "fecha": "2026-12-31",
 "huella": "dbd32ca1c1f96e19"
 },
 "/en-vivo/hoy/": {
-"fecha": "2026-12-31",
-"huella": "7f6f046cd7b10eec"
+"fecha": "2027-01-01",
+"huella": "a42fc324f84989f6"
 },
 "/en-vivo/humor/": {
 "fecha": "2026-12-31",
@@ -459,10 +459,6 @@
 "fecha": "2026-12-31",
 "huella": "85fe5e4283956799"
 },
-"/en-vivo/obra/ano-nuevo-chino-2027-entrada-libre/": {
-"fecha": "2026-12-31",
-"huella": "fa984ebbffd5bbcf"
-},
 "/en-vivo/obra/ano-nuevo-chino-en-la-plata/": {
 "fecha": "2026-12-31",
 "huella": "25f457aac09f61b2"
@@ -691,10 +687,6 @@
 "fecha": "2026-12-31",
 "huella": "81c6da0c1de60981"
 },
-"/en-vivo/obra/bon-odori/": {
-"fecha": "2026-12-31",
-"huella": "fb83402ee37255e6"
-},
 "/en-vivo/obra/bontarios/": {
 "fecha": "2026-12-23",
 "huella": "961881eaecae0e6d"
@@ -762,10 +754,6 @@
 "/en-vivo/obra/cafe-social-conectar-con-gente-45/": {
 "fecha": "2026-12-23",
 "huella": "b1215e19815ac4bf"
-},
-"/en-vivo/obra/cafe-y-tarot-cafe-con-desconocidos/": {
-"fecha": "2026-12-31",
-"huella": "cddf46daa5517471"
 },
 "/en-vivo/obra/cafecito-feria-en-cubo-cafe/": {
 "fecha": "2026-12-24",
@@ -3142,10 +3130,6 @@
 "/en-vivo/obra/ghg-trio-festejamos-el-comienzo-de-ano/": {
 "fecha": "2026-12-31",
 "huella": "846dcd3e85200c7d"
-},
-"/en-vivo/obra/gin-tapeo-tarot/": {
-"fecha": "2026-12-31",
-"huella": "580f054a17f830c2"
 },
 "/en-vivo/obra/giros-lo-malo-del-despues/": {
 "fecha": "2026-12-23",
@@ -5827,10 +5811,6 @@
 "fecha": "2026-12-31",
 "huella": "65a46725531c2ea5"
 },
-"/en-vivo/obra/quema-de-munecos-de-fin-de-ano/": {
-"fecha": "2026-12-31",
-"huella": "98ff99d35f8ef9d4"
-},
 "/en-vivo/obra/queres-cantar-open-mic/": {
 "fecha": "2026-12-23",
 "huella": "cb6bcbd4c75b8fab"
@@ -6968,8 +6948,8 @@
 "huella": "0f8e838119b676cb"
 },
 "/en-vivo/otros/": {
-"fecha": "2026-12-31",
-"huella": "4286e8bdc78a9dc1"
+"fecha": "2027-01-01",
+"huella": "9ca80a3e67a4a243"
 },
 "/en-vivo/sala/": {
 "fecha": "2026-12-31",
@@ -7408,7 +7388,7 @@
 "huella": "bfff0c2d8ed6a70f"
 },
 "/en-vivo/verano/": {
-"fecha": "2026-12-31",
-"huella": "c9e1aecaa4bd7ab8"
+"fecha": "2027-01-01",
+"huella": "7bd14950ee5cc074"
 }
 }
