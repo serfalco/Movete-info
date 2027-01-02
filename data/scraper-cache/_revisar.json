@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-02T00:10:24",
+  "generado": "2027-01-02T00:27:49",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -109,6 +109,24 @@
     {
       "titulo": "Sebastián Otero en La Fonda de Pachín",
       "lugar": "La Fonda de Pachín",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Los Chicos de la Rosa en Cortez",
+      "lugar": "Cortez Bar",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "Maxi 18 Kilates en La Reina LP",
+      "lugar": "La Reina",
+      "antes": "otros",
+      "ahora": "musica"
+    },
+    {
+      "titulo": "La Roca Callejera y El Tecla en La Retro LP",
+      "lugar": "Disco Retro La Plata",
       "antes": "otros",
       "ahora": "musica"
     }
@@ -348,6 +366,12 @@
       "lugar": "Club Defensores de Punta Lara",
       "antes": "Calle 13 e/ 102 y 104, La Plata",
       "ahora": "Calle 13 e/ 102 y 104, Punta Lara, Ensenada"
+    },
+    {
+      "titulo": "Hombres Trabajando en Sauce Espacio Verde",
+      "lugar": "Sauce espacio verde",
+      "antes": "Calle 9 entre 165 y 166, La Plata",
+      "ahora": "Calle 9 entre 165 y 166, Berisso"
     },
     {
       "titulo": "Azotador",
