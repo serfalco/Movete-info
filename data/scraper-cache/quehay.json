@@ -1,5 +1,73 @@
 [
   {
+    "titulo": "Los Chicos de la Rosa en Cortez",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "Cortez Bar",
+    "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/los-chicos-de-la-rosa-en-cortez-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d8a047784cbec2d53dac/1080.webp"
+  },
+  {
+    "sinopsis": "La San Alberto en vivo en Hemisferio para arrancar el 2027. Damas gratis hasta la 1:30 AM. Entrada general con una consumición.",
+    "titulo": "La San Alberto en vivo",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "Hemisferio Disco",
+    "direccion": "Av. 7 e/ 42 y 43, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/la-san-alberto-en-vivo-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-aa1cb99dab8c5bf65f9f/1080.webp"
+  },
+  {
+    "precio": 25000,
+    "moneda": "ARS",
+    "sinopsis": "Recibimos el año con parrilla libre, postre e ingreso al boliche. En el boliche se presenta Maxi 18 Kilates. Exclusivo +25 años, dress code elegante sport. Reservas por WhatsApp al 221 5570106.",
+    "titulo": "Maxi 18 Kilates en La Reina LP",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "La Reina",
+    "direccion": "Av. 511 y Centenario, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/maxi-18-kilates-en-la-reina-lp-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-4b2c84a4834c33c9ce9b/1080.webp"
+  },
+  {
+    "precio": 15000,
+    "moneda": "ARS",
+    "titulo": "La Roca Callejera y El Tecla en La Retro LP",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "Disco Retro La Plata",
+    "direccion": "Calle 49 entre 6 y 7, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/la-roca-callejera-y-el-tecla-en-la-retro-lp-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-132c397b523857e7e514/1080.webp"
+  },
+  {
+    "sinopsis": "Show en vivo de Cande Muñoz en Honorio. Nos juntamos a cantar unos temas, comer algo rico, brindar y terminar la noche bailando unas buenas cumbias. Reservas disponibles.",
+    "titulo": "Show de Cande Muñoz",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "Honorio",
+    "direccion": "Calle 17 esquina 63, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/show-de-cande-munoz-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-3d60313b48fea436f252/1080.webp"
+  },
+  {
+    "sinopsis": "Noche de rock nacional en vivo con Hombres Trabajando (@hombres.trabajando.oficial) y @gonzalitoperalta_carp en Sauce Espacio Verde. Consultas y reservas por MD.",
+    "titulo": "Hombres Trabajando en Sauce Espacio Verde",
+    "fecha": "2027-01-02 00:00:00",
+    "lugar": "Sauce espacio verde",
+    "direccion": "Calle 9 entre 165 y 166, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/hombres-trabajando-en-sauce-espacio-verde-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-416dfe17ec4735050808/1080.webp"
+  },
+  {
     "sinopsis": "Nuevo paseo de compras en City Bell con ropa, artículos para el hogar, bijouterie y artesanías, entre otros productos. Funciona los sábados de 9 a 18 hs.",
     "titulo": "Nuevo Paseo de Compras en City Bell",
     "fecha": "2027-01-02 09:00:00",
