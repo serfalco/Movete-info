@@ -1,194 +1,5 @@
 [
  {
-  "titulo": "Cena de fin de año a la canasta con la familia ferretera",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "Teatro Bar Cultural La Ferretería - Salón Jodorowsky",
-  "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata"
- },
- {
-  "titulo": "Cena de Año Nuevo - City Bell",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Cena Show - Gastón Obregón",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "Ostaria Valtellinese",
-  "direccion": "Calle 47 Nº 987 e/ 14 y 15, La Plata, La Plata"
- },
- {
-  "titulo": "Cena de Fin de Año",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "La Plata",
-  "direccion": "Av. 17 e/ 70 y 71, La Plata, La Plata"
- },
- {
-  "titulo": "Quema de Momos 2027 (entrada libre)",
-  "fecha": "2027-01-01",
-  "hora": "00:01",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Año nuevo - barra libre",
-  "fecha": "2026-12-31",
-  "hora": "23:55",
-  "lugar": "Royce Grand Hall",
-  "direccion": ""
- },
- {
-  "titulo": "Post brindis",
-  "fecha": "2026-12-31",
-  "hora": "23:55",
-  "lugar": "Ciudad de Gatos",
-  "direccion": ""
- },
- {
-  "titulo": "Picheo 808 - Año Nuevo en La Plata",
-  "fecha": "2026-12-31",
-  "hora": "23:55",
-  "lugar": "Club San Luis",
-  "direccion": "Av. 520, La Plata"
- },
- {
-  "titulo": "Año Nuevo: Jaguar Hood x Medusa x The Fox",
-  "fecha": "2026-12-31",
-  "hora": "23:55",
-  "lugar": "La Plata",
-  "direccion": "Camino Parque Centenario entre 495 y 496, Manuel B. Gonnet, La Plata, La Plata"
- },
- {
-  "titulo": "Vibra prod",
-  "fecha": "2026-12-31",
-  "hora": "00:30",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Claptone - New year’s eve 2027",
-  "fecha": "2027-01-01",
-  "hora": "01:00",
-  "lugar": "La Plata",
-  "direccion": "Av. 19 e/ 511 y 514, Gonnet, La Plata"
- },
- {
-  "titulo": "Año Nuevo en Somnus",
-  "fecha": "2027-01-01",
-  "hora": "01:00",
-  "lugar": "El Galpón de las Artes",
-  "direccion": "Calle 71 e/ 13 y 14, La Plata, La Plata"
- },
- {
-  "titulo": "Circus año nuevo - Magdalena",
-  "fecha": "2027-01-01",
-  "hora": "01:30",
-  "lugar": "Chacra El Descanso",
-  "direccion": "Calle 167 n.º 2307, Los Hornos, La Plata, La Plata"
- },
- {
-  "titulo": "UGH! New Year's Party ft. AKIRA",
-  "fecha": "2027-01-01",
-  "hora": "01:30",
-  "lugar": "La Plata",
-  "direccion": "Calle 61 N° 861 esq. 12, La Plata, La Plata"
- },
- {
-  "titulo": "Maldito Año Nuevo - DJ Diablo Huma",
-  "fecha": "2027-01-01",
-  "hora": "01:30",
-  "lugar": "La Plata",
-  "direccion": "Calle 8 esq. 57, La Plata, La Plata"
- },
- {
-  "titulo": "Sudor y Perreo",
-  "fecha": "2026-12-31",
-  "hora": "02:00",
-  "lugar": "Guajira Bar",
-  "direccion": ""
- },
- {
-  "titulo": "Casaca",
-  "fecha": "2026-12-31",
-  "hora": "02:00",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Año Nuevo Remix - Club RMX",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "Hipódromo de La Plata",
-  "direccion": "Av. 44 entre 115 y 116, La Plata, La Plata"
- },
- {
-  "titulo": "Peach x kongo",
-  "fecha": "2026-12-31",
-  "hora": "02:00",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Fiesta de año nuevo",
-  "fecha": "2027-01-01",
-  "hora": "02:30",
-  "lugar": "Hipico Music Bar",
-  "direccion": "Av. 52 N° 755 e/ 119 y 120, Paseo del Bosque, La Plata, La Plata"
- },
- {
-  "titulo": "Salsa y Bachata: Encuentro Cultural de Año Nuevo",
-  "fecha": "2027-01-01",
-  "hora": "02:30",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Año nuevo, vibras nuevas",
-  "fecha": "2027-01-01",
-  "hora": "03:00",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Vibra prod",
-  "fecha": "2027-01-01",
-  "hora": "00:30",
-  "lugar": "Casco urbano (dirección por mensaje)",
-  "direccion": "Casco urbano, La Plata, La Plata"
- },
- {
-  "titulo": "Sudor y Perreo",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "Guajira Bar",
-  "direccion": ""
- },
- {
-  "titulo": "Casaca",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
-  "titulo": "Peach x kongo",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "32 y 151",
-  "direccion": "Calle 32 y 151, La Plata, La Plata"
- },
- {
-  "titulo": "Festi Pura",
-  "fecha": "2027-01-01",
-  "hora": "21:00",
-  "lugar": "Pura Vida",
-  "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata"
- },
- {
   "titulo": "Harlem Nocturne - Valentino Jazz Bazar & Carrie Dianne Ward",
   "fecha": "2027-01-02",
   "hora": "20:00",
@@ -497,88 +308,11 @@
   "direccion": ""
  },
  {
-  "titulo": "Cena de Año Nuevo en DQ (Don Quijote) - City Bell",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "Don Quijote City Bell (DQ)",
-  "direccion": "Diagonal Jorge Bell 375, City Bell, La Plata"
- },
- {
-  "titulo": "Cena de Año Nuevo en Coronillo (City Bell)",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "Coronillo",
-  "direccion": "Calle 146 y Arroyo Carnaval, City Bell, La Plata"
- },
- {
-  "titulo": "Cena de Fin de Año con show de Jorge Manarino",
-  "fecha": "2026-12-31",
-  "hora": "22:30",
-  "lugar": "Parrilla Don Clemente",
-  "direccion": "Calle 44 y 151, La Plata"
- },
- {
-  "titulo": "Año Nuevo 2027 - Zafary Producciones",
-  "fecha": "2027-01-01",
-  "hora": "00:00",
-  "lugar": "Class Eventos",
-  "direccion": "Calle 12 entre 157 y 158, Berisso, La Plata"
- },
- {
-  "titulo": "Año Nuevo by B1900 en Grand Hall",
-  "fecha": "2027-01-01",
-  "hora": "01:30",
-  "lugar": "Grand Hall",
-  "direccion": "Av. 13 y calle 47, La Plata, La Plata"
- },
- {
-  "titulo": "Perreito de Año Nuevo",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "Guajira Bar",
-  "direccion": "Calle 49 N° 484, La Plata, La Plata"
- },
- {
-  "titulo": "Juebless Fin de Año",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "Casaca",
-  "direccion": "Calle 5 N° 1512, La Plata"
- },
- {
-  "titulo": "INTRA - Fin de Año",
-  "fecha": "2027-01-01",
-  "hora": "02:00",
-  "lugar": "Ciudad de Gatos",
-  "direccion": "Calle 71 entre 17 y 18, La Plata, La Plata"
- },
- {
-  "titulo": "Neon Party: New Year Pool Party 2027",
-  "fecha": "2027-01-01",
-  "hora": "03:00",
-  "lugar": "NEON",
-  "direccion": "Calle 50 entre 9 y 10 N° 732, La Plata, La Plata"
- },
- {
-  "titulo": "Cineclub de verano: Taller de análisis y diálogo con el cine",
-  "fecha": "2027-01-01",
-  "hora": "16:00",
-  "lugar": "Estación Provincial",
-  "direccion": "Calle 17 y 71, La Plata, La Plata"
- },
- {
-  "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
-  "fecha": "2027-01-01",
-  "hora": "21:00",
-  "lugar": "Lo del Pipi Resto Bar",
-  "direccion": "Calle 60 esquina 26, La Plata"
- },
- {
-  "titulo": "Show de Cande Muñoz",
+  "titulo": "Los Chicos de la Rosa en Cortez",
   "fecha": "2027-01-02",
   "hora": "",
-  "lugar": "Honorio",
-  "direccion": "Calle 17 esquina 63, La Plata, La Plata"
+  "lugar": "Cortez Bar",
+  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "La San Alberto en vivo",
@@ -586,20 +320,6 @@
   "hora": "",
   "lugar": "Hemisferio Disco",
   "direccion": "Av. 7 e/ 42 y 43, La Plata, La Plata"
- },
- {
-  "titulo": "Hombres Trabajando en Sauce Espacio Verde",
-  "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Sauce espacio verde",
-  "direccion": "Calle 9 entre 165 y 166, Berisso"
- },
- {
-  "titulo": "Los Chicos de la Rosa en Cortez",
-  "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Cortez Bar",
-  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "Maxi 18 Kilates en La Reina LP",
@@ -616,6 +336,20 @@
   "direccion": "Calle 49 entre 6 y 7, La Plata, La Plata"
  },
  {
+  "titulo": "Show de Cande Muñoz",
+  "fecha": "2027-01-02",
+  "hora": "",
+  "lugar": "Honorio",
+  "direccion": "Calle 17 esquina 63, La Plata, La Plata"
+ },
+ {
+  "titulo": "Hombres Trabajando en Sauce Espacio Verde",
+  "fecha": "2027-01-02",
+  "hora": "",
+  "lugar": "Sauce espacio verde",
+  "direccion": "Calle 9 entre 165 y 166, Berisso"
+ },
+ {
   "titulo": "Apertura Costanera Salsera y Bachatera",
   "fecha": "2027-01-02",
   "hora": "19:30",
@@ -623,11 +357,11 @@
   "direccion": "Parador 2, Av. Almirante Brown 550, Punta Lara, Ensenada"
  },
  {
-  "titulo": "Milonga de la Plaza",
+  "titulo": "Thai + Los Jalei + Oime!",
   "fecha": "2027-01-02",
   "hora": "20:00",
-  "lugar": "Centro Cultural Islas Malvinas",
-  "direccion": "Calle 19 y 51, La Plata, La Plata"
+  "lugar": "Blondie Cultural",
+  "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
  },
  {
   "titulo": "Ciclo de Música Electrónica: BELMONT",
@@ -637,18 +371,18 @@
   "direccion": "Calle 1 y 55, La Plata, La Plata"
  },
  {
+  "titulo": "Milonga de la Plaza",
+  "fecha": "2027-01-02",
+  "hora": "20:00",
+  "lugar": "Centro Cultural Islas Malvinas",
+  "direccion": "Calle 19 y 51, La Plata, La Plata"
+ },
+ {
   "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
   "fecha": "2027-01-02",
   "hora": "20:30",
   "lugar": "Estación Provincial",
   "direccion": "Calle 17 y 71, La Plata, La Plata"
- },
- {
-  "titulo": "Marta La Churrasquera junto a Teby Giménez + El Show de los Ferreira",
-  "fecha": "2027-01-02",
-  "hora": "21:00",
-  "lugar": "Lo del Pipi Resto Bar",
-  "direccion": "Calle 60 esquina 26, La Plata"
  },
  {
   "titulo": "GHG Trío - Festejamos el Comienzo de Año",
@@ -658,18 +392,25 @@
   "direccion": "Calle 57 N.º 829 entre 11 y 12, La Plata, La Plata"
  },
  {
-  "titulo": "DJ Set Suena Playón: Francisco Lagomarsino",
+  "titulo": "Los Caballeros de la Cumbia en Las Musas de la Muzza",
   "fecha": "2027-01-02",
-  "hora": "22:00",
-  "lugar": "Estación Provincial",
-  "direccion": "Calle 17 y 71, La Plata, La Plata"
+  "hora": "21:00",
+  "lugar": "Las Musas de la Muzza",
+  "direccion": "Don Bosco 201 esq. Hipólito Yrigoyen, Ensenada, La Plata"
  },
  {
-  "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
-  "fecha": "2027-01-03",
-  "hora": "",
-  "lugar": "MACLA - Museo de Arte Contemporáneo Latinoamericano (Pasaje Dardo Rocha)",
-  "direccion": "Calle 50 entre 6 y 7, La Plata"
+  "titulo": "Marta La Churrasquera junto a Teby Giménez + El Show de los Ferreira",
+  "fecha": "2027-01-02",
+  "hora": "21:00",
+  "lugar": "Lo del Pipi Resto Bar",
+  "direccion": "Calle 60 esquina 26, La Plata"
+ },
+ {
+  "titulo": "Naciendo Solo + Ionizado",
+  "fecha": "2027-01-02",
+  "hora": "23:59",
+  "lugar": "Blondie Cultural",
+  "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
  },
  {
   "titulo": "Sudor y Perreo",
@@ -679,11 +420,11 @@
   "direccion": "Calle 49 N° 484, La Plata, La Plata"
  },
  {
-  "titulo": "Café y Tarot - Café con Desconocidos",
+  "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
   "fecha": "2027-01-03",
-  "hora": "17:00",
-  "lugar": "Nucha",
-  "direccion": "Calle 5 entre 54 y 55, La Plata, La Plata"
+  "hora": "",
+  "lugar": "MACLA - Museo de Arte Contemporáneo Latinoamericano (Pasaje Dardo Rocha)",
+  "direccion": "Calle 50 entre 6 y 7, La Plata"
  },
  {
   "titulo": "Jazz de Verano: Scheffer / Rígoli + Adriana Camacho",
@@ -691,6 +432,13 @@
   "hora": "18:30",
   "lugar": "Estación Provincial",
   "direccion": "Calle 17 y 71, La Plata, La Plata"
+ },
+ {
+  "titulo": "Luk Six + Antes Que Suceda",
+  "fecha": "2027-01-03",
+  "hora": "20:00",
+  "lugar": "Blondie Cultural",
+  "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
  },
  {
   "titulo": "Los Marcianitos Verdes (Rock Nacional)",
@@ -812,13 +560,6 @@
   "direccion": "Calle 1 y 55, La Plata, La Plata"
  },
  {
-  "titulo": "Experiencia de Sabores 2027",
-  "fecha": "2027-01-08",
-  "hora": "21:00",
-  "lugar": "Cortez Bar",
-  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
- },
- {
   "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
   "fecha": "2027-01-08",
   "hora": "21:00",
@@ -826,11 +567,11 @@
   "direccion": "Almirante Brown y Diagonal 74, Punta Lara, Ensenada"
  },
  {
-  "titulo": "Música de películas: Alicia Artusi y Agustín Rodríguez",
+  "titulo": "Experiencia de Sabores 2027",
   "fecha": "2027-01-08",
   "hora": "21:00",
-  "lugar": "El Oso Bodegón",
-  "direccion": "Diagonal 74 entre 5 y 6, La Plata, La Plata"
+  "lugar": "Cortez Bar",
+  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "Ocean Matinee #2",
@@ -838,6 +579,13 @@
   "hora": "21:00",
   "lugar": "Siddharta Club",
   "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata"
+ },
+ {
+  "titulo": "Música de películas: Alicia Artusi y Agustín Rodríguez",
+  "fecha": "2027-01-08",
+  "hora": "21:00",
+  "lugar": "El Oso Bodegón",
+  "direccion": "Diagonal 74 entre 5 y 6, La Plata, La Plata"
  },
  {
   "titulo": "Rock en el Patio",
@@ -894,6 +642,27 @@
   "hora": "22:30",
   "lugar": "Siddharta Club",
   "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata"
+ },
+ {
+  "titulo": "Taller de Verano: Flexibilidad por @flexi fe",
+  "fecha": "2027-01-11",
+  "hora": "09:00",
+  "lugar": "La Gran Siete - Arte y Cultura",
+  "direccion": "Calle 62 Nº 276 (entre 1 y 115), La Plata, La Plata"
+ },
+ {
+  "titulo": "Verano Entre Telas",
+  "fecha": "2027-01-11",
+  "hora": "17:00",
+  "lugar": "La Gran Siete - Arte y Cultura",
+  "direccion": "Calle 62 Nº 276 (entre 1 y 115), La Plata, La Plata"
+ },
+ {
+  "titulo": "Taller de Verano: Tela y Trapecio",
+  "fecha": "2027-01-12",
+  "hora": "08:30",
+  "lugar": "La Gran Siete - Arte y Cultura",
+  "direccion": "Calle 62 Nº 276 (entre 1 y 115), La Plata, La Plata"
  },
  {
   "titulo": "Taller de Verano: Tela y Trapecio - Técnico y poético",
@@ -1001,11 +770,25 @@
   "direccion": "Avenida 38 1261, La Plata"
  },
  {
+  "titulo": "Teatro para la Docencia",
+  "fecha": "2027-02-03",
+  "hora": "17:00",
+  "lugar": "Pasillo 9",
+  "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
+ },
+ {
   "titulo": "Seminario Intensivo de Monólogos",
   "fecha": "2027-02-03",
   "hora": "18:00",
   "lugar": "Teatro El Escape",
   "direccion": "Calle 44 Nº 1443 entre 23 y 24, La Plata, La Plata"
+ },
+ {
+  "titulo": "Seminario Intensivo de Actuación",
+  "fecha": "2027-02-03",
+  "hora": "19:00",
+  "lugar": "Teatro Abierto",
+  "direccion": "Avenida 38 1261, La Plata"
  },
  {
   "titulo": "Taller Intensivo de Teatro - Nivel Inicial (por Gonzalo Alba)",
@@ -1015,11 +798,11 @@
   "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
  },
  {
-  "titulo": "Seminario Intensivo de Actuación",
-  "fecha": "2027-02-03",
-  "hora": "19:00",
-  "lugar": "Teatro Abierto",
-  "direccion": "Avenida 38 1261, La Plata"
+  "titulo": "Teatro para la Abogacía - 7ma Edición",
+  "fecha": "2027-02-04",
+  "hora": "17:00",
+  "lugar": "Pasillo 9",
+  "direccion": "Calle 9 e/ 59 y Diagonal 73, La Plata"
  },
  {
   "titulo": "Taller Intensivo de Teatro - Nivel Avanzado (por Gonzalo Alba)",
@@ -1069,6 +852,13 @@
   "hora": "20:30",
   "lugar": "Espacio Live",
   "direccion": "Calle 56 N° 689 entre 8 y 9, La Plata, La Plata"
+ },
+ {
+  "titulo": "Tablao Flamenco",
+  "fecha": "2027-02-12",
+  "hora": "21:00",
+  "lugar": "Bar Cultura Raíces del Dawson",
+  "direccion": "Calle Nueva York (Calle 2) Nº 4658, Berisso, La Plata"
  },
  {
   "titulo": "Año Nuevo Chino en La Plata",
@@ -1155,18 +945,18 @@
   "direccion": "Diag. 73 #1555, La Plata"
  },
  {
-  "titulo": "INTRA — Fin de Año",
-  "fecha": "2026-12-31",
-  "hora": "21:00",
-  "lugar": "Ciudad de Gatos",
-  "direccion": "Calle 71 entre 17 y 18"
- },
- {
   "titulo": "Azotador",
   "fecha": "2027-01-09",
   "hora": "12:00",
   "lugar": "Club Villa España",
   "direccion": "Club Villa España, Berisso"
+ },
+ {
+  "titulo": "Quema de Momos 2027 (entrada libre)",
+  "fecha": "2027-01-01",
+  "hora": "00:01",
+  "lugar": "La Plata",
+  "direccion": ""
  },
  {
   "titulo": "Año Nuevo Chino en La Plata",

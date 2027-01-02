@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T12:30:03",
+  "generado": "2027-01-01T22:08:29",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -77,12 +77,6 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
-      "lugar": "Lo del Pipi Resto Bar",
-      "antes": "humor",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Los Chicos de la Rosa en Cortez",
       "lugar": "Cortez Bar",
       "antes": "otros",
@@ -139,13 +133,6 @@
   ],
   "rubros_dudosos": [
     {
-      "titulo": "Quema de Momos 2027 (entrada libre)",
-      "lugar": "La Plata",
-      "fuente": "genda",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
       "titulo": "El Bingo de la Prada",
       "lugar": "Centro cultural Buena Vista",
       "fuente": "genda",
@@ -167,36 +154,8 @@
       "el_titulo_sugiere": "musica"
     },
     {
-      "titulo": "Juebless Fin de Año",
-      "lugar": "Casaca",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "INTRA - Fin de Año",
-      "lugar": "Ciudad de Gatos",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Arrancamos el 2027 Cantando - Karaoke, Humor Show y Baile",
-      "lugar": "Lo del Pipi Resto Bar",
-      "fuente": "quehay",
-      "rubro": "musica",
-      "el_titulo_sugiere": "humor"
-    },
-    {
       "titulo": "Apertura Costanera Salsera y Bachatera",
       "lugar": "Costanera de Punta Lara",
-      "fuente": "quehay",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Café y Tarot - Café con Desconocidos",
-      "lugar": "Nucha",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -298,16 +257,16 @@
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
+    },
+    {
+      "titulo": "Quema de Momos 2027 (entrada libre)",
+      "lugar": "La Plata",
+      "fuente": "planilla",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
     }
   ],
   "ferias_descartadas": [
-    {
-      "titulo": "Feria de Moda Circular en Club Chacarita",
-      "lugar": "Club Chacarita",
-      "fecha": "2026-12-31 10:00:00",
-      "fuente": "quehay",
-      "url": "https://www.quehaylp.com/evento/feria-de-moda-circular-en-club-chacarita-2026-12-31"
-    },
     {
       "titulo": "Última Feria de Enero: Esperando a los Reyes Magos",
       "lugar": "Expo Cosas de Minas (@expocosademinas)",
@@ -344,28 +303,7 @@
       "url": "https://www.quehaylp.com/evento/gran-feria-de-emprendedores-2027-01-16"
     }
   ],
-  "repetidos_juntados": [
-    {
-      "dia": "2026-12-31",
-      "queda": "21:00 Cena Show - Gastón Obregón (La Plata, genda)",
-      "sale": "21:00 Cena Show de Año Nuevo: Gastón Obregón (Ostaria Valtellinese, quehay)"
-    },
-    {
-      "dia": "2027-01-01",
-      "queda": "02:30 Fiesta de año nuevo (Hipico Music Bar, genda)",
-      "sale": "02:30 Año Nuevo 2027 en Hípico Music Bar (Dress Code Blanco) (Club Hípico La Plata, quehay)"
-    },
-    {
-      "dia": "2027-01-01",
-      "queda": "00:30 Vibra prod (La Plata, genda)",
-      "sale": "00:30 Vibra Prod: Año Nuevo (Casco urbano (dirección por mensaje), quehay)"
-    },
-    {
-      "dia": "2027-01-01",
-      "queda": "02:00 Peach x kongo (La Plata, genda)",
-      "sale": "02:00 Peach x Kongo: Año Nuevo (32 y 151, quehay)"
-    }
-  ],
+  "repetidos_juntados": [],
   "localidades_corregidas": [
     {
       "titulo": "Hombres Trabajando en Sauce Espacio Verde",
