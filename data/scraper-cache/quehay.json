@@ -1,71 +1,58 @@
 [
   {
-    "titulo": "Los Chicos de la Rosa en Cortez",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "Cortez Bar",
-    "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata",
+    "sinopsis": "Nuevo paseo de compras en City Bell con ropa, artículos para el hogar, bijouterie y artesanías, entre otros productos. Funciona los sábados de 9 a 18 hs.",
+    "titulo": "Nuevo Paseo de Compras en City Bell",
+    "fecha": "2027-01-02 09:00:00",
+    "lugar": "El Campito de María",
+    "direccion": "Calle 10 y 479, City Bell, La Plata",
     "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/los-chicos-de-la-rosa-en-cortez-2027-01-02",
+    "url": "https://www.quehaylp.com/evento/nuevo-paseo-de-compras-en-city-bell-2027-01-02",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d8a047784cbec2d53dac/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-f9126fda7b2a6060dd85/1080.webp"
   },
   {
-    "sinopsis": "La San Alberto en vivo en Hemisferio para arrancar el 2027. Damas gratis hasta la 1:30 AM. Entrada general con una consumición.",
-    "titulo": "La San Alberto en vivo",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "Hemisferio Disco",
-    "direccion": "Av. 7 e/ 42 y 43, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/la-san-alberto-en-vivo-2027-01-02",
+    "sinopsis": "56° Muestra Colectiva de Espacio [f] Fotografía: \"Revelados\". Docentes coordinadores: Fabián Scarsella y Emanuel Lucero. Inaugurada el 26/12, se puede visitar durante todo el verano de martes a domingos de 10 a 20 hs en Sala C y MUGAFO.",
+    "titulo": "Revelados - 56° Muestra Colectiva Espacio [f] Fotografía",
+    "fecha": "2027-01-02 10:00:00",
+    "lugar": "Centro Cultural Islas Malvinas",
+    "direccion": "Calle 19 y 51, La Plata, La Plata",
+    "categoria": "a-plasticas",
+    "url": "https://www.quehaylp.com/evento/revelados-56-muestra-colectiva-espacio-f-fotografia-2027-01-02",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-aa1cb99dab8c5bf65f9f/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-7b70d3741b843497464b/1080.webp"
   },
   {
-    "precio": 25000,
-    "moneda": "ARS",
-    "sinopsis": "Recibimos el año con parrilla libre, postre e ingreso al boliche. En el boliche se presenta Maxi 18 Kilates. Exclusivo +25 años, dress code elegante sport. Reservas por WhatsApp al 221 5570106.",
-    "titulo": "Maxi 18 Kilates en La Reina LP",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "La Reina",
-    "direccion": "Av. 511 y Centenario, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/maxi-18-kilates-en-la-reina-lp-2027-01-02",
+    "sinopsis": "Cata dirigida en @vinocostadeberisso todos los sábados de enero a las 11 hs, en el marco de la agenda de enoturismo y oleoturismo de la Provincia de Buenos Aires.",
+    "titulo": "Cata dirigida en Vino de la Costa de Berisso",
+    "fecha": "2027-01-02 11:00:00",
+    "lugar": "Cooperativa de la Costa de Berisso",
+    "direccion": "Av. Montevideo y Calle 81, Los Talas, Berisso, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/cata-dirigida-en-vino-de-la-costa-de-berisso-2027-01-02",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-4b2c84a4834c33c9ce9b/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-89c34cdecd873f2534d8/1080.webp"
   },
   {
-    "precio": 15000,
-    "moneda": "ARS",
-    "titulo": "La Roca Callejera y El Tecla en La Retro LP",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "Disco Retro La Plata",
-    "direccion": "Calle 49 entre 6 y 7, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/la-roca-callejera-y-el-tecla-en-la-retro-lp-2027-01-02",
+    "sinopsis": "Feria de ropa vintage de SS Vintage con mucho denim, camisas, remeras, accesorios y más. Sábado 2 y domingo 3 de enero de 15:30 a 19:30 hs.",
+    "titulo": "Feria SS Vintage",
+    "fecha": "2027-01-02 15:30:00",
+    "lugar": "SS Vintage",
+    "direccion": "Diagonal 73 e/ 4 y 5 N° 955, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-ss-vintage-2027-01-02",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-132c397b523857e7e514/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-cc319ef215d918d7bc2e/1080.webp"
   },
   {
-    "sinopsis": "Show en vivo de Cande Muñoz en Honorio. Nos juntamos a cantar unos temas, comer algo rico, brindar y terminar la noche bailando unas buenas cumbias. Reservas disponibles.",
-    "titulo": "Show de Cande Muñoz",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "Honorio",
-    "direccion": "Calle 17 esquina 63, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/show-de-cande-munoz-2027-01-02",
+    "sinopsis": "Feria 200 Especial Día de Reyes. Sábados y domingos de 16 a 21 hs. Solo se suspende por mal tiempo.",
+    "titulo": "Feria 200 - Especial Día de Reyes",
+    "fecha": "2027-01-02 16:00:00",
+    "lugar": "Feria 200",
+    "direccion": "Calle 200 e/ 39 y 40, Lisandro Olmos, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-200-especial-dia-de-reyes-2027-01-02",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-3d60313b48fea436f252/1080.webp"
-  },
-  {
-    "sinopsis": "Noche de rock nacional en vivo con Hombres Trabajando (@hombres.trabajando.oficial) y @gonzalitoperalta_carp en Sauce Espacio Verde. Consultas y reservas por MD.",
-    "titulo": "Hombres Trabajando en Sauce Espacio Verde",
-    "fecha": "2027-01-02 00:00:00",
-    "lugar": "Sauce espacio verde",
-    "direccion": "Calle 9 entre 165 y 166, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/hombres-trabajando-en-sauce-espacio-verde-2027-01-02",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-416dfe17ec4735050808/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-f97b69568bd7aabd5602/1080.webp"
   },
   {
     "sinopsis": "Apertura de temporada de la Costanera Salsera y Bachatera organizada por Aldy & Javi – Fuego Latino. Para ir solo/a, en pareja, con amigos/as o en familia; no hace falta saber bailar.",
@@ -79,17 +66,6 @@
     "imagen": "https://img.quehaylp.com/f/import-258e9226e2cd36f64218/1080.webp"
   },
   {
-    "sinopsis": "HARLEM NOCTURNE 🎸🎙️ Valentino Jazz Bazar & Carrie Dianne Ward 📆 SÁBADO 02.01 🕣 20:00 hs Una noche donde la elegancia del jazz, la sensibilidad del blues y la magia de la voz se encuentran.",
-    "titulo": "Harlem Nocturne",
-    "fecha": "2027-01-02 20:00:00",
-    "lugar": "Desafinado Club",
-    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/harlem-nocturne-2027-01-02",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-255279ec95e0528ffa48/1080.webp"
-  },
-  {
     "sinopsis": "Recital en vivo de Thai, Los Jalei y Oime! en Blondie Cultural. Entrada gratis.",
     "titulo": "Thai + Los Jalei + Oime!",
     "fecha": "2027-01-02 20:00:00",
@@ -99,17 +75,6 @@
     "url": "https://www.quehaylp.com/evento/thai-los-jalei-oime-2027-01-02",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-857b078c94d68a9f3a5b/1080.webp"
-  },
-  {
-    "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Tercera fecha con BELMONT. Entrada gratuita.",
-    "titulo": "Ciclo de Música Electrónica: BELMONT",
-    "fecha": "2027-01-02 20:00:00",
-    "lugar": "Mercado 55",
-    "direccion": "Calle 1 y 55, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-belmont-2027-01-02",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
   },
   {
     "sinopsis": "Milonga de la Plaza: noches de tango, música y baile todos los sábados de enero y febrero. Este sábado 2 de enero con TDJ invitada Mica Olivera. Organizan: Fernando Napoliello, Kike Rilo, Martín Pérez León y Facu Curi. Entrada a la gorra.",
@@ -123,6 +88,28 @@
     "imagen": "https://img.quehaylp.com/f/import-bfbbbe0e7416f80ae6b0/1080.webp"
   },
   {
+    "sinopsis": "HARLEM NOCTURNE 🎸🎙️ Valentino Jazz Bazar & Carrie Dianne Ward 📆 SÁBADO 02.01 🕣 20:00 hs Una noche donde la elegancia del jazz, la sensibilidad del blues y la magia de la voz se encuentran.",
+    "titulo": "Harlem Nocturne",
+    "fecha": "2027-01-02 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/harlem-nocturne-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-255279ec95e0528ffa48/1080.webp"
+  },
+  {
+    "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Tercera fecha con BELMONT. Entrada gratuita.",
+    "titulo": "Ciclo de Música Electrónica: BELMONT",
+    "fecha": "2027-01-02 20:00:00",
+    "lugar": "Mercado 55",
+    "direccion": "Calle 1 y 55, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-belmont-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+  },
+  {
     "sinopsis": "Show en vivo de Los Auténticos Inoxidables (tributo a Los Auténticos Decadentes) en el Playón. A la gorra.",
     "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
     "fecha": "2027-01-02 20:30:00",
@@ -132,6 +119,17 @@
     "url": "https://www.quehaylp.com/evento/los-autenticos-inoxidables-tributo-a-los-decadentes-2027-01-02",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/b1b7e3c3-15cd-40d8-8415-2b238d0665e1/1080.webp"
+  },
+  {
+    "sinopsis": "Festi Pura con las presentaciones en vivo de Axel Tenaglia, Extraterrestre, Fede y los Humanos, Enemigo Anónimo y Tamburo Malato. Entrada gratis.",
+    "titulo": "Festi Pura",
+    "fecha": "2027-01-02 21:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/festi-pura-2027-01-02",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-60eaef9c3f6b5f522f05/1080.webp"
   },
   {
     "sinopsis": "Festejamos el Comienzo de Año con GHG Trío en vivo en Teatro Bar Cultural La Ferretería.",
@@ -157,15 +155,15 @@
     "imagen": "https://img.quehaylp.com/f/import-b4d37f0a9bd1dec40292/1080.webp"
   },
   {
-    "sinopsis": "Festi Pura con las presentaciones en vivo de Axel Tenaglia, Extraterrestre, Fede y los Humanos, Enemigo Anónimo y Tamburo Malato. Entrada gratis.",
-    "titulo": "Festi Pura",
+    "sinopsis": "El Gran Capitán Afrobeat abre el año 2027 en Nempla con doble función a las 21:00 y 23:00 hs. Entrada libre y gratuita, con promociones en barra previo a cada función.",
+    "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
     "fecha": "2027-01-02 21:00:00",
-    "lugar": "Pura Vida",
-    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "lugar": "Nempla",
+    "direccion": "Guevara 402, La Plata",
     "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/festi-pura-2027-01-02",
+    "url": "https://www.quehaylp.com/evento/el-gran-capitan-afrobeat-show-apertura-2027-2027-01-02-2",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-60eaef9c3f6b5f522f05/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-b9844bf605d31c9aeda3/1080.webp"
   },
   {
     "titulo": "Marta La Churrasquera junto a Teby Giménez + El Show de los Ferreira",
@@ -176,17 +174,6 @@
     "url": "https://www.quehaylp.com/evento/marta-la-churrasquera-junto-a-teby-gimenez-el-show-de-los-ferreira-2027-01-02",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-df6610a1eb790660e377/1080.webp"
-  },
-  {
-    "sinopsis": "El Gran Capitán Afrobeat abre el año 2027 en Nempla con doble función a las 21:00 y 23:00 hs. Entrada libre y gratuita, con promociones en barra previo a cada función.",
-    "titulo": "El Gran Capitán Afrobeat - Show Apertura 2027",
-    "fecha": "2027-01-02 21:00:00",
-    "lugar": "Nempla",
-    "direccion": "Guevara 402, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/el-gran-capitan-afrobeat-show-apertura-2027-2027-01-02-2",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-b9844bf605d31c9aeda3/1080.webp"
   },
   {
     "precio": 10000,
@@ -222,6 +209,17 @@
     "url": "https://www.quehaylp.com/evento/sudor-y-perreo-2027-01-03",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-a1c671c45fc33645f2f0/1080.webp"
+  },
+  {
+    "sinopsis": "Rock en vivo con Fede y Los Humanos (@fedex.1991, @roy.rodrigochirino y @polflores_ph), repasando temas de Tía Juana Rock y canciones nuevas. Entrada gratis.",
+    "titulo": "Fede y Los Humanos en Pura Vida",
+    "fecha": "2027-01-03 00:00:00",
+    "lugar": "Pura Vida",
+    "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/fede-y-los-humanos-en-pura-vida-2027-01-03",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-9f6daff8b8e175429813/1080.webp"
   },
   {
     "sinopsis": "Últimos días de la muestra \"Al Unísono\" de Mariano Vilela y Pablo Morgante en MACLA Museo. Cierre: domingo 3 de enero de 2027. Más info en @maclamuseo y @chinomorgante.",
@@ -335,17 +333,6 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261230115539.jpg"
   },
   {
-    "sinopsis": "Taller de verano de percusión y ritmo con señas (nivel inicial). No se necesita experiencia ni instrumento. Cupo limitado hasta agotar límite de tambores. Consultas e inscripciones por mensaje privado a @percusionista_taller_ensamble.",
-    "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
-    "fecha": "2027-01-05 18:00:00",
-    "lugar": "El Conventillo Centro Cultural",
-    "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata",
-    "categoria": "taller",
-    "url": "https://www.quehaylp.com/evento/taller-de-percusion-y-ritmo-con-senas-nivel-inicial-2027-01-05",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-c32a1e78750673e013b0/1080.webp"
-  },
-  {
     "sinopsis": "Festejo de Reyes en Berisso con juegos, música en vivo con Celina, cosas dulces, sorteos y muchas sorpresas. Organiza F.A.O.S (Frente de Agrupaciones y Organizaciones Sociales) y Movimiento Popular La Dignidad.",
     "titulo": "Vení a festejar Reyes",
     "fecha": "2027-01-05 18:00:00",
@@ -357,15 +344,15 @@
     "imagen": "https://img.quehaylp.com/f/import-8e214dcf2d18ba2b6caa/1080.webp"
   },
   {
-    "sinopsis": "Colonia de verano para fotógraf@s: Retrato + iluminación. Cuatro clases para entrenar el ojo, jugar con la luz y hacer retratos nuevos. Para todos los niveles. Cupos limitados. Reservas por mensaje privado o por WhatsApp al 221 609 0379.",
-    "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
-    "fecha": "2027-01-05 19:00:00",
-    "lugar": "Espacio [ f ] Casa de Fotografía",
-    "direccion": "Calle 50 N.º 1380, entre 22 y 23, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/colonia-de-verano-para-fotograf-s-retrato-iluminacion-2027-01-05",
+    "sinopsis": "Taller de verano de percusión y ritmo con señas (nivel inicial). No se necesita experiencia ni instrumento. Cupo limitado hasta agotar límite de tambores. Consultas e inscripciones por mensaje privado a @percusionista_taller_ensamble.",
+    "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
+    "fecha": "2027-01-05 18:00:00",
+    "lugar": "El Conventillo Centro Cultural",
+    "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/taller-de-percusion-y-ritmo-con-senas-nivel-inicial-2027-01-05",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-25978001af6b55244be3/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-c32a1e78750673e013b0/1080.webp"
   },
   {
     "sinopsis": "Clases de Bachata desde cero en Aldy & Javi – Fuego Latino. Empezamos desde el primer paso, sin experiencia ni pareja. Primera clase sin cargo.",
@@ -379,17 +366,15 @@
     "imagen": "https://img.quehaylp.com/f/import-1ecedbf8196d79979e5b/1080.webp"
   },
   {
-    "precio": 15000,
-    "moneda": "ARS",
-    "sinopsis": "Este martes 5 carinhosos presenta a Sara Hebe. Desde las 20:00 habrá clases de samba, morfi, barra de tragos y zona de relax. Entrada gratis hasta las 22:00 (estudiantes gratis toda la noche con certificado); después con entrada anticipada.",
-    "titulo": "Sara Hebe junto a carinhosos",
-    "fecha": "2027-01-05 20:00:00",
-    "lugar": "Comunidad Ferroviaria",
-    "direccion": "Calle 3 y 526, Tolosa, La Plata",
+    "sinopsis": "Colonia de verano para fotógraf@s: Retrato + iluminación. Cuatro clases para entrenar el ojo, jugar con la luz y hacer retratos nuevos. Para todos los niveles. Cupos limitados. Reservas por mensaje privado o por WhatsApp al 221 609 0379.",
+    "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
+    "fecha": "2027-01-05 19:00:00",
+    "lugar": "Espacio [ f ] Casa de Fotografía",
+    "direccion": "Calle 50 N.º 1380, entre 22 y 23, La Plata",
     "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/sara-hebe-junto-a-carinhosos-2027-01-05",
+    "url": "https://www.quehaylp.com/evento/colonia-de-verano-para-fotograf-s-retrato-iluminacion-2027-01-05",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-f4738e905e9c14b82377/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-25978001af6b55244be3/1080.webp"
   },
   {
     "precio": 10000,
@@ -403,6 +388,19 @@
     "url": "https://www.quehaylp.com/evento/roda-hipica-presenta-a-hernan-y-la-champions-liga-2027-01-05",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-616d4e7fa6b688d50291/1080.webp"
+  },
+  {
+    "precio": 15000,
+    "moneda": "ARS",
+    "sinopsis": "Este martes 5 carinhosos presenta a Sara Hebe. Desde las 20:00 habrá clases de samba, morfi, barra de tragos y zona de relax. Entrada gratis hasta las 22:00 (estudiantes gratis toda la noche con certificado); después con entrada anticipada.",
+    "titulo": "Sara Hebe junto a carinhosos",
+    "fecha": "2027-01-05 20:00:00",
+    "lugar": "Comunidad Ferroviaria",
+    "direccion": "Calle 3 y 526, Tolosa, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/sara-hebe-junto-a-carinhosos-2027-01-05",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-f4738e905e9c14b82377/1080.webp"
   },
   {
     "precio": 90000,
@@ -482,17 +480,6 @@
     "imagen": "https://img.quehaylp.com/f/import-01da9ec9e929024c1acf/1080.webp"
   },
   {
-    "sinopsis": "Salidas nocturnas de cicloturismo organizadas por Cicloturismo La Plata. Actividad gratuita y sin inscripción previa, todos los jueves a las 20:00 hs desde Plaza Moreno.",
-    "titulo": "Nocturnas de Cicloturismo La Plata",
-    "fecha": "2027-01-07 20:00:00",
-    "lugar": "Plaza Moreno",
-    "direccion": "Calle 12 y 51, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/nocturnas-de-cicloturismo-la-plata-2026-12-31",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-db5235983933b75d36ae/1080.webp"
-  },
-  {
     "sinopsis": "Clase de Tango Mostri (roles libres, no necesitás experiencia ni pareja) guiada por Cissa (@tangodis01) y Pato (@pato.arq) a las 20:30 hs, seguida de práctica abierta milonguerx con micrófono abierto para cantar tangos a las 22:00 hs.",
     "titulo": "Nómada Tango Queer: Clase de Tango Mostri y Práctica Abierta",
     "fecha": "2027-01-07 20:30:00",
@@ -515,6 +502,17 @@
     "imagen": "https://agendalaplata.ar/_fotos/20261229234950.jpg"
   },
   {
+    "sinopsis": "Taller de análisis y diálogo con el cine de todos los tiempos (Cineclub de verano - Edición Enero), a cargo de Amancio Daniel Morel (Lic. y Prof. en Artes Audiovisuales, UNLP).",
+    "titulo": "Cineclub de verano: Taller de análisis y diálogo con el cine",
+    "fecha": "2027-01-08 16:00:00",
+    "lugar": "Estación Provincial",
+    "direccion": "Calle 17 y 71, La Plata, La Plata",
+    "categoria": "taller",
+    "url": "https://www.quehaylp.com/evento/cineclub-de-verano-taller-de-analisis-y-dialogo-con-el-cine-2027-01-01",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-b0be6374a98d14faaf6d/1080.webp"
+  },
+  {
     "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Cuarta fecha con EMI RAMIREZ. Entrada gratuita.",
     "titulo": "Ciclo de Música Electrónica: EMI RAMIREZ",
     "fecha": "2027-01-08 20:00:00",
@@ -524,17 +522,6 @@
     "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-emi-ramirez-2027-01-08",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
-  },
-  {
-    "sinopsis": "Primera Mercury Fest Matiné del año: Summer Fest, exclusiva para chicos y chicas de 11 a 14 años. Dress code: colores de verano (no obligatorio). Entradas disponibles en el link de la bio de @mercury.fest.",
-    "titulo": "Mercury Fest Matiné: Summer Fest",
-    "fecha": "2027-01-08 20:00:00",
-    "lugar": "Grand Hall",
-    "direccion": "Av. 13 y calle 47, La Plata, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-7b152176ca030776b028/1080.webp"
   },
   {
     "precio": 5000,
@@ -549,27 +536,15 @@
     "imagen": "https://img.quehaylp.com/f/import-ae5705d6daaf30ad06a3/1080.webp"
   },
   {
-    "sinopsis": "Mega Fiesta Aniversario de Zeta Bar Lounge con show en vivo de Sueño Stereo (banda tributo a Soda Stereo). Habrá menú especial aniversario, tragos en la barra, sorteos y sorpresas. Reservas por WhatsApp al 2213604679.",
-    "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
-    "fecha": "2027-01-08 21:00:00",
-    "lugar": "Zeta Bar Lounge",
-    "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/mega-fiesta-aniversario-zeta-bar-lounge-sueno-stereo-tributo-a-soda-st-2027-01-08",
+    "sinopsis": "Primera Mercury Fest Matiné del año: Summer Fest, exclusiva para chicos y chicas de 11 a 14 años. Dress code: colores de verano (no obligatorio). Entradas disponibles en el link de la bio de @mercury.fest.",
+    "titulo": "Mercury Fest Matiné: Summer Fest",
+    "fecha": "2027-01-08 20:00:00",
+    "lugar": "Grand Hall",
+    "direccion": "Av. 13 y calle 47, La Plata, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-a3b4571623f466266d45/1080.webp"
-  },
-  {
-    "precio": 42000,
-    "moneda": "ARS",
-    "titulo": "Experiencia de Sabores 2027",
-    "fecha": "2027-01-08 21:00:00",
-    "lugar": "Cortez Bar",
-    "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata",
-    "categoria": "musica",
-    "url": "https://www.quehaylp.com/evento/experiencia-de-sabores-2027-2027-01-08",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-b189b1e5e550fac1fe01/1080.webp"
+    "imagen": "https://img.quehaylp.com/f/import-7b152176ca030776b028/1080.webp"
   },
   {
     "precio": 11500,
@@ -583,6 +558,17 @@
     "url": "https://www.quehaylp.com/evento/ocean-matinee-2-2027-01-08",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-272b30faf9eedbe10a30/1080.webp"
+  },
+  {
+    "sinopsis": "Mega Fiesta Aniversario de Zeta Bar Lounge con show en vivo de Sueño Stereo (banda tributo a Soda Stereo). Habrá menú especial aniversario, tragos en la barra, sorteos y sorpresas. Reservas por WhatsApp al 2213604679.",
+    "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
+    "fecha": "2027-01-08 21:00:00",
+    "lugar": "Zeta Bar Lounge",
+    "direccion": "Almirante Brown y Diagonal 74, Punta Lara, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/mega-fiesta-aniversario-zeta-bar-lounge-sueno-stereo-tributo-a-soda-st-2027-01-08",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-a3b4571623f466266d45/1080.webp"
   },
   {
     "sinopsis": "«Alejandra Luna: micrófono abierto y baile» es el viernes 8 de enero, 21:00 hs en Centro cultural Buena Vista, La Plata.",
@@ -608,6 +594,18 @@
     "imagen": "https://img.quehaylp.com/f/import-71f955b1cad90dd4071f/1080.webp"
   },
   {
+    "precio": 42000,
+    "moneda": "ARS",
+    "titulo": "Experiencia de Sabores 2027",
+    "fecha": "2027-01-08 21:00:00",
+    "lugar": "Cortez Bar",
+    "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/experiencia-de-sabores-2027-2027-01-08",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-b189b1e5e550fac1fe01/1080.webp"
+  },
+  {
     "sinopsis": "Ciclo de rock los sábados de enero en Lovemo, en Punta Lara. Horario a confirmar; se reservan mesas. 9/1: Doble Gota y RodriRock 16/1: No se Detienen Blues 23/1: Salamanca Rock 30/1: Acústico Rock by Turkito",
     "titulo": "Rock en el Patio",
     "fecha": "2027-01-09 00:00:00",
@@ -630,6 +628,17 @@
     "url": "https://www.quehaylp.com/evento/intensivo-de-verano-de-reparto-cubano-2027-2027-01-09",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/17d2b868-a1aa-4db9-9548-4c1b79ad7d3d/1080.webp"
+  },
+  {
+    "sinopsis": "Feria 200: ideas que nacen, proyectos que florecen. Se realiza los sábados, domingos y feriados de 16:00 a 20:00 hs en la Plaza de la Cooperativa (200 e/ 39 y 40, La Plata).",
+    "titulo": "Feria 200",
+    "fecha": "2027-01-09 16:00:00",
+    "lugar": "Plaza de la Cooperativa",
+    "direccion": "Calle 200 entre 39 y 40, Lisandro Olmos, La Plata, La Plata",
+    "categoria": "ferias",
+    "url": "https://www.quehaylp.com/evento/feria-200-2027-01-09",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-8806832910d14d6f7202/1080.webp"
   },
   {
     "precio": 25000,
@@ -666,6 +675,17 @@
     "imagen": "https://img.quehaylp.com/f/import-2f3a24687f2b4279f249/1080.webp"
   },
   {
+    "sinopsis": "LEO GARCÍA 🎶✨ Presenta “Las canciones que más te gustan” 📆 SÁBADO 09.01 🕣 20:00 hs Una noche para cantar, bailar y reencontrarnos con grandes canciones de nuestra historia musical.",
+    "titulo": "LEO García",
+    "fecha": "2027-01-09 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "otros",
+    "url": "https://www.quehaylp.com/evento/leo-garcia-2027-01-09",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-ef80c49a90bb4151fcd7/1080.webp"
+  },
+  {
     "precio": 10000,
     "moneda": "ARS",
     "sinopsis": "Noche de salsa y timba cubana para bailar en La Plata. Inauguración del verano en Espacio Antártica, Calle 71 N° 1077. Desde las 20:00 hasta la 1:00.",
@@ -677,17 +697,6 @@
     "url": "https://www.quehaylp.com/evento/iniciacion-del-verano-2027-01-09",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/80fe09a7-9151-42fb-be52-ab219ff7878c/1080.webp"
-  },
-  {
-    "sinopsis": "LEO GARCÍA 🎶✨ Presenta “Las canciones que más te gustan” 📆 SÁBADO 09.01 🕣 20:00 hs Una noche para cantar, bailar y reencontrarnos con grandes canciones de nuestra historia musical.",
-    "titulo": "LEO García",
-    "fecha": "2027-01-09 20:00:00",
-    "lugar": "Desafinado Club",
-    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
-    "categoria": "otros",
-    "url": "https://www.quehaylp.com/evento/leo-garcia-2027-01-09",
-    "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-ef80c49a90bb4151fcd7/1080.webp"
   },
   {
     "precio": 25000,
@@ -804,15 +813,17 @@
     "imagen": "https://img.quehaylp.com/f/ev-fafe249c8265ccd3f34a/1080.webp"
   },
   {
-    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
-    "titulo": "Javier Malosetti Trío",
-    "fecha": "2027-01-15 20:00:00",
-    "lugar": "Desafinado Club",
-    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
-    "categoria": "impro",
-    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
+    "precio": 15000,
+    "moneda": "ARS",
+    "sinopsis": "Sandro Bressi presenta Noche de fuego, un espectáculo musical que revive la pasión, el romanticismo y los grandes clásicos de Sandro. Una propuesta para reencontrarse con canciones inolvidables en una noche de homenaje al Gitano.",
+    "titulo": "Sandro Bressi - Noche de Fuego.",
+    "fecha": "2027-01-14 22:00:00",
+    "lugar": "CODERE LA PLATA",
+    "direccion": "Diagonal 80 N° 491 esq. 116, La Plata, La Plata",
+    "categoria": "musica",
+    "url": "https://www.quehaylp.com/evento/sandro-bressi-noche-de-fuego-2027-01-14",
     "fuente": "quehay",
-    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
+    "imagen": "https://www.plateanet.com/img/imagenes/1440x500/sandro-bressi---noche-de-fuego_.jpg"
   },
   {
     "sinopsis": "Ciclo de música electrónica presentado por DAFTER y Mercado 55. Quinta fecha con BONGIO. Entrada gratuita.",
@@ -824,6 +835,17 @@
     "url": "https://www.quehaylp.com/evento/ciclo-de-musica-electronica-bongio-2027-01-15",
     "fuente": "quehay",
     "imagen": "https://img.quehaylp.com/f/import-c24f259471874d89f647/1080.webp"
+  },
+  {
+    "sinopsis": "Javier Malosetti Trío vuelve a Desafinado Club junto a Bruno Di Lorenzo (guitarra) y Mateo Ottonello (batería), con un power trío que combina virtuosismo, improvisación y groove entre el jazz, el blues y la fusión.",
+    "titulo": "Javier Malosetti Trío",
+    "fecha": "2027-01-15 20:00:00",
+    "lugar": "Desafinado Club",
+    "direccion": "Diagonal 93 N° 52, City Bell, La Plata",
+    "categoria": "impro",
+    "url": "https://www.quehaylp.com/evento/javier-malosetti-trio-2027-01-15",
+    "fuente": "quehay",
+    "imagen": "https://img.quehaylp.com/f/import-d41ff4b7f7e372c59687/1080.webp"
   },
   {
     "precio": 10000,

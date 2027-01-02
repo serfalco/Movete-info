@@ -308,46 +308,25 @@
   "direccion": ""
  },
  {
-  "titulo": "Los Chicos de la Rosa en Cortez",
+  "titulo": "Nuevo Paseo de Compras en City Bell",
   "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Cortez Bar",
-  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
+  "hora": "09:00",
+  "lugar": "El Campito de María",
+  "direccion": "Calle 10 y 479, City Bell, La Plata"
  },
  {
-  "titulo": "La San Alberto en vivo",
+  "titulo": "Revelados - 56° Muestra Colectiva Espacio [f] Fotografía",
   "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Hemisferio Disco",
-  "direccion": "Av. 7 e/ 42 y 43, La Plata, La Plata"
+  "hora": "10:00",
+  "lugar": "Centro Cultural Islas Malvinas",
+  "direccion": "Calle 19 y 51, La Plata, La Plata"
  },
  {
-  "titulo": "Maxi 18 Kilates en La Reina LP",
+  "titulo": "Cata dirigida en Vino de la Costa de Berisso",
   "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "La Reina",
-  "direccion": "Av. 511 y Centenario, La Plata, La Plata"
- },
- {
-  "titulo": "La Roca Callejera y El Tecla en La Retro LP",
-  "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Disco Retro La Plata",
-  "direccion": "Calle 49 entre 6 y 7, La Plata, La Plata"
- },
- {
-  "titulo": "Show de Cande Muñoz",
-  "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Honorio",
-  "direccion": "Calle 17 esquina 63, La Plata, La Plata"
- },
- {
-  "titulo": "Hombres Trabajando en Sauce Espacio Verde",
-  "fecha": "2027-01-02",
-  "hora": "",
-  "lugar": "Sauce espacio verde",
-  "direccion": "Calle 9 entre 165 y 166, Berisso"
+  "hora": "11:00",
+  "lugar": "Cooperativa de la Costa de Berisso",
+  "direccion": "Av. Montevideo y Calle 81, Los Talas, Berisso, La Plata"
  },
  {
   "titulo": "Apertura Costanera Salsera y Bachatera",
@@ -364,18 +343,18 @@
   "direccion": "Calle 11 N° 1075 e/ 54 y 55, La Plata, La Plata"
  },
  {
-  "titulo": "Ciclo de Música Electrónica: BELMONT",
-  "fecha": "2027-01-02",
-  "hora": "20:00",
-  "lugar": "Mercado 55",
-  "direccion": "Calle 1 y 55, La Plata, La Plata"
- },
- {
   "titulo": "Milonga de la Plaza",
   "fecha": "2027-01-02",
   "hora": "20:00",
   "lugar": "Centro Cultural Islas Malvinas",
   "direccion": "Calle 19 y 51, La Plata, La Plata"
+ },
+ {
+  "titulo": "Ciclo de Música Electrónica: BELMONT",
+  "fecha": "2027-01-02",
+  "hora": "20:00",
+  "lugar": "Mercado 55",
+  "direccion": "Calle 1 y 55, La Plata, La Plata"
  },
  {
   "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
@@ -420,6 +399,13 @@
   "direccion": "Calle 49 N° 484, La Plata, La Plata"
  },
  {
+  "titulo": "Fede y Los Humanos en Pura Vida",
+  "fecha": "2027-01-03",
+  "hora": "",
+  "lugar": "Pura Vida",
+  "direccion": "Diagonal 78 N°576 entre 8 y 61, La Plata, La Plata"
+ },
+ {
   "titulo": "Al Unísono - Mariano Vilela y Pablo Morgante",
   "fecha": "2027-01-03",
   "hora": "",
@@ -462,13 +448,6 @@
   "direccion": "Brasil e/ Independencia y Eva Perón, Ensenada"
  },
  {
-  "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
-  "fecha": "2027-01-05",
-  "hora": "18:00",
-  "lugar": "El Conventillo Centro Cultural",
-  "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata"
- },
- {
   "titulo": "Vení a festejar Reyes",
   "fecha": "2027-01-05",
   "hora": "18:00",
@@ -476,11 +455,11 @@
   "direccion": "Calle 14 e/ 155 y 156, Berisso"
  },
  {
-  "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
+  "titulo": "Taller de Percusión y Ritmo con Señas - Nivel Inicial",
   "fecha": "2027-01-05",
-  "hora": "19:00",
-  "lugar": "Espacio [ f ] Casa de Fotografía",
-  "direccion": "Calle 50 N.º 1380, entre 22 y 23, La Plata"
+  "hora": "18:00",
+  "lugar": "El Conventillo Centro Cultural",
+  "direccion": "Calle 24 Nº 1690 (entre 66 y 67), La Plata, La Plata"
  },
  {
   "titulo": "Bachata desde cero - Fuego Latino",
@@ -488,6 +467,13 @@
   "hora": "19:00",
   "lugar": "Club Fuerte Barragán",
   "direccion": "Brasil e/ Independencia y Eva Perón, Ensenada"
+ },
+ {
+  "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
+  "fecha": "2027-01-05",
+  "hora": "19:00",
+  "lugar": "Espacio [ f ] Casa de Fotografía",
+  "direccion": "Calle 50 N.º 1380, entre 22 y 23, La Plata"
  },
  {
   "titulo": "Roda Hípica: Hernán y La Champions Liga + Mais Uma Samba",
@@ -553,25 +539,18 @@
   "direccion": "Diagonal 78 e/ 5 y 6, La Plata, La Plata"
  },
  {
+  "titulo": "Cineclub de verano: Taller de análisis y diálogo con el cine",
+  "fecha": "2027-01-08",
+  "hora": "16:00",
+  "lugar": "Estación Provincial",
+  "direccion": "Calle 17 y 71, La Plata, La Plata"
+ },
+ {
   "titulo": "Ciclo de Música Electrónica: EMI RAMIREZ",
   "fecha": "2027-01-08",
   "hora": "20:00",
   "lugar": "Mercado 55",
   "direccion": "Calle 1 y 55, La Plata, La Plata"
- },
- {
-  "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
-  "fecha": "2027-01-08",
-  "hora": "21:00",
-  "lugar": "Zeta Bar Lounge",
-  "direccion": "Almirante Brown y Diagonal 74, Punta Lara, Ensenada"
- },
- {
-  "titulo": "Experiencia de Sabores 2027",
-  "fecha": "2027-01-08",
-  "hora": "21:00",
-  "lugar": "Cortez Bar",
-  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "Ocean Matinee #2",
@@ -581,11 +560,25 @@
   "direccion": "Calle 46 esquina 14 N° 944, La Plata, La Plata"
  },
  {
+  "titulo": "Mega Fiesta Aniversario Zeta Bar Lounge - Sueño Stereo (Tributo a Soda Stereo)",
+  "fecha": "2027-01-08",
+  "hora": "21:00",
+  "lugar": "Zeta Bar Lounge",
+  "direccion": "Almirante Brown y Diagonal 74, Punta Lara, Ensenada"
+ },
+ {
   "titulo": "Música de películas: Alicia Artusi y Agustín Rodríguez",
   "fecha": "2027-01-08",
   "hora": "21:00",
   "lugar": "El Oso Bodegón",
   "direccion": "Diagonal 74 entre 5 y 6, La Plata, La Plata"
+ },
+ {
+  "titulo": "Experiencia de Sabores 2027",
+  "fecha": "2027-01-08",
+  "hora": "21:00",
+  "lugar": "Cortez Bar",
+  "direccion": "Av. 44 N° 1102 e/ 17 y 18, La Plata, La Plata"
  },
  {
   "titulo": "Rock en el Patio",
@@ -677,6 +670,13 @@
   "hora": "10:00",
   "lugar": "Crisoles Centro de Arte",
   "direccion": "Av. 1 N° 477 e/ 41 y 42, La Plata"
+ },
+ {
+  "titulo": "Sandro Bressi - Noche de Fuego.",
+  "fecha": "2027-01-14",
+  "hora": "22:00",
+  "lugar": "CODERE LA PLATA",
+  "direccion": "Diagonal 80 N° 491 esq. 116, La Plata, La Plata"
  },
  {
   "titulo": "Ciclo de Música Electrónica: BONGIO",
@@ -952,13 +952,6 @@
   "direccion": "Club Villa España, Berisso"
  },
  {
-  "titulo": "Quema de Momos 2027 (entrada libre)",
-  "fecha": "2027-01-01",
-  "hora": "00:01",
-  "lugar": "La Plata",
-  "direccion": ""
- },
- {
   "titulo": "Año Nuevo Chino en La Plata",
   "fecha": "2027-02-14",
   "hora": "",
@@ -992,13 +985,6 @@
   "hora": "20:00",
   "lugar": "Corsódromo de Ensenada",
   "direccion": "Avenida Horacio Cestino"
- },
- {
-  "titulo": "Rejunte de candombe por las calles de Tolosa",
-  "fecha": "2027-01-01",
-  "hora": "18:00",
-  "lugar": "Esquina de 3 y 528",
-  "direccion": "Calle 3 y 528"
  },
  {
   "titulo": "Feria del Playón",

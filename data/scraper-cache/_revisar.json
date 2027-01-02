@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T22:08:29",
+  "generado": "2027-01-02T00:10:24",
   "horarios_en_conflicto": [
     {
       "dia": "2027-02-20",
@@ -77,24 +77,6 @@
       "ahora": "musica"
     },
     {
-      "titulo": "Los Chicos de la Rosa en Cortez",
-      "lugar": "Cortez Bar",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "Maxi 18 Kilates en La Reina LP",
-      "lugar": "La Reina",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
-      "titulo": "La Roca Callejera y El Tecla en La Retro LP",
-      "lugar": "Disco Retro La Plata",
-      "antes": "otros",
-      "ahora": "musica"
-    },
-    {
       "titulo": "Los Auténticos Inoxidables (Tributo a los Decadentes)",
       "lugar": "Estación Provincial",
       "antes": "musica",
@@ -154,6 +136,13 @@
       "el_titulo_sugiere": "musica"
     },
     {
+      "titulo": "Nuevo Paseo de Compras en City Bell",
+      "lugar": "El Campito de María",
+      "fuente": "quehay",
+      "rubro": "otros",
+      "el_titulo_sugiere": ""
+    },
+    {
       "titulo": "Apertura Costanera Salsera y Bachatera",
       "lugar": "Costanera de Punta Lara",
       "fuente": "quehay",
@@ -168,15 +157,15 @@
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
-      "lugar": "Espacio [ f ] Casa de Fotografía",
+      "titulo": "Bachata desde cero - Fuego Latino",
+      "lugar": "Club Fuerte Barragán",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
     },
     {
-      "titulo": "Bachata desde cero - Fuego Latino",
-      "lugar": "Club Fuerte Barragán",
+      "titulo": "Colonia de Verano para fotógraf@s: Retrato + iluminación",
+      "lugar": "Espacio [ f ] Casa de Fotografía",
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
@@ -257,16 +246,23 @@
       "fuente": "quehay",
       "rubro": "otros",
       "el_titulo_sugiere": ""
-    },
-    {
-      "titulo": "Quema de Momos 2027 (entrada libre)",
-      "lugar": "La Plata",
-      "fuente": "planilla",
-      "rubro": "otros",
-      "el_titulo_sugiere": ""
     }
   ],
   "ferias_descartadas": [
+    {
+      "titulo": "Feria SS Vintage",
+      "lugar": "SS Vintage",
+      "fecha": "2027-01-02 15:30:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/feria-ss-vintage-2027-01-02"
+    },
+    {
+      "titulo": "Feria 200 - Especial Día de Reyes",
+      "lugar": "Feria 200",
+      "fecha": "2027-01-02 16:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/feria-200-especial-dia-de-reyes-2027-01-02"
+    },
     {
       "titulo": "Última Feria de Enero: Esperando a los Reyes Magos",
       "lugar": "Expo Cosas de Minas (@expocosademinas)",
@@ -275,18 +271,18 @@
       "url": "https://www.quehaylp.com/evento/ultima-feria-de-enero-esperando-a-los-reyes-magos-2027-01-03"
     },
     {
-      "titulo": "Nocturnas de Cicloturismo La Plata",
-      "lugar": "Plaza Moreno",
-      "fecha": "2027-01-07 20:00:00",
-      "fuente": "quehay",
-      "url": "https://www.quehaylp.com/evento/nocturnas-de-cicloturismo-la-plata-2026-12-31"
-    },
-    {
       "titulo": "Mercury Fest Matiné: Summer Fest",
       "lugar": "Grand Hall",
       "fecha": "2027-01-08 20:00:00",
       "fuente": "quehay",
       "url": "https://www.quehaylp.com/evento/mercury-fest-matine-summer-fest-2027-01-08"
+    },
+    {
+      "titulo": "Feria 200",
+      "lugar": "Plaza de la Cooperativa",
+      "fecha": "2027-01-09 16:00:00",
+      "fuente": "quehay",
+      "url": "https://www.quehaylp.com/evento/feria-200-2027-01-09"
     },
     {
       "titulo": "Fiesta de San Baltasar",
@@ -305,12 +301,6 @@
   ],
   "repetidos_juntados": [],
   "localidades_corregidas": [
-    {
-      "titulo": "Hombres Trabajando en Sauce Espacio Verde",
-      "lugar": "Sauce espacio verde",
-      "antes": "Calle 9 entre 165 y 166, La Plata",
-      "ahora": "Calle 9 entre 165 y 166, Berisso"
-    },
     {
       "titulo": "Apertura Costanera Salsera y Bachatera",
       "lugar": "Costanera de Punta Lara",
